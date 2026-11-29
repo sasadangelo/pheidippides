@@ -218,12 +218,14 @@ def write_markdown(path: Path, months, table, today: date) -> None:
 def parse_args():
     parser = argparse.ArgumentParser(description="Month-by-month runner profile from the metric logs")
     parser.add_argument("--logs-dir", default="training-log", help="Unused; accepted for a uniform sync call")
+    parser.add_argument("--as-of", type=date.fromisoformat, default=None,
+                        help="YYYY-MM-DD used as today, e.g. the 1st of next month to close the current month early")
     return parser.parse_args()
 
 
 def main() -> int:
-    parse_args()
-    today = date.today()
+    args = parse_args()
+    today = args.as_of or date.today()
     months, table = summarise(collect())
     if not months:
         print("No metric data yet.")
