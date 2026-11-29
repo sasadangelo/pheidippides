@@ -1,6 +1,6 @@
 # Analisi 2023: run/walk, poi la fascite
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in `2023/`, con le note dell'atleta (da settembre). Anno precedente: [2022](analisi-2022.md) · successivo: [2024](analisi-2024.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella, con le note dell'atleta (da settembre). Anno precedente: [2022](../2022/analisi-2022.md) · successivo: [2024](../2024/analisi-2024.md).
 
 ## I numeri
 - **94 attività, 615 km**, 32 settimane attive. Lungo più lungo: 10.4 km (8 ottobre).

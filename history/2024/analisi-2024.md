@@ -1,6 +1,6 @@
 # Analisi 2024: malanni in primavera, il miglior periodo in estate
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in `2024/`, con note dell'atleta dopo quasi ogni seduta. Anno precedente: [2023](analisi-2023.md) · successivo: [2025](analisi-2025.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella, con note dell'atleta dopo quasi ogni seduta. Anno precedente: [2023](../2023/analisi-2023.md) · successivo: [2025](../2025/analisi-2025.md).
 
 ## I numeri
 - **92 attività, 579 km**, 36 settimane attive. Lungo più lungo: 10 km (14 e 29 set, 6 e 20 ott).

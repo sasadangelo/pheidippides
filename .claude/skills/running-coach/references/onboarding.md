@@ -69,8 +69,8 @@ A long Garmin history takes many calls and a long time. Don't download it all at
    the recent window, the previous months included):
    task "sync history <year>", into `history/<year>/`, never into `training-log/`. Find the first activity date first, so the coach knows where the history
    ends. Stop and resume on Garmin errors or rate limits; skip years already present.
-3. **One analysis per year** (`history/analisi-<year>.md`) as each year lands, and the overview
-   in `history/README.md`. Ask the athlete about the gaps and the peaks while the year is fresh.
+3. **One analysis per year** (`history/<year>/analisi-<year>.md`, next to that year's weeks) as
+   each year lands, and the overview in `history/README.md`. Ask the athlete about the gaps and the peaks while the year is fresh.
 
 Tell the athlete what was synced (date ranges, activity counts) and what is still to come.
 Earlier apps that are not in Garmin (e.g. phone apps) are noted in the history, not imported.

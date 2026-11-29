@@ -36,7 +36,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Ha sempre funzionato: struttura, misurare e scrivere, recupero prima delle gare, correre al mattino
 - Altri sport: nessuno
 
-## Obiettivi (dettagli in long-term-goals.md)
+## Obiettivi (dettagli in season-plan.md)
 - Priorità: prima la salute, poi la prestazione
 - Prossimo: Best Woman 10K 2026-12-06, tutta o quasi di corsa
 - Poi: 5K sotto 30' (2027-03-13) · 10K sotto 1h (2027-05-02) · 10K sotto 55' (dic 2027) · prima mezza (feb 2028)

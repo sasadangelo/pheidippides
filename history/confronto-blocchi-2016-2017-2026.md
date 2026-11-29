@@ -1,6 +1,6 @@
 # Confronto: tre blocchi di 11 settimane (2016, 2017, 2026)
 
-**Analisi dell'11 novembre 2026.** Dati Garmin in `2016/`, `2017/` e `../training-log/`. Vedi anche: [analisi 2016](analisi-2016.md) · [analisi 2017](analisi-2017.md) · [pattern ricorrenti](pattern-ricorrenti.md).
+**Analisi dell'11 novembre 2026.** Dati Garmin in `2016/`, `2017/` e `../training-log/`. Vedi anche: [analisi 2016](2016/analisi-2016.md) · [analisi 2017](2017/analisi-2017.md) · [pattern ricorrenti](pattern-ricorrenti.md).
 
 **La domanda:** rispetto al 2016-2017 sto meglio o peggio? E mi alleno meglio o peggio?
 

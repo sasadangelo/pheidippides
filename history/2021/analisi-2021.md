@@ -1,6 +1,6 @@
 # Analisi 2021: avanti e indietro tra due metodi
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in `2021/`. Anno precedente: [2020](analisi-2020.md) · successivo: [2022](analisi-2022.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella. Anno precedente: [2020](../2020/analisi-2020.md) · successivo: [2022](../2022/analisi-2022.md).
 
 ## I numeri
 - **82 attività, 458 km**, 30 settimane attive. Lungo più lungo: 8 km.

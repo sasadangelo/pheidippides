@@ -1,6 +1,6 @@
 # Analisi 2019: la ripresa dopo l'intervento
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in `2019/`. Contesto da chiarire con l'atleta. Anno precedente: [2018](analisi-2018.md) · successivo: [2020](analisi-2020.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella. Contesto da chiarire con l'atleta. Anno precedente: [2018](../2018/analisi-2018.md) · successivo: [2020](../2020/analisi-2020.md).
 
 ## I numeri
 - **82 attività, 606 km**, 37 settimane attive. Lungo più lungo: 12 km (29 set).

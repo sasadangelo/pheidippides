@@ -1,6 +1,6 @@
 # Analisi 2022: l'anno quasi fermo
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in `2022/`. Anno precedente: [2021](analisi-2021.md) · successivo: [2023](analisi-2023.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella. Anno precedente: [2021](../2021/analisi-2021.md) · successivo: [2023](../2023/analisi-2023.md).
 
 ## I numeri
 - **28 attività, 142 km**, 13 settimane attive: l'anno con meno corsa.

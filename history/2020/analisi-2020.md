@@ -1,6 +1,6 @@
 # Analisi 2020: l'anno del metodo Maffetone
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in `2020/`. Anno precedente: [2019](analisi-2019.md) · successivo: [2021](analisi-2021.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella. Anno precedente: [2019](../2019/analisi-2019.md) · successivo: [2021](../2021/analisi-2021.md).
 
 ## I numeri
 - **81 attività, 478 km**, 25 settimane attive. Nessuna attività da gennaio ad aprile (stop iniziato a novembre 2019, poi lockdown).
