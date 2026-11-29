@@ -22,7 +22,7 @@ goes to health-log/running-economy.md. Heat, short sleep and fatigue raise HR
 and lower EF without economy getting worse: read 4-6 week trends.
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/calculate_economy.py
+    python3 .claude/skills/platform-sync/scripts/calculate_economy.py
 """
 
 import argparse

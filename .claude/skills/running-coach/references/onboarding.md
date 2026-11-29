@@ -10,8 +10,7 @@ than ~8 weeks, a goal date passed) and ask only about what changed.
 ## How to run it
 
 - **Pre-fill first.** Before asking anything, read what already exists: Garmin (once connected
-  and synced), `nutrition-log/nutrition-profile.json`, `nutrition-log/measurements.md`,
-  `history/`, `long-term-goals.md`. Show the pre-filled values and ask the athlete to
+  and synced) and `history/`. Show the pre-filled values and ask the athlete to
   confirm or correct them, rather than asking again.
 - **One section at a time**, in the order below. Wait for the answer before the next section.
   Sections 1-4 come first: the sync in section 4 pre-fills most of the rest.
@@ -26,7 +25,7 @@ than ~8 weeks, a goal date passed) and ask only about what changed.
 
 - First name and last name
 - Date of birth (the age is derived from it, not stored)
-- Sex (used by HR, body composition and nutrition formulas)
+- Sex (used by HR and body composition formulas)
 - Height (cm)
 - Weight (kg): the current value; history in section 2
 - Job: seated or active, usual stress, known peak periods of the year
@@ -35,19 +34,20 @@ than ~8 weeks, a goal date passed) and ask only about what changed.
 
 - **Weight**: from Garmin weigh-ins (`get_weigh_ins`, `get_body_composition`) when the athlete
   uses a connected scale, otherwise entered manually.
-- **Waist circumference**: manual, in `nutrition-log/measurements.md`.
+- **Waist circumference**: manual.
 - Ask how often they want to measure (e.g. weight weekly, waist monthly) and record it.
 
-The profile shows the latest value of each with its date. The history stays in
-`nutrition-log/`.
+The profile shows the latest value of each with its date. Every measurement (weight and
+waist) is recorded in `nutrition-log/measurements.md`, the single history of both.
 
 ## 3. Devices and platforms
 
 - **Platforms**: which ones the athlete uses. Supported for sync: Garmin Connect.
-- **Garmin connection**: follow `.claude/skills/garmin-sync/SKILL.md` (Setup). The athlete puts
-  the email and password in `.claude/skills/garmin-sync/.env` themselves; the first login may ask
-  for an MFA code in the terminal, then a cached token is reused.
-- **Devices**: list them from Garmin (`get_devices`) and confirm with the athlete:
+- **Garmin connection**: walk the athlete through the setup in
+  `.claude/skills/platform-sync/references/garmin.md` (One-Time Setup). The athlete puts the
+  email and password in `.claude/skills/platform-sync/.env` themselves; the first login may ask
+  for an MFA code in the terminal, so the athlete runs it once, then a cached token is reused.
+- **Devices**: read them from Garmin through the `platform-sync` skill and confirm with the athlete:
   - the watch (model, whether it has wrist running power);
   - HR sensors: wrist and/or chest strap (model), and **which one for which session type**
     (e.g. strap for intervals, wrist for easy runs). Wrist HR lags in pace changes, so this
@@ -58,15 +58,16 @@ The profile shows the latest value of each with its date. The history stays in
 
 ## 4. First sync: recent first, history later
 
+All syncs go through the `platform-sync` skill, so the raw data stays out of the conversation.
 A long Garmin history takes many calls and a long time. Don't download it all at once:
 
-1. **Recent window first** (~3 months, Monday to Sunday weeks): activities into `training-log/`
-   with `garmin_sync_weeks.py --start-date <Monday ~12 weeks ago>`, which also syncs the health
-   data (resting HR, HRV, sleep) for the same days. This is enough to set the zones, read the
-   current load and start coaching.
-2. **History afterwards, newest year first**, in small chunks over later sessions:
-   `garmin_sync.py --output-dir history/<year> ...` one week at a time, never into
-   `training-log/`. Find the first activity date first, so the coach knows where the history
+1. **Recent window first** (the last 3-4 weeks, Monday to Sunday): activities into
+   `training-log/` (task: "sync, first sync from <Monday 4 weeks ago>"), which also
+   syncs the health data (resting HR, HRV, sleep) for the same days. This is enough to read the
+   current load and recovery and start coaching; zones are confirmed as the history comes in.
+2. **History afterwards, newest first**, in small chunks over later sessions (everything before
+   the recent window, the previous months included):
+   task "sync history <year>", into `history/<year>/`, never into `training-log/`. Find the first activity date first, so the coach knows where the history
    ends. Stop and resume on Garmin errors or rate limits; skip years already present.
 3. **One analysis per year** (`history/analisi-<year>.md`) as each year lands, and the overview
    in `history/README.md`. Ask the athlete about the gaps and the peaks while the year is fresh.
@@ -110,7 +111,8 @@ stage and prior base, not calendar weeks.
 - **Priority**: health or performance first, in the athlete's own words; it decides every
   conflict later.
 - Short term: the next race or goal (name, date, distance, target).
-- Long term: link `long-term-goals.md` when it exists, otherwise write the goals there.
+- Long term: in the athlete's own words. They are agreed and written down in season planning
+  (`season-plan.md`); the profile only links them.
 - What would make this season a success.
 
 ## 8. Availability and life
@@ -177,7 +179,7 @@ updated: YYYY-MM-DD
 - Frequency: weight weekly, waist monthly · History: nutrition-log/measurements.md
 
 ## Devices and platforms
-- Platforms: Garmin Connect (sync: garmin-sync, credentials in .env)
+- Platforms: Garmin Connect (sync: platform-sync, credentials in .env)
 - Watch: model, wrist power yes/no; worn at night: always / sometimes
 - HR: wrist for ...; chest strap (model) for ...
 - Sync: training-log from YYYY-MM-DD; history in history/ YYYY-YYYY (still to sync: ...)
@@ -198,7 +200,7 @@ updated: YYYY-MM-DD
 ## Goals
 - Priority: health first / performance first
 - Next: race, date, distance, target
-- Long term: long-term-goals.md
+- Long term: season-plan.md
 - Success this season: ...
 
 ## Availability and life

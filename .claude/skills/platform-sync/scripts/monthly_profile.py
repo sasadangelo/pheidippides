@@ -15,7 +15,7 @@ health-log/monthly-profile.md and an SVG radar of the last three months (the mon
 health-log/monthly-profile.svg (embedded by the dashboard).
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/monthly_profile.py
+    python3 .claude/skills/platform-sync/scripts/monthly_profile.py
 """
 
 import argparse

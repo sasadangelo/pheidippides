@@ -4,12 +4,10 @@
       "Bash(python:*)",
       "Skill(skill-creator)",
       "Bash(python3:*)",
-      "Skill(training-plan)",
       "Bash(chmod:*)",
       "Bash(mkdir:*)",
       "Skill(running-coach)",
-      "Skill(training-dashboard)",
-      "Skill(garmin-sync)"
+      "Skill(platform-sync)"
     ],
     "deny": [],
     "ask": []

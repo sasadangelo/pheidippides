@@ -81,7 +81,7 @@ try:
 except ImportError:
     print(
         "Missing dependency 'garminconnect'. Install with:\n"
-        "    pip install -r skills/garmin-sync/requirements.txt",
+        "    pip install -r skills/platform-sync/requirements.txt",
         file=sys.stderr,
     )
     sys.exit(1)

@@ -34,7 +34,7 @@ an absolute error of a few ml/kg/min; a field test (e.g. 7-minute test) or a
 lab CPET is the independent check.
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/calculate_vo2max.py
+    python3 .claude/skills/platform-sync/scripts/calculate_vo2max.py
 """
 
 import argparse

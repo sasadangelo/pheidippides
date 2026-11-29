@@ -25,8 +25,8 @@ each long run's section in training-log/week-N.md gets "**Decoupling**:" and
 (re-running replaces all of them, so it is safe after every garmin_sync).
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/calculate_endurance_score.py
-    python3 .claude/skills/garmin-sync/scripts/calculate_endurance_score.py --date 2026-10-18
+    python3 .claude/skills/platform-sync/scripts/calculate_endurance_score.py
+    python3 .claude/skills/platform-sync/scripts/calculate_endurance_score.py --date 2026-10-18
 """
 
 import argparse

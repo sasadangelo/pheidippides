@@ -22,7 +22,7 @@ Each scored session gets a "**CS**:" line in training-log/week-N.md, and the
 full breakdown goes to health-log/capacity-score.md.
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/calculate_capacity_score.py
+    python3 .claude/skills/platform-sync/scripts/calculate_capacity_score.py
 """
 
 import argparse

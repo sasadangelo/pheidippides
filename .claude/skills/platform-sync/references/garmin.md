@@ -1,19 +1,19 @@
----
-name: garmin-sync
-description: Downloads and syncs training data from Garmin Connect, and pushes the planned workouts of the current week to the Garmin calendar so the watch downloads them using a local Python script (no MCP server required). Running it with no arguments (e.g. "/garmin-sync") auto-syncs every week missing from training-log/ since the last sync, using a continuous Monday-Sunday weekly cadence independent of the training plan's own week numbering. This is ONE option for importing training data - athletes can also use manual logs, other platforms, or provide data conversationally. Use this skill specifically when the athlete wants to sync from Garmin or when the running-coach indicates Garmin as the chosen data source. Stores activities in the training-log folder as markdown, with a section per activity including lap-by-lap detail and a run/walk time split.
----
+# Garmin Connect
 
-# Garmin Training Log Sync
+Reference for the `platform-sync` subagent: how to sync activities and health from Garmin
+Connect and push planned workouts to the Garmin calendar. The subagent can't talk to the
+athlete: whatever needs the athlete (setup, credentials, MFA, a first start date, a dry-run to
+confirm) goes back to the coach as an open point.
 
 ## Overview
 
-This skill downloads training data from Garmin Connect and creates weekly markdown summaries in the `training-log` folder. It uses the `garminconnect` Python library directly (via `scripts/garmin_sync.py`) rather than an MCP server.
+This connector downloads training data from Garmin Connect and creates weekly markdown summaries in the `training-log` folder. It uses the `garminconnect` Python library directly (via `scripts/garmin_sync.py`) rather than an MCP server.
 
 Each activity gets its own section with distance, duration, pace, a run/walk time split, heart rate, running power (average, normalized, % of threshold, power zone and W/kg, from `power` in `.claude/training-zones.yaml`), the athlete's own RPE rating, any Garmin note, and (when the activity has more than one lap) a lap-by-lap table with a per-lap Power column - useful for checking pace consistency across interval/tempo reps. The sync also maintains `health-log/daily-health.md` with daily resting heart rate, overnight HRV, and sleep summaries.
 
 There are two ways to run it:
-- **Auto-sync (default)**: the athlete just says "/garmin-sync" or "sync my training" with no week number. Syncs every missing/stale week since the last sync automatically - see "Auto-Sync Workflow" below.
-- **Single week**: the athlete names a specific week - see "Single-Week Workflow" below.
+- **Auto-sync (default)**: the task is "sync" with no week number. Syncs every missing/stale week since the last sync automatically - see "Auto-Sync Workflow" below.
+- **Single week**: the task names a specific week or date range - see "Single-Week Workflow" below.
 
 **Note**: This is a Garmin-specific data import tool. The running coach system also supports:
 - Manual training logs - athlete creates markdown files directly
@@ -25,29 +25,29 @@ Before the first sync, make sure the athlete has:
 
 1. **Installed dependencies**:
    ```bash
-   pip install -r .claude/skills/garmin-sync/requirements.txt
+   pip install -r .claude/skills/platform-sync/requirements.txt
    ```
 
-2. **Provided Garmin credentials**, either as environment variables or in a `.env` file in `.claude/skills/garmin-sync/` (copy `.claude/skills/garmin-sync/.env.sample`):
+2. **Provided Garmin credentials**, either as environment variables or in a `.env` file in `.claude/skills/platform-sync/` (copy `.claude/skills/platform-sync/.env.example`):
    ```
    GARMIN_EMAIL=their-email@example.com
    GARMIN_PASSWORD=their-password
    ```
 
-If either step hasn't been done, walk the athlete through it before attempting a sync. Never ask the athlete to paste their password into the chat - they should set it via the `.env` file or an exported environment variable themselves.
+If either step hasn't been done, stop and report it to the coach, who walks the athlete through it. The athlete never pastes the password into the chat: they set it in the `.env` file or an exported environment variable themselves.
 
 ## Auto-Sync Workflow
 
-Use this when the athlete invokes the skill with no specific week (e.g. "/garmin-sync", "sync my training", "download my missing weeks").
+Use this when the task gives no specific week (e.g. "sync", "sync the missing weeks").
 
 ### 1. Confirm setup
 
-Same one-time setup as above (dependencies + credentials) - if either is missing, walk the athlete through it first.
+Same one-time setup as above (dependencies + credentials) - if either is missing, stop and report it.
 
 ### 2. Run the auto-sync script
 
 ```bash
-python3 .claude/skills/garmin-sync/scripts/garmin_sync_weeks.py
+python3 .claude/skills/platform-sync/scripts/garmin_sync_weeks.py
 ```
 
 `training-log/week-N.md` numbering is a **continuous log of real calendar weeks** - it is independent of the training plan's own "Settimana N" phase numbering, since the athlete may have started logging before the formal plan began. This script:
@@ -68,38 +68,34 @@ After the health sync (step 5), update `heart_rate.resting_average` in `.claude/
 
 The Garmin sync does **not** update the athlete's maximum heart rate, though. It updates resting heart rate, HRV, and sleep, but FC max must be explicitly provided or confirmed by the athlete before `.claude/training-zones.yaml` is changed. Do not infer FC max from a single activity or from an estimated maximum.
 
-**If it errors that training-log is empty and no `--start-date` was given**: this is the very first sync - there's no way to know when the athlete's log should begin. Ask the athlete what calendar date their first training week should start on, then run:
+**If it errors that training-log is empty and no `--start-date` was given**: this is the very first sync - there's no way to know when the athlete's log should begin. Use the start date in the task (onboarding gives the Monday 4 weeks ago); if there is none, report it as an open point. Then run:
 ```bash
-python3 .claude/skills/garmin-sync/scripts/garmin_sync_weeks.py --start-date YYYY-MM-DD
+python3 .claude/skills/platform-sync/scripts/garmin_sync_weeks.py --start-date YYYY-MM-DD
 ```
-(add `--week-start sunday` if their weeks run Sunday-Saturday instead of Monday-Sunday). After that first run, subsequent `/garmin-sync` calls need no extra arguments - they continue from the last synced week automatically.
+(add `--week-start sunday` if their weeks run Sunday-Saturday instead of Monday-Sunday). After that first run, later syncs need no extra arguments - they continue from the last synced week automatically.
 
 ### 3. Report the Result
 
-Tell the athlete which week(s) were synced (with date ranges) and, for each, the activity count from the script output. If nothing was pending, say training-log is already up to date. If a week failed (e.g. login/MFA issue), surface the error and stop rather than silently skipping.
+Report which week(s) were synced (with date ranges) and, for each, the activity count from the script output. If nothing was pending, say training-log is already up to date. If a week failed (e.g. login/MFA issue), surface the error and stop rather than silently skipping.
 
 ## Single-Week Workflow
 
-Use this when the athlete names a specific week to sync.
+Use this when the task names a specific week to sync.
 
-### 1. Get Week Number from User
+### 1. Get the Week Number
 
-Ask the user which training week to sync:
-
-- Prompt: "Which training week would you like to sync? (e.g., 1, 2, 3)"
-- Store this number as the week identifier (`--week`)
-- The file will be saved as `training-log/week-{n}.md`
+Take the week number from the task (`--week`); the file is saved as `training-log/week-{n}.md`.
 
 ### 2. Determine the Date Range
 
-By default the script looks back 7 days from today. If the athlete wants a specific week, ask for start/end dates instead (`--start-date` / `--end-date`, format `YYYY-MM-DD`).
+By default the script looks back 7 days from today. For a specific week, use the start/end dates in the task (`--start-date` / `--end-date`, format `YYYY-MM-DD`).
 
 ### 3. Run the Sync Script
 
 Run it via Bash from the project root:
 
 ```bash
-python3 .claude/skills/garmin-sync/scripts/garmin_sync.py --week <n> [--days 7] [--start-date YYYY-MM-DD --end-date YYYY-MM-DD] [--unit mi|km] [--min-distance-km 0.8]
+python3 .claude/skills/platform-sync/scripts/garmin_sync.py --week <n> [--days 7] [--start-date YYYY-MM-DD --end-date YYYY-MM-DD] [--unit mi|km] [--min-distance-km 0.8]
 ```
 
 The script will:
@@ -108,28 +104,28 @@ The script will:
 3. Drop stray sub-threshold activities (default under 0.8km - accidental watch start/stop blips, not real sessions); it prints which ones it ignored
 4. For each remaining activity, fetch lap splits via `get_activity_splits` (shown only when there's more than one lap) and compute a run/walk time split from second-by-second speed samples via `get_activity_details`
 5. Fetch the athlete's post-run self-evaluation via `get_activity` (`summaryDTO.directWorkoutRpe`, 10-100 scale, and `directWorkoutFeel`, 0-100): written as `**RPE**` (1-10), `**sRPE**` (Foster session load = RPE x minutes) and `**Sensazione**` when the athlete rated the run
-5b. Fetch the weather at the start of each run via `get_activity_weather` (nearest station, for this athlete Roma Fiumicino airport; imperial units converted to Celsius): written as `**Meteo**` with temperature, apparent temperature, dew point, humidity, sky and the summer heat band (`caldo` / `molto caldo`, thresholds in `multi-year-periodization.md`, P4). It is shade air temperature at a sea-ventilated airport, so running in the sun feels 3-5°C hotter; dew point is the reliable value
+5b. Fetch the weather at the start of each run via `get_activity_weather` (nearest station, for this athlete Roma Fiumicino airport; imperial units converted to Celsius): written as `**Meteo**` with temperature, apparent temperature, dew point, humidity, sky and the summer heat band (`caldo` / `molto caldo`, thresholds in `season-plan.md`, P4). It is shade air temperature at a sea-ventilated airport, so running in the sun feels 3-5°C hotter; dew point is the reliable value
 6. Write `training-log/week-{n}.md` with one section per activity, including Garmin's calorie estimate when available, plus weekly totals (average RPE and total sRPE over rated activities)
 
 Daily recovery and sleep data can be synced directly with:
 ```bash
-python3 .claude/skills/garmin-sync/scripts/garmin_sync_health.py --start-date YYYY-MM-DD [--end-date YYYY-MM-DD]
+python3 .claude/skills/platform-sync/scripts/garmin_sync_health.py --start-date YYYY-MM-DD [--end-date YYYY-MM-DD]
 ```
 It writes `health-log/daily-health.md`. The displayed acceptable ranges are rolling 7-day average +/- 1 rolling standard deviation, requiring at least three observations. They are descriptive wearable-data baselines, not medical thresholds.
 
 After this, also update `heart_rate.resting_average` in `.claude/training-zones.yaml` to the current 7-day resting HR mean and run `python3 .claude/scripts/calculate_hr_zones.py` (see the note in the Auto-Sync Workflow above) so the zones stay current. FC max still requires explicit athlete confirmation before changing it.
 
-**If the script errors on login**: Garmin occasionally requires an MFA code on first login from a new machine; the `garminconnect` library will prompt for it interactively in the terminal. Subsequent runs reuse the cached token in `GARMINTOKENS` (default `~/.garmin-running-coach-tokens`) and won't prompt again. If you see a 401 immediately after "Logging in...", the cached token directory is usually stale or was written by a different tool/library version - delete it (or point `GARMINTOKENS` at a fresh directory) and retry. Don't point `GARMINTOKENS` at a directory shared with another Garmin integration - incompatible cached tokens there cause exactly this kind of confusing failure.
+**If the script errors on login**: Garmin occasionally requires an MFA code on first login from a new machine; the `garminconnect` library prompts for it interactively in the terminal, so the athlete must run that first login themselves (report it to the coach with the command). Subsequent runs reuse the cached token in `GARMINTOKENS` (default `~/.garmin-running-coach-tokens`) and won't prompt again. If you see a 401 immediately after "Logging in...", the cached token directory is usually stale or was written by a different tool/library version - delete it (or point `GARMINTOKENS` at a fresh directory) and retry. Don't point `GARMINTOKENS` at a directory shared with another Garmin integration - incompatible cached tokens there cause exactly this kind of confusing failure.
 
-**If dependencies are missing**: the script will tell you to `pip install -r .claude/skills/garmin-sync/requirements.txt`.
+**If dependencies are missing**: the script will tell you to `pip install -r .claude/skills/platform-sync/requirements.txt`.
 
 ### 4. Read the Result
 
-Read `training-log/week-{n}.md` to confirm the sync worked and to hand off into a coaching session if that's what the athlete wants next.
+Read `training-log/week-{n}.md` to confirm the sync worked.
 
 ### 5. Provide Summary
 
-After syncing, tell the athlete:
+After syncing, report:
 - Week number and date range covered
 - Number of activities synced (and how many stray blips were ignored, if any)
 - File location (`training-log/week-{n}.md`)
@@ -137,7 +133,7 @@ After syncing, tell the athlete:
 
 ## Push Workouts Workflow
 
-Use this when the athlete wants the planned sessions on the watch (e.g. asks to upload or send the week's workouts to Garmin or the watch). It goes the other way from the sync: the plan becomes structured workouts in the Garmin Connect calendar, and the watch downloads them on its next sync.
+Use this when the task is to put planned sessions on the watch (the coach sends the sessions or the week to push). It goes the other way from the sync: the plan becomes structured workouts in the Garmin Connect calendar, and the watch downloads them on its next sync.
 
 ### 1. Translate the current week of `training-plan.md`
 
@@ -153,11 +149,11 @@ Take the sessions from today to the end of the current plan week (the next week 
 ### 2. Preview, then push
 
 ```bash
-python3 .claude/skills/garmin-sync/scripts/garmin_workouts.py push <spec.json> --dry-run
-python3 .claude/skills/garmin-sync/scripts/garmin_workouts.py push <spec.json>
+python3 .claude/skills/platform-sync/scripts/garmin_workouts.py push <spec.json> --dry-run
+python3 .claude/skills/platform-sync/scripts/garmin_workouts.py push <spec.json>
 ```
 
-Show the athlete the dry-run preview before the real push. The push first removes every managed workout dated before today (unscheduled from the calendar and deleted from the workout library - the recorded activity stays), then replaces any managed workout already on the same date **and of the same sport**, so pushing a revised week never leaves duplicates and a strength session never removes the run of the same day. Only workouts carrying the `[running-coach-ai]` marker in their description are ever touched; workouts the athlete made by hand stay.
+Run the dry-run first and check it matches the plan; push for real only when the task says the athlete agreed, otherwise return the preview to the coach. The push first removes every managed workout dated before today (unscheduled from the calendar and deleted from the workout library - the recorded activity stays), then replaces any managed workout already on the same date **and of the same sport**, so pushing a revised week never leaves duplicates and a strength session never removes the run of the same day. Only workouts carrying the `[running-coach-ai]` marker in their description are ever touched; workouts the athlete made by hand stay.
 
 Other commands: `cleanup [--before YYYY-MM-DD] [--dry-run]` removes past managed workouts without pushing, `list` shows the managed workouts in the calendar.
 
@@ -171,12 +167,12 @@ Laps are fetched for every activity and shown whenever there's more than one (a 
 
 ## Files
 
-- **scripts/garmin_sync.py**: Standalone script - logs in to Garmin Connect, fetches a week of activities, drops stray blips, pulls lap splits and a run/walk split for each, and writes `training-log/week-{n}.md`. Run with `--help` for all options. No database or external services are used; it depends only on `garminconnect` and `python-dotenv`.
+- **scripts/garmin_sync.py**: Standalone script - logs in to Garmin Connect, fetches a week of activities, drops stray blips, pulls lap splits and a run/walk split for each, and writes `training-log/week-{n}.md`, keeping the coach's `## Coach Review` section at the end of an existing file. Run with `--help` for all options. No database or external services are used; it depends only on `garminconnect` and `python-dotenv`.
 - **scripts/garmin_sync_weeks.py**: Continues `training-log/`'s week numbering forward in fixed 7-day (Monday-Sunday by default) blocks from the last synced week, re-syncing the current in-progress week too, and calls `garmin_sync.py` for each one. Needs `--start-date` only on the very first run (empty training-log). Also documents the week-start convention in `training-plan.md` if missing. Stdlib only - no extra dependencies. Run with `--dry-run` to preview without hitting Garmin, or `--help` for all options.
 - **scripts/garmin_sync_health.py**: Fetches daily resting heart rate, overnight HRV, and daily sleep summaries, then writes rolling 7-day baselines to `health-log/daily-health.md`.
 - **scripts/garmin_workouts.py**: Uploads planned workouts from a SPEC JSON to the Garmin Connect calendar (`push`), removes managed workouts whose day has passed (`cleanup`), lists them (`list`). Run with `--help` for all options.
-- **requirements.txt**: Python dependencies for this skill.
-- **.env.sample**: Template for the `GARMIN_EMAIL` / `GARMIN_PASSWORD` / `GARMINTOKENS` environment variables.
+- **requirements.txt**: Python dependencies.
+- **.env.example**: Template for the `GARMIN_EMAIL` / `GARMIN_PASSWORD` / `GARMINTOKENS` environment variables.
 
 ## Running power
 

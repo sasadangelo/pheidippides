@@ -1,6 +1,6 @@
-# Paces and Heart Rate: Method
+# Training Rules: Paces, Heart Rate and Sessions
 
-Shared reference for the `training-plan` skill (setting and revising paces) and the `running-coach` skill (judging sessions against them). It holds the **rules**. The athlete's current **numbers** live in one place only:
+The rules for building the weeks and the single sessions of a training plan: pace categories, where paces come from, HR, session limits and when paces change. Shared reference for the `running-coach` modes: training planning (setting paces, building weeks and sessions), session and week reviews (judging them against the plan), adapt. It holds the **rules**. The athlete's current **numbers** live in one place only:
 
 - `training-plan.md`, section "Ritmi e FC di Riferimento": the current pace table and HR zones.
 - `.claude/training-zones.yaml`: HR max, resting HR average, threshold HR, threshold pace.
@@ -37,7 +37,7 @@ Pick the case that fits the athlete. When several sources exist, the priority is
 - Sessions by **time**, not distance or pace: at least **30 minutes** of continuous movement.
 - Run at a **conversational pace** (talk test: full sentences without gasping). When running is no longer possible at that pace, walk, then run again. Progression = less walking, then the same 30' all running, then longer.
 - **No HR targets** at this stage: a beginner's HR is unstable (it jumps with small pace changes, heat, nerves), so it would mislead more than help. No pace targets either.
-- The distance-based interval rule of the `training-plan` skill does not apply here: there are no intervals yet.
+- The distance-based interval rule (section 8) does not apply here: there are no intervals yet.
 - Once the athlete runs 30' continuously, schedule a first benchmark (a 3-5 km time trial or a local race, run all-out but evenly) to get a VDOT and move to case b.
 
 ### a2. Returning after a break of 3-4 weeks or more
@@ -47,17 +47,17 @@ Pick the case that fits the athlete. When several sources exist, the priority is
 
 ### b. Experienced runner with a recent race
 - Take a race run **all-out** in the last ~6-8 weeks, on the athlete's own watch (GPS distance and run time; the official time is only a note).
-- Find the VDOT in table A1 (interpolate between rows) and read the paces from table A2. The VDOT formula is also `vdot()` in `.claude/skills/garmin-sync/scripts/calculate_threshold.py`.
+- Find the VDOT in table A1 (interpolate between rows) and read the paces from table A2. The VDOT formula is also `vdot()` in `.claude/skills/platform-sync/scripts/calculate_threshold.py`.
 - An old race (months ago, or after a break) gives a ceiling, not the current level: start a VDOT point or two lower and confirm with a threshold test.
 - **Threshold pace from a race** (athlete's decision, 2026-11-18): a continuous race of ~30-60 minutes gives the threshold directly, as the Garmin average pace (GPS distance / watch time), the same Friel reading that gives the threshold HR as the average HR. Don't derive it from the VDOT (it assumes an all-out race: the Rome 5K at 6:18/km would become a 6:33 threshold), don't scale race samples to the threshold HR (race HR drift makes it look slower), and never use the official time in any pace calculation.
 
 ### c. Runs regularly, recorded sessions but no recent race
-- Sync the sessions with the `garmin-sync` skill.
+- Sync the sessions with the `platform-sync` skill.
 - Estimate threshold pace from steady efforts near threshold HR (`calculate_threshold.py` does this on Tempo sessions), then find the VDOT whose T pace matches and take the other paces from that row.
 - Mark these paces as **provisional** and confirm them in the first weeks with a threshold test (2 km or 20' continuous at threshold HR).
 
 ### Rules for all cases
-- **The target time never sets paces.** It is only a realism check: compare it with table A1 at the current VDOT (or `training-plan/scripts/calculate_paces.py`).
+- **The target time never sets paces.** It is only a realism check: compare it with table A1 at the current VDOT (or `scripts/calculate_paces.py`, section 8).
 - **A race run below maximum gives a floor value.** Its VDOT underestimates fitness: check it against the HR. If at threshold HR the athlete ran faster than the formula's T pace, the HR evidence wins.
 - **Never lower paces on a formula alone.** Lower them only for real reasons (illness, long break, repeated failures to hold a pace at normal HR).
 - Calibrate to the athlete: the VDOT row is only the starting point. Move a band when the athlete's feedback and own data (reps, Tempo, HR, recovery) consistently show it, and write the reason in the plan.
@@ -119,3 +119,77 @@ Time limits, absolute limits and single-rep limits do not scale. When a session 
 - Explain deviations with context (heat, evening, stress, terrain, device) before calling them a problem.
 - After a race or test, apply section 5: say whether the paces change, and why, citing the evidence (VDOT, HR at threshold, Tempo estimates).
 - Flag sessions in the plan that break section 4.
+
+## 7. Weekly structure
+
+How many runs a week, which ones are quality, and in which order the session types enter the plan.
+
+### 7.1 Runs per week follow the volume
+
+Start with **3 runs a week**. Add a day only when the weekly volume needs it, not before:
+
+| Weekly volume | Runs per week |
+|---|---|
+| up to ~30-35 km | 3 |
+| from ~30-35 km | 4 |
+| from ~40-45 km | 5 |
+
+These thresholds are indicative: adapt them to the runner (age, history, injuries, time available, how they recover). The trigger is that the volume can no longer grow safely on the existing days (session limits, section 4), not the number itself.
+
+Rest days are the easy part of the week: with 3 runs and 4 rest days there is no need for an easy run to recover.
+
+### 7.2 Which runs are quality
+
+**Default: every run is a quality session.** With 3 runs:
+- **Long run**
+- **Threshold** (Tempo continuo or Tempo a ripetute)
+- **Reps** (Repetition or Interval)
+
+**If the runner does not tolerate 3 quality sessions**, replace one with an easy run. The week becomes:
+- Long run
+- Threshold **or** reps (alternating week by week, or as the phase requires)
+- Easy run
+
+**When a day is added (4th, 5th):**
+- if the runner already does 3 quality sessions, the new day is an **easy run**;
+- if the runner is on 2 quality sessions, the new day depends on what they tolerate: easy at first, a quality session again only once they handle it.
+
+The same rule applies to the 5th day.
+
+**Signs of not tolerating the load** (judge over 1-2 weeks, not one session):
+- sessions not completed, or paces not held at the usual HR;
+- resting HR above its 7-day range or HRV low for several days;
+- heavy legs or RPE higher than expected that persist into the next session;
+- niggles or pain that come back.
+
+Before cutting a quality session, try the lighter fixes: a recovery week, a shorter session, the slower half of the pace range.
+
+### 7.3 Order in which session types enter the plan
+
+Each step starts only when the previous one is handled well.
+
+1. **Base**: easy running only, at least 30 minutes, at conversational pace, walking when needed (beginners, and anyone returning after a break of 3-4 weeks or more: see section 2).
+2. **Strides**: short relaxed accelerations (60-100 m) after an easy run, once the runner runs 30 minutes continuously.
+3. **Threshold**, first as **Tempo a ripetute** (cruise intervals: short reps at T pace with short recoveries), then as **Tempo continuo** (a continuous block, grown over the weeks).
+4. **Repetition** (short reps, 200-400 m at R pace, full recovery).
+5. **Interval** (800 m and longer at I pace, reps of 3-5 minutes), starting from the shortest reps.
+
+The long run grows alongside, from the base phase on.
+
+A runner with a training history (case b or c in section 2) can start further along the sequence, at the step their recent training supports.
+
+## 8. Writing the sessions
+
+- **Intervals are distance-based** (e.g. 4 x 800 m, 3 x 1 km), never time-based (not 5 x 4'). Recoveries by distance or time, as the plan states. Exception: beginners in case a of section 2 run by time and have no intervals yet.
+- **Every quality session has three parts**: warm-up (distance + pace) → main set (reps x distance @ pace, recovery) → cool-down (distance + pace). The long run is one continuous run, without separate warm-up or cool-down.
+- **Format**, as in `training-plan.md`: `**<Session>**: 1km risc., 3 x 800m @ 5:35-5:55/km (rec. 4'), 1km def. — 5.60km, ~56min`, plus the purpose or the condition in italics when it matters.
+- **Weekly volume is computed, not guessed**: for each structured session run `scripts/interval_calculator.py` (in the `running-coach` skill directory) and add the easy and long runs, then check the week's total against the planned progression:
+
+  ```bash
+  python3 .claude/skills/running-coach/scripts/interval_calculator.py --unit km \
+    --warmup 1km --intervals 3 --interval-dist 800m --interval-pace 5:45 \
+    --recovery 0.4km --cooldown 1km --easy-pace 8:00
+  ```
+
+- **Target-time check**: `scripts/calculate_paces.py --distance <km> --time <time> --per-km` derives paces from a race time with Riegel's formula. Use it only as a cross-check of a target; when it disagrees with the VDOT tables, the tables win.
+- **Watch pace ranges** stay at least as wide as the athlete's preference in the profile (e.g. 20 s/km); a more prudent session shifts the range, it doesn't narrow it.

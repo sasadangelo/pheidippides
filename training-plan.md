@@ -1,6 +1,7 @@
 # Piano di Allenamento: Roma 5K (8 Nov) + Best Woman 10K (6 Dic)
+**Stato:** in corso (S14 di 14) · **Piano stagionale:** [season-plan.md](season-plan.md) (P1 · Autunno 2026)
 
-## Riepilogo Obiettivi
+## Obiettivi
 
 - **Gara 1**: Roma 5K — **8 novembre 2026** (domenica)
   - Obiettivo: correrla tutta di corsa continua, senza fermarsi — ✅ **raggiunto**: 32:28 sull'orologio su 5.17 km GPS, **6:18/km**, VDOT 29.2 (ufficiale 32:58 dallo sparo sui 5.00 km, solo come nota), progressiva con 4 km a soglia, RPE 3. Per passo, soglia e VDOT valgono distanza GPS e tempo dell'orologio: la soglia di gara è il passo medio Garmin (6:18/km), come la FC di soglia è la FC media (Friel)
@@ -10,9 +11,9 @@
 - **Giorni (dall'8 novembre, S11)**: martedì Ripetute, **venerdì Tempo** (spostato dal giovedì: il giovedì è in ufficio e il Tempo più lungo rischia di far arrivare tardi), domenica Lungo. Tre giorni di recupero tra Ripetute e Tempo, il sabato libero prima del Lungo. Nella settimana di gara (S14) lo shakeout resta al giovedì perché è breve
 - **Durata piano**: 14 settimane (10 verso la 5K + 4 verso la 10K)
 - **Settimane di allenamento**: da lunedì a domenica
-- **Obiettivi oltre questo piano**: vedi [long-term-goals.md](long-term-goals.md) (prima la salute, poi la prestazione)
+- **Obiettivi oltre questo piano**: vedi [season-plan.md](season-plan.md) (prima la salute, poi la prestazione)
 
-## Contesto e perché il piano è calibrato così
+## Contesto
 
 - **Storico**: 5K a marzo tutta di un fiato a 6:33/km (~32:45), 7.5K a 6:26/km, 10K a maggio in 1:11:00 (7:06/km). Stop da luglio per il caldo.
 - **Oggi**: 1 settimana di ripresa. Profilo attuale un po' particolare: la velocità/soglia a sforzo breve è già solida (1.5km consecutivi a 6:00/km, poi un calo fisiologico), e Garmin stima la soglia a 6:04/km — coerente. Ma la resistenza aerobica pura è ancora indietro: sulle uscite più lunghe la FC sale a 150-177 bpm anche a ritmi blandi (7:15-8:00/km), e il massimo corso finora è ~3.3km per uscita spezzati da diverse pause. È un pattern tipico dopo una pausa: la velocità/potenza neuromuscolare regge meglio della resistenza aerobica, che si ricostruisce più lentamente.
@@ -52,46 +53,31 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Revisione dei ritmi del 15 ottobre**: fasce di 400m, 800m e Tempo continuo riviste (appunti dell'11/10 nelle note di week-7, confermati dalle 8x400 del 13/10 a 2:08-2:14), FC max portata a 185, 1600m tolto dalle ripetute, recupero camminato ammesso sulle ripetute brevi. Dopo la Roma 5K si confronta il VDOT della gara con quello del test di soglia del 29/10 (6:15/km, VDOT ~30-31): la gara è progressiva, non a tutta, quindi il suo VDOT è un valore minimo. I ritmi si alzano solo se il VDOT della gara è più alto; se è più basso restano ancorati al test. Il primo VDOT vero arriverà da una gara corsa a fondo (la 5K di febbraio o la 10K, se chiusa forte).
 
-## Struttura del Piano
+## Struttura
 
-### Fase A — Ripresa (S1-S3, 2-20 set)
-**Focus**: consolidare ripetute/tempo ai ritmi reali e far crescere il lungo in corsa continua.
-
-### Fase B — Scarico (S4, 21-27 set)
-**Focus**: consolidare, ridurre volume ~15-20%, mantenere qualità.
-
-### Fase C — Sviluppo (S5-S7, 28 set-18 ott)
-**Focus**: estendere ripetute e blocchi tempo, allungare il lungo verso la distanza di gara.
-
-### Fase D — Scarico (S8, 19-25 ott)
-**Focus**: seconda settimana di scarico prima del test finale.
-
-### Fase E — Test e Rifinitura (S9, 26 ott-1 nov)
-**Focus**: settimana di carico dopo lo scarico: test del tempo continuo (2000m), ripetute 10x400 e lungo da 7km, nuovo picco.
-
-### Fase F — Scarico Gara 1 (S10, 2-8 nov)
-**Focus**: arrivare freschi. **Domenica 8 nov: Roma 5K.**
-
-### Fase G — Recupero breve (S11, 9-15 nov)
-**Focus**: mezza settimana di recupero. Corsa facile al posto delle ripetute, poi Tempo e lungo normali: la 5K è una tappa verso la 10K, non deve fermare la progressione.
-
-### Fase H — Sviluppo verso 10K (S12-S13, 16-29 nov)
-**Focus**: il lungo continuo cresce verso 7.5-8.5km, avvicinandosi alla distanza di gara; il Tempo continuo sale a 3000-3500m.
-
-### Fase I — Scarico Gara 2 (S14, 30 nov-6 dic)
-**Focus**: arrivare freschi. **Domenica 6 dic: Best Woman 10K.**
+| Mesociclo | Settimane | Fase | Focus |
+|---|---|---|---|
+| 1 (3+1) | S1-S3, 2-20 set | **A** — Ripresa | consolidare ripetute/tempo ai ritmi reali e far crescere il lungo in corsa continua. |
+| 1 (3+1) | S4, 21-27 set | **B** — Scarico | consolidare, ridurre volume ~15-20%, mantenere qualità. |
+| 2 (3+1) | S5-S7, 28 set-18 ott | **C** — Sviluppo | estendere ripetute e blocchi tempo, allungare il lungo verso la distanza di gara. |
+| 2 (3+1) | S8, 19-25 ott | **D** — Scarico | seconda settimana di scarico prima del test finale. |
+| 3 (1+1) | S9, 26 ott-1 nov | **E** — Test e Rifinitura | settimana di carico dopo lo scarico: test del tempo continuo (2000m), ripetute 10x400 e lungo da 7km, nuovo picco. |
+| 3 (1+1) | S10, 2-8 nov | **F** — Scarico Gara 1 | arrivare freschi. **Domenica 8 nov: Roma 5K.** |
+| 4 (3+1) | S11, 9-15 nov | **G** — Recupero breve | mezza settimana di recupero. Corsa facile al posto delle ripetute, poi Tempo e lungo normali: la 5K è una tappa verso la 10K, non deve fermare la progressione. |
+| 4 (3+1) | S12-S13, 16-29 nov | **H** — Sviluppo verso 10K | il lungo continuo cresce verso 7.5-8.5km, avvicinandosi alla distanza di gara; il Tempo continuo sale a 3000-3500m. |
+| 4 (3+1) | S14, 30 nov-6 dic | **I** — Scarico Gara 2 | arrivare freschi. **Domenica 6 dic: Best Woman 10K.** |
 
 ---
 
-## Programma Settimana per Settimana
+## Settimana per settimana
 
-### ✅ Settimana 1 (2-6 settembre) — Fase A — CONCLUSA
+### ✅ Settimana 1 (2-6 settembre) · Fase A
 **Volume programmato residuo**: 9.00 km + allunghi
 
 - **Tempo**: 1km risc., 2 x 1500m @ 6:00-6:20/km (rec. 3' riposo), 1km def. — 5.00km, ~37min
 - **Lungo**: 4km continui @ 7:15-7:40/km, partendo piano e chiudendo naturalmente — 4.00km + allunghi, ~30min; nessuna fermata programmata
 
-### ✅ Settimana 2 (7-13 settembre) — Fase A — CONCLUSA
+### ✅ Settimana 2 (7-13 settembre) · Fase A
 **Volume totale**: 12.40 km
 
 - **Ripetute**: 1km risc., 8 x 200m @ 5:20-5:30/km (rec. 1'), 1km def. — 3.60km, ~31min
@@ -100,7 +86,7 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Esito:** completate tutte e 3 le sedute previste. Lungo corso per 4.21 km senza fermate; volume Garmin della settimana: 11.90 km, inclusi 5 allunghi post-lungo.
 
-### ✅ Settimana 3 (14-20 settembre) — Fase A — CONCLUSA
+### ✅ Settimana 3 (14-20 settembre) · Fase A
 **Volume totale**: 13.00 km
 
 - **Ripetute**: 1km risc., 10 x 200m @ 5:20-5:30/km (rec. 1'), 1km def. — 4.00km, ~35min
@@ -109,7 +95,7 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Esito:** completate tutte e 3 le sedute previste. Lungo corso per 4.51 km (33:00, 7:20/km medio), seguito da 8 allunghi; volume Garmin della settimana: 14.38 km.
 
-### ✅ Settimana 4 — Scarico (21-27 settembre) — Fase B — CONCLUSA
+### ✅ Settimana 4 — Scarico (21-27 settembre) · Fase B
 **Volume totale**: 10.60 km (-18% rispetto a S3)
 
 **Scarico confermato:** riduzione del volume con intensità mantenuta. Rispetto a S3: 20% in meno di ripetute e 22% in meno di lungo. Nei ritmi resta nella parte iniziale delle fasce, senza cercare il limite più veloce.
@@ -122,7 +108,7 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Esito:** completate tutte e 3 le sedute previste. Corsa facile e lungo da 3.52 km ciascuno (7:09/km e 7:12/km medi); volume Garmin della settimana: 11.40 km.
 
-### ✅ Settimana 5 (28 settembre - 4 ottobre) — Fase C — CONCLUSA
+### ✅ Settimana 5 (28 settembre - 4 ottobre) · Fase C
 **Volume totale**: 14.20 km
 
 - **Ripetute**: 1km risc., 12 x 200m @ 5:20-5:30/km (rec. 1'), 1km def. — 4.40km, ~39min
@@ -131,7 +117,7 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Esito:** completate tutte e 3 le sedute previste. Tempo 3x800 a 6:04/6:00/6:05, primo Tempo interamente di corsa. Lungo corso per 5.01 km (35:53, 7:11/km medio, FC 149) con decoupling aerobico 2.1%, seguito da 7 allunghi e dal primo blocco di forza; volume Garmin della settimana: 16.17 km.
 
-### ✅ Settimana 6 (5-11 ottobre) — Fase C — CONCLUSA
+### ✅ Settimana 6 (5-11 ottobre) · Fase C
 **Volume totale**: 15.30 km
 
 - **Ripetute**: 1km risc., 15 x 200m @ 5:10-5:30/km (rec. 1'), 1km def. — 5.00km, ~46min
@@ -140,14 +126,14 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Esito:** completate tutte e 3 le sedute previste. Ripetute 15x200 con 14/15 in fascia (1:01-1:06). Tempo 2x1200 a 6:03/6:05, FC di picco 169-171. Lungo corso per 5.71 km (40:42, 7:09/km medio, FC 149, max 158) tutto di corsa, con FC ≤155 per il 98-99% del tempo e decoupling aerobico 4.3% (partenza un po' veloce ai km 2-3). Seguito da 8 allunghi e dal secondo blocco di forza; volume Garmin della settimana: 17.50 km.
 
-### ✅ Settimana 7 (12-18 ottobre) — Fase C
+### ✅ Settimana 7 (12-18 ottobre) · Fase C
 **Volume totale**: 16.80 km
 
 - **Ripetute**: 1km risc., 8 x 400m @ 5:10-5:30/km (rec. 2'), 1km def. — 5.20km, ~47min *(introduce il blocco da 400m, stesso volume di reps della settimana precedente)*
 - **Tempo**: 1km risc., 2 x 1500m @ 6:00-6:20/km (rec. 200m jog), 1km def. — 5.20km, ~36min
 - **Lungo**: 6.4km continui @ 7:15-7:40/km, partendo piano e chiudendo naturalmente — 6.40km, ~47min *(sessione più lunga della settimana, picco prima dello scarico)*
 
-### ✅ Settimana 8 — Scarico (19-25 ottobre) — Fase D
+### ✅ Settimana 8 — Scarico (19-25 ottobre) · Fase D
 **Volume totale**: 12.60 km (-25% rispetto a S7)
 
 **Tempo sostituito con corsa facile** (deciso l'11 ottobre, come nello scarico di S4): dopo S4, con il Tempo sostituito da una corsa facile, l'atleta è ripartito più fresco e S5 ha portato il miglior Tempo fino a quel momento. Lo scarico toglie quindi il lavoro a soglia e mantiene solo lo stimolo neuromuscolare delle ripetute. L'ultimo Tempo prima del test continuo da 2000m di S9 resta il 2x1500 di S7.
@@ -157,7 +143,7 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 - **Lungo**: 4.2km continui @ 7:15-7:40/km, partendo piano e chiudendo naturalmente — 4.20km, ~31min *(scarico: volume ridotto, corpo fresco in vista del test di S9)*
 - **Test di forza e mobilità** (prima misurazione, ~15 min, in un giorno senza corsa): vedi [health-log/strength-mobility.md](health-log/strength-mobility.md). Da ripetere ogni mese.
 
-### ✅ Settimana 9 (26 ottobre - 1 novembre) — Fase E — CONCLUSA
+### ✅ Settimana 9 (26 ottobre - 1 novembre) · Fase E
 **Volume totale**: 17.00 km (+1% rispetto a S7; il carico sale soprattutto in qualità: ripetute +25%, primo Tempo continuo)
 
 **Revisione dell'11 ottobre (S9-S13):** la 5K è una tappa verso la 10K. Nel piano originale il lungo restava sotto il picco di S7 (6.4km) per sei settimane, con tre settimane su quattro a carico ridotto. Ora restano lo scarico di S8 e l'avvicinamento alla gara di S10, il recupero post-gara si riduce a mezza settimana e il lungo riprende a crescere fino a 8.5km in S13 (mai più di +1km rispetto al lungo precedente). Dal test di S9 il Tempo diventa un blocco continuo che cresce di 500m a settimana: 2000, 2500, 3000, 3500m. **Condizione**: se la fascia plantare sx torna a farsi sentire al mattino, si torna ai volumi originali.
@@ -169,9 +155,9 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 - **Ven 30**: estrazione, nessuna corsa. **Sab 31 e dom 1**: riposo (al massimo una camminata), niente forza.
 - **Lungo** (dom 1): 7.0km continui @ 7:15-7:40/km — corso domenica 1 novembre per intero (7:16/km, FC 153, decoupling 0.7%), anziché ridotto a lunedì 2. Lo spostamento a lunedì non serve più.
 
-**Consuntivo S9**: 18.59 km (109% del piano), TSS 184, RPE medio 3.7. 10x400 tutte fra 2:07 e 2:17; test Tempo 2000 m a 6:10-6:14, soglia confermata a ~6:15/km.
+**Esito:** 18.59 km (109% del piano), TSS 184, RPE medio 3.7. 10x400 tutte fra 2:07 e 2:17; test Tempo 2000 m a 6:10-6:14, soglia confermata a ~6:15/km.
 
-### ✅ Settimana 10 — Gara 1 (2-8 novembre) — Fase F — CONCLUSA
+### ✅ Settimana 10 — Gara 1 (2-8 novembre) · Fase F
 **Volume totale (esclusa gara)**: ~3.40 km (il lungo spostato da S9 è stato corso domenica 1 novembre)
 
 - **Lunedì 2**: riposo dalla corsa (mobilità e stretching sì).
@@ -182,7 +168,7 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
   - *Perché non i primi 2 km a 7:00-7:30, come nel piano originale (decisione del 1/11):* quella partenza era pensata quando il lungo era di 4-5 km; oggi il lungo è di 7 km e il Tempo continuo a 6:12 è stato votato RPE 3. Correrla tutta non è più in dubbio, e una partenza così lenta falserebbe sia il VDOT sia la FC di soglia. Perché non a tutta: fascia plantare da far vedere, estrazione di una settimana prima, e una gara al massimo costerebbe una settimana di recupero.
   - **Condizione:** se in settimana la FC a riposo resta sopra 60 o l'HRV è bassa, si torna alla partenza prudente (7:00-7:30, si stringe negli ultimi 1-2 km) e la gara non si usa per i ritmi.
 
-### ✅ Settimana 11 — Recupero breve (9-15 novembre) — Fase G — CONCLUSA
+### ✅ Settimana 11 — Recupero breve (9-15 novembre) · Fase G
 **Volume totale**: 15.00 km
 
 - **Martedì — Corsa facile** (al posto delle ripetute, a 2 giorni dalla gara): 4.0km continui @ 7:35-8:13/km, FC ≤150 — 4.00km, ~30min
@@ -190,32 +176,32 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
   - **Esito: non completato**, primo allenamento interrotto da agosto. Primo km del blocco a 6:13 (FC 162), cioè dentro la fascia ma sul lato veloce. Fermata a 1.7 km, poi camminata e seduta tagliata (3.40 km in tutto, sensazione Garmin "Debole"). Causa principale probabile: **fatica residua**, cioè seconda seduta di soglia a 5 giorni dalla gara (la Roma 5K aveva gli ultimi km a soglia, FC 168), con un blocco più lungo di sempre e la giornata in ospedale martedì. Rispetto al test del 29/10 (1° km 6:10 a FC 164, sensazione "Forte") la FC del 1° km era uguale o più bassa (6:13 a FC 162), ma la sensazione era "Debole": è lo sforzo percepito a essere cambiato, non il cuore. Fattore secondario: abbigliamento troppo pesante (tuta e giubbino impermeabile con 20°C e rugiada 16°C), che però non ha alzato la FC. Gambe e fascia plantare stavano bene. Fermarsi è stata la scelta giusta.
 - **Lungo**: 6.5km continui @ 7:15-7:40/km, partendo piano e chiudendo naturalmente — 6.50km, ~48min; nessuna fermata programmata
 
-**Consuntivo S11**: 13.92 km (93% del piano), TSS 127, RPE medio 3.3. Corsa facile 4 km a 7:53 (FC 148, giornata in ospedale); Tempo 2500 m interrotto a 1.7 km (fatica residua a 5 giorni dalla gara); lungo 6.5 km a 7:11 con FC 148, decoupling 2.3%.
+**Esito:** 13.92 km (93% del piano), TSS 127, RPE medio 3.3. Corsa facile 4 km a 7:53 (FC 148, giornata in ospedale); Tempo 2500 m interrotto a 1.7 km (fatica residua a 5 giorni dalla gara); lungo 6.5 km a 7:11 con FC 148, decoupling 2.3%.
 
 **Modifica del 13 novembre (dopo il Tempo interrotto):**
 - **Regola post-gara.** Dopo una 5K corsa a tutta, niente soglia nei 5 giorni successivi: solo corsa facile e allunghi; il primo lavoro di qualità arriva dopo 7 giorni ed è leggero. Dopo una 5K progressiva come Roma, il Tempo a 5 giorni si può fare, ma senza progressione: si ripete il volume già fatto (o si fa a ripetute) nella fascia lenta. Mai un blocco "più lungo di sempre" nella settimana dopo una gara.
 - **La progressione del Tempo slitta di una settimana:** 2500 m in S12 (ripetizione di S11), 3000 m in S13. Il 3500 m esce dal piano prima della 10K.
 - **Fasce di passo sull'orologio sempre larghe 20"**: l'atleta segue l'avviso di fuori fascia, non una fascia da 10". Per una partenza più prudente si sposta tutta la fascia, non la si stringe.
 
-### ✅ Settimana 12 (16-22 novembre) — Fase H — CONCLUSA
+### ✅ Settimana 12 (16-22 novembre) · Fase H
 **Volume totale**: 17.20 km
 
 - **Ripetute**: 1km risc., 4 x 400m @ 5:20-5:40/km (rec. 2') + 2 x 800m @ 5:35-5:55/km (rec. 2'30"), 1km def. — 5.20km, ~46min
 - **Tempo**: 1km risc., 2500m continui @ 6:15-6:35/km, 1km def. — 4.50km, ~33min *(ripete il Tempo interrotto di S11, invece dei 3000m previsti; fascia spostata di 5" verso il lento, centro 6:25. I primi 500m del blocco volutamente lenti, anche a 6:35; FC oltre 165 nel primo km: rallentare)*
 - **Lungo**: 7.5km continui @ 7:15-7:40/km, partendo piano e chiudendo naturalmente — 7.50km, ~55min; nessuna fermata programmata
 
-**Consuntivo S12**: 18.41 km (107% del piano), TSS 178, RPE medio 4.0, tutte e 3 le sedute completate. Ripetute: 400 a 2:11 · 2:08 · 2:06 · 2:13, 800 a 4:41 · 4:39 (RPE 5). Tempo 2500 m a 6:23 · 6:22 · 6:32 con 284 W, la potenza di soglia (FC non valida, fascia guasta; RPE 4, fatto nel pomeriggio dopo la visita agonistica, idoneo). Lungo 7.5 km a 7:12 con FC 148, decoupling 1.5%, ES record 11.7; leggero fastidio alla fascia plantare a fine Tempo e lungo, sparito subito dopo.
+**Esito:** 18.41 km (107% del piano), TSS 178, RPE medio 4.0, tutte e 3 le sedute completate. Ripetute: 400 a 2:11 · 2:08 · 2:06 · 2:13, 800 a 4:41 · 4:39 (RPE 5). Tempo 2500 m a 6:23 · 6:22 · 6:32 con 284 W, la potenza di soglia (FC non valida, fascia guasta; RPE 4, fatto nel pomeriggio dopo la visita agonistica, idoneo). Lungo 7.5 km a 7:12 con FC 148, decoupling 1.5%, ES record 11.7; leggero fastidio alla fascia plantare a fine Tempo e lungo, sparito subito dopo.
 
-### ✅ Settimana 13 (23-29 novembre) — Fase H — CONCLUSA
+### ✅ Settimana 13 (23-29 novembre) · Fase H
 **Volume totale**: 19.10 km
 
 - **Ripetute**: 1km risc., 3 x 400m @ 5:20-5:40/km (rec. 3') + 3 x 800m @ 5:35-5:55/km (rec. 4'; nel 6x800 del 27/10/2017 era 3' di jog), 1km def. — 5.60km, ~56min; recuperi camminando, poi jog lentissimo se il respiro è tornato *(confermato dall'atleta il 22/11, anche se il 2° 800 di S12 è stato "tostissimo". Il 3° 800 si salta se a fine recupero la FC è ancora sopra 150 o se la fascia plantare si fa sentire; si interrompe se il passo scende sotto 5:55 o la tecnica si scompone. Se martedì è stato molto duro (RPE 7+), venerdì il Tempo resta a 2500m)*
 - **Tempo**: 1km risc., 3000m continui @ 6:15-6:35/km (la fascia del 2500 m di S12, decisa il 22/11), 1km def. — 5.00km, ~36min *(blocco continuo più lungo del piano; era 3500m prima del 13/11. Se il 2500m di S12 è stato faticoso, resta a 2500m; la fascia, 6:10-6:30 o 6:15-6:35, si decide dopo S12)*. **26/11, DOMS alle anche dopo le Ripetute:** controllo nel km di riscaldamento: se il fastidio si scioglie si va; se resta leggero si sta in alto nella fascia (6:30-6:35); se aumenta, 2500 m o rientro. Forza del venerdì a metà (2 serie, o senza gambe) per arrivare fresco al Lungo ([note](coaching-log/week-14-coaching-notes.md))
 - **Lungo**: 8.5km continui @ 7:15-7:40/km, partendo piano e chiudendo naturalmente — 8.50km, ~62min *(più lunga uscita del piano — ottimo indicatore di quanto potrai correre in gara)*. **Test dell'inclinazione del busto** (test 8 di [strength-mobility](health-log/strength-mobility.md)): video di 10-15" da dietro nei primi km e negli ultimi 500 m; si guarda se il busto pende a destra, di quanto, e se peggiora a fine corsa
 
-**Consuntivo S13**: 21.20 km (111% del piano), TSS 209, RPE medio 3.7, tutte e 3 le sedute completate. Ripetute 3x400 + 3x800 con i recuperi nuovi (3' e 4', camminati e poi corricchiati): "più alla mia portata", RPE 4; DOMS alle anche fino a giovedì. Tempo 3000 m a 6:23 · 6:23 · 6:19, FC 159→167, 281-291 W, RPE 4 (soglia stimata 6:22/km); leggero fastidio alla fascia plantare nel finale, sparito subito. Dopo, passeggiata di 1.5 km e crema: per la prima volta DOMS senza fastidio ([E12](teoria/esperimenti.md)). Lungo 8.5 km a 6:56 con FC 150 (max 158), decoupling 1.1%, ES record 13.6, EF record 0.937, RPE 3, dopo una giornata di viaggio e una notte corta (FC a riposo 59); km 2-4 a 6:44-6:51 passando tra i runner di una gara a Fiumicino ([E11](teoria/esperimenti.md)). Prima del lungo la mobilità; dopo, **allunghi** (i primi da S7) e la forza leggera senza lo step-up.
+**Esito:** 21.20 km (111% del piano), TSS 209, RPE medio 3.7, tutte e 3 le sedute completate. Ripetute 3x400 + 3x800 con i recuperi nuovi (3' e 4', camminati e poi corricchiati): "più alla mia portata", RPE 4; DOMS alle anche fino a giovedì. Tempo 3000 m a 6:23 · 6:23 · 6:19, FC 159→167, 281-291 W, RPE 4 (soglia stimata 6:22/km); leggero fastidio alla fascia plantare nel finale, sparito subito. Dopo, passeggiata di 1.5 km e crema: per la prima volta DOMS senza fastidio ([E12](teoria/esperimenti.md)). Lungo 8.5 km a 6:56 con FC 150 (max 158), decoupling 1.1%, ES record 13.6, EF record 0.937, RPE 3, dopo una giornata di viaggio e una notte corta (FC a riposo 59); km 2-4 a 6:44-6:51 passando tra i runner di una gara a Fiumicino ([E11](teoria/esperimenti.md)). Prima del lungo la mobilità; dopo, **allunghi** (i primi da S7) e la forza leggera senza lo step-up.
 
-### Settimana 14 — Gara 2 (30 novembre - 6 dicembre) — Fase I
+### Settimana 14 — Gara 2 (30 novembre - 6 dicembre) · Fase I
 **Volume totale (esclusa gara)**: ~3.80 km
 
 - **Martedì — Ripetute leggere**: 0.5km risc., 4 x 200m @ 5:10-5:30/km (rec. 1') + 1 x 400m @ 5:20-5:40/km (rec. 2'), 0.5km def. — 2.20km
@@ -322,9 +308,9 @@ Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni 
 
 ---
 
-## Note Importanti
+## Note
 
-- **Prontezza del giorno**: prima di ogni seduta si controllano FC a riposo, HRV, sonno, fascia plantare e sensazioni, e la seduta si adatta (0 segnali: da piano; 1: più leggera; 2 o più: corsa facile o riposo). Se i segnali durano 3 giorni o 2 sedute di fila vengono adattate, si anticipa lo scarico. Regola completa: [multi-year-periodization.md](multi-year-periodization.md), regola 9.
+- **Prontezza del giorno**: prima di ogni seduta si controllano FC a riposo, HRV, sonno, fascia plantare e sensazioni, e la seduta si adatta (0 segnali: da piano; 1: più leggera; 2 o più: corsa facile o riposo). Se i segnali durano 3 giorni o 2 sedute di fila vengono adattate, si anticipa lo scarico. Regola completa: [season-plan.md](season-plan.md), regole per ogni piano, regola 9.
 - **Il lungo è sempre una seduta unica in corsa continua**: non aggiungere riscaldamento o defaticamento separati. Il nuovo riferimento (7:15-7:40/km) non è un obbligo: parti piano e chiudi naturalmente; se non riesci a mantenere la corsa, rallenta o cammina.
 - **7:15-7:40/km è un riferimento realistico per la fase attuale**: se durante il lungo fai fatica, non forzare il ritmo. L'obiettivo principale è aumentare gradualmente i km corsi senza fermate programmate.
 - **Ripetute e tempo restano ai ritmi reali**: 200m a 5:10-5:30, 400m a 5:20-5:40, 800m a 5:35-5:55, Tempo a ripetute a 6:00-6:20 (puntando a 6:08-6:15), Tempo continuo a 6:10-6:30 (revisione del 15 ottobre). Se un giorno ti senti più lento (caldo, stanchezza), va bene rallentare 10-15 sec/km — l'importante è lo sforzo percepito, non il numero esatto.

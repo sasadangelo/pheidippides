@@ -13,7 +13,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Vita 1 volta al mese · Storico: Garmin (peso), nutrition-log/measurements.md (vita)
 
 ## Dispositivi e piattaforme
-- Piattaforma: Garmin Connect (sync: garmin-sync, credenziali nel .env)
+- Piattaforma: Garmin Connect (sync: platform-sync, credenziali nel .env)
 - Orologio: Forerunner 255 Music, potenza al polso (dati da giugno 2025); di notte quasi sempre, a volte no o allentato
 - FC: fascia Polar H9 solo nelle ripetute; polso per Tempo e lunghi
 - Forerunner 235 registrato su Garmin, non usato

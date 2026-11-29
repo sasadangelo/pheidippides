@@ -39,7 +39,7 @@ least RACE_MIN_MINUTES long:
 Nothing is changed automatically: plan paces and zones are updated by decision.
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/calculate_threshold.py
+    python3 .claude/skills/platform-sync/scripts/calculate_threshold.py
 """
 
 import argparse

@@ -6,7 +6,7 @@ enough for cardiovascular drift to show above noise (roughly 20+ minutes).
 It is not meaningful on interval/rep sessions with recovery breaks.
 
 Usage:
-    python3 .claude/skills/garmin-sync/scripts/calculate_decoupling.py --date 2026-09-13 --type resistenza
+    python3 .claude/skills/platform-sync/scripts/calculate_decoupling.py --date 2026-09-13 --type resistenza
 """
 
 import argparse

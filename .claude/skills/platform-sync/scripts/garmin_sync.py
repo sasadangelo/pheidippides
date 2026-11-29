@@ -39,7 +39,7 @@ try:
 except ImportError:
     print(
         "Missing dependency 'garminconnect'. Install with:\n"
-        "    pip install -r skills/garmin-sync/requirements.txt",
+        "    pip install -r skills/platform-sync/requirements.txt",
         file=sys.stderr,
     )
     sys.exit(1)
@@ -77,6 +77,10 @@ RUNNING_TYPE_KEYS = {
 DEFAULT_MIN_ACTIVITY_DISTANCE_KM = 0.8
 
 WALK_SPEED_THRESHOLD_M_S = 1.85  # ~9:00/km - below this a sample counts as walking
+
+# The coach writes session and week reviews under this heading at the end of
+# week-N.md. A re-sync rebuilds the Garmin part of the file and keeps it.
+COACH_REVIEW_HEADING = "## Coach Review"
 
 NGP_WINDOW_SECONDS = 30  # rolling-average window before the quartic mean, same convention as TrainingPeaks' NGP/NP
 
@@ -670,6 +674,16 @@ def parse_args():
     return parser.parse_args()
 
 
+def existing_coach_review(week_file: Path) -> str:
+    """Return the coach's review section of an existing week file, or "" if there is none."""
+    if not week_file.exists():
+        return ""
+    lines = week_file.read_text().splitlines()
+    for index, line in enumerate(lines):
+        if line.strip() == COACH_REVIEW_HEADING:
+            return "\n".join(lines[index:]).rstrip("\n") + "\n"
+    return ""
+
 def main():
     args = parse_args()
 
@@ -729,6 +743,10 @@ def main():
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path = output_dir / f"week-{args.week}.md"
+    coach_review = existing_coach_review(output_path)
+    if coach_review:
+        markdown = markdown.rstrip("\n") + "\n\n" + coach_review
+        print(f"  kept the {COACH_REVIEW_HEADING} section of {output_path}")
     output_path.write_text(markdown)
 
     print(f"\nWrote {output_path} ({len(enriched_activities)} activities)")

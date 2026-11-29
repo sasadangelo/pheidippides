@@ -11,7 +11,7 @@ Il progetto gira su [Claude Code](https://claude.com/claude-code). Ogni coach è
 <p align="center">
   <a href="https://code.claude.com"><img src="https://img.shields.io/badge/Claude%20Code-agenti%20e%20skill-D97757?style=flat-square" alt="Claude Code"></a>
   <a href="https://connect.garmin.com"><img src="https://img.shields.io/badge/Garmin-Connect-007CC3?style=flat-square&logo=garmin&logoColor=white" alt="Garmin Connect"></a>
-  <a href=".claude/skills/garmin-sync/requirements.txt"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
+  <a href=".claude/skills/platform-sync/requirements.txt"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
   <a href="teoria/README.md"><img src="https://img.shields.io/badge/teoria-18%20capitoli-b8932a?style=flat-square" alt="Teoria: 18 capitoli"></a>
 </p>
 
@@ -40,11 +40,11 @@ Nel 490 a.C. Fidippide corse da Maratona ad Atene per annunciare la vittoria, e 
 
 ## I coach
 
-Ogni coach è un agente (in [.claude/agents/](.claude/agents/)) con una skill che ne descrive il flusso di lavoro (in [.claude/skills/](.claude/skills/)). Si attivano con un comando o semplicemente parlando.
+Il running coach è l'agente principale ([AGENTS.md](AGENTS.md), caricato da `CLAUDE.md`), con i modi operativi nella sua skill. Gli altri coach hanno ognuno una skill (in [.claude/skills/](.claude/skills/)). Il sync con le piattaforme gira in un subagent ([.claude/agents/platform-sync.md](.claude/agents/platform-sync.md)). Si attivano con un comando o semplicemente parlando.
 
 | Coach | Di cosa si occupa | Come si attiva |
 |---|---|---|
-| 🏃 **Running coach** | revisione settimanale e parere dopo ogni seduta: piano contro realtà, ritmi, FC, ripetute, volume, decisioni sul piano | `/running-coach`, "come è andata la settimana?" |
+| 🏃 **Running coach** | onboarding, piano stagionale e piano del macrociclo (5K, 10K, mezza, maratona), parere dopo ogni seduta, revisione settimanale, adattamento del piano, aggiornamento delle dashboard | `/running-coach`, "come è andata la settimana?" |
 | ❤️ **Health coach** | recupero e benessere generale: FC a riposo, HRV, sintomi, se rallentare | `/health-coach`, "come sto recuperando?" |
 | 😴 **Sleep coach** | durata e qualità del sonno, e come incide sull'allenamento | `/sleep-coach`, "come ho dormito?" |
 | 🥗 **Nutrition coach** | valutazione iniziale, piano calorico e di macronutrienti, perdita di peso, diario alimentare | `/nutrition-coach` |
@@ -54,9 +54,7 @@ Ogni coach è un agente (in [.claude/agents/](.claude/agents/)) con una skill ch
 
 | Skill | Cosa fa |
 |---|---|
-| [garmin-sync](.claude/skills/garmin-sync/SKILL.md) | scarica le corse da Garmin Connect in [training-log/](training-log/) (una pagina per settimana, con giri, corsa/cammino, FC, IF/TSS), la salute giornaliera in [health-log/daily-health.md](health-log/daily-health.md) e calcola tutte le metriche |
-| [training-plan](.claude/skills/training-plan/SKILL.md) | crea piani personalizzati per 5K, 10K, mezza maratona e maratona |
-| [training-dashboard](.claude/skills/training-dashboard/SKILL.md) | genera la dashboard HTML |
+| [platform-sync](.claude/skills/platform-sync/SKILL.md) | gira nel suo subagent e restituisce solo un riassunto; da Garmin Connect ([garmin.md](.claude/skills/platform-sync/references/garmin.md)) scarica le corse in [training-log/](training-log/) (una pagina per settimana, con giri, corsa/cammino, FC, IF/TSS), la salute giornaliera in [health-log/daily-health.md](health-log/daily-health.md) e calcola tutte le metriche; carica gli allenamenti sull'orologio |
 
 ### Le metriche calcolate
 Dai dati Garmin, a ogni sincronizzazione:
@@ -79,8 +77,11 @@ Le metriche si dividono in **decisionali** (FC, decoupling, fascia plantare, son
 
 ```
 running-coach-ai/               # Fidippide
-├── training-plan.md            # il piano attuale
-├── long-term-goals.md  # la direzione per i piani successivi
+├── AGENTS.md                   # il running coach (agente principale); CLAUDE.md lo importa
+├── athlete-profile.md          # il profilo dell'atleta
+├── season-plan.md              # obiettivi, gare e macrocicli della stagione
+├── training-plan.md            # il macrociclo in corso
+├── long-term-goals.md          # da eliminare: confluito in season-plan.md
 ├── docs/                       # il sito (GitHub Pages): logo, dashboard e progressi
 ├── training-log/               # una pagina per settimana (da Garmin)
 ├── coaching-log/               # le note del coach, settimana per settimana
@@ -88,8 +89,8 @@ running-coach-ai/               # Fidippide
 ├── nutrition-log/              # profilo, misure, diario alimentare
 ├── teoria/                     # appunti di teoria (esperimento N=1)
 └── .claude/
-    ├── agents/                 # i coach
-    ├── skills/                 # flussi di lavoro e script (sync Garmin, piani, dashboard)
+    ├── agents/                 # subagent (platform-sync) e gli altri coach
+    ├── skills/                 # running-coach (con i piani), platform-sync (script Garmin), dashboard
     ├── scripts/                # zone FC, carico di allenamento
     └── training-zones.yaml     # FC max, FC a riposo, FC e passo di soglia
 ```
@@ -98,16 +99,16 @@ running-coach-ai/               # Fidippide
 
 **Setup (una volta):**
 ```bash
-pip install -r .claude/skills/garmin-sync/requirements.txt
-cp .claude/skills/garmin-sync/.env.sample .claude/skills/garmin-sync/.env
+pip install -r .claude/skills/platform-sync/requirements.txt
+cp .claude/skills/platform-sync/.env.example .claude/skills/platform-sync/.env
 # poi inserire GARMIN_EMAIL e GARMIN_PASSWORD nel file .env
 ```
 
 **Il ciclo di ogni settimana**, in Claude Code:
-1. `/garmin-sync` dopo ogni corsa: scarica i dati, aggiorna zone e metriche.
+1. `/platform-sync` dopo ogni corsa: scarica i dati, aggiorna zone e metriche.
 2. Il **running coach** dà un parere sulla seduta; a fine settimana `/running-coach` per la revisione completa.
 3. Quando serve, gli altri coach: sonno, salute, nutrizione, ORL.
-4. `/training-dashboard` per vedere il quadro d'insieme.
+4. "aggiorna la dashboard" per vedere il quadro d'insieme (lo fa anche il coach dopo ogni revisione).
 
 ## La teoria
 

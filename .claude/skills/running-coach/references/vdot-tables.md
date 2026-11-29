@@ -1,10 +1,10 @@
 # VDOT Tables
 
-Values **computed** with the Daniels and Gilbert formulas (the same as `vdot()` in `.claude/skills/garmin-sync/scripts/calculate_threshold.py`), for VDOT 25 to 60. They may differ by a few seconds from printed tables, which are rounded by hand. The E pace is an approximation (62-70% of VDOT). Half = 21.0975 km, marathon = 42.195 km.
+Values **computed** with the Daniels and Gilbert formulas (the same as `vdot()` in `.claude/skills/platform-sync/scripts/calculate_threshold.py`), for VDOT 25 to 60. They may differ by a few seconds from printed tables, which are rounded by hand. The E pace is an approximation (62-70% of VDOT). Half = 21.0975 km, marathon = 42.195 km.
 
 > **Reference values, not prescriptions.** VDOT tables give a starting point. What guides the paces is always the athlete's feedback (RPE, how the session felt, symptoms) and the real data of their own training (paces held, HR at those paces, how they recovered). When the table and the athlete disagree, the athlete wins: adjust the paces and note why in the plan.
 
-Copy of `teoria/appendice-a-tabelle-vdot.md` (tables A1 and A2), for the skills. How to use the paces is in `pace-and-hr.md`.
+Copy of `teoria/appendice-a-tabelle-vdot.md` (tables A1 and A2), for the skills. How to use the paces is in `training-rules.md`.
 
 **How to use:** find in table A1 the row with the time of a recent race run all-out (watch data: GPS distance and run time); the VDOT of that row gives the paces in table A2. Rows are 1 point apart: interpolate for times in between.
 
