@@ -3,21 +3,61 @@
 ## Week Summary
 
 ### Overall Totals
-- **Total Activities**: 2
-- **Total Distance**: 12.69 km
-- **Total Time**: 1:30:50
-- **Total Elevation**: 12 m
-- **Total Calories**: 952 kcal (2/2 activities with data)
-- **Total TSS**: 129 (2/2 activities with a valid NGP/IF)
-- **Average RPE**: 4.0/10 (2/2 activities rated)
-- **Total sRPE**: 363 (RPE x minutes, rated activities only)
+- **Total Activities**: 3
+- **Total Distance**: 21.20 km
+- **Total Time**: 2:29:50
+- **Total Elevation**: 26 m
+- **Total Calories**: 1585 kcal (3/3 activities with data)
+- **Total TSS**: 209 (3/3 activities with a valid NGP/IF)
+- **Average RPE**: 3.7/10 (3/3 activities rated)
+- **Total sRPE**: 540 (RPE x minutes, rated activities only)
 
 ### Running Totals
-- **Total Run Time**: 1:18:48
-- **Total Walk Time**: 0:12:09
+- **Total Run Time**: 2:17:42
+- **Total Walk Time**: 0:12:17
 
 ## Activities
 
+### 2026-11-29 08:02:53 - S13 Long run 8.5km
+
+**Type**: Run
+**Distance**: 8.51 km
+**Duration**: 0:59:00
+**Pace**: 6:56/km
+**NGP medio**: 6:56/km
+**IF**: 0.90
+**TSS**: 80
+**RPE**: 3/10
+**sRPE**: 177
+**Sensazione**: Molto forte (100/100)
+**Decoupling**: 1.1%
+**ES**: 13.6 (Base solida)
+**Economia**: EF 0.937 m/battito · M 0.932 · RES 87.4 · RE 0.716 (254 W)
+**Run time**: 0:58:54
+**Walk time**: 0:00:08
+**Elevation**: 14 m
+**Calories**: 633 kcal
+**Heart Rate**: 150 bpm (max: 158)
+**Power**: 260 W (NP: 261 W, 92% of threshold 285 W, P3 Steady) · 3.35 W/kg
+**Meteo**: 9°C (percepiti 6°C), rugiada 2°C, umidità 64% (stazione Roma Fiumicino, aria all'ombra)
+**Note**: Ottimo allenamento, oggi mi sentivo molto forte. Forse ho spinto un pochino in più ma ad ogni modo non mi sembra la Fc sia aumentata nonostante il Km in più. Oggi potevo arrivare tranquillamente a 10Km a quel ritmo anche se sarebbe stato più lungo da recuperare. Considera che ieri ho fatto 2:30 di viaggio fino a Sarno e altre 2:30 al ritorno, poi ho dovuto scendere un frigo per una rampa di scale. Infine, non ho dormito benissimo come da dati Garmin.
+
+#### Lap Details
+
+| Lap | Distance | Time    | Pace    | HR  | Power | Elevation |
+|-----|----------|---------|---------|-----|-------|-----------|
+| 1   | 1.00 km  | 0:07:03 | 7:03/km | 137 | 257 W | 4 m       |
+| 2   | 1.00 km  | 0:06:48 | 6:48/km | 151 | 266 W | 1 m       |
+| 3   | 1.00 km  | 0:06:43 | 6:44/km | 154 | 265 W | 0 m       |
+| 4   | 1.00 km  | 0:06:51 | 6:51/km | 153 | 262 W | 0 m       |
+| 5   | 1.00 km  | 0:06:57 | 6:57/km | 152 | 258 W | 1 m       |
+| 6   | 1.00 km  | 0:07:00 | 7:00/km | 151 | 256 W | 1 m       |
+| 7   | 1.00 km  | 0:07:03 | 7:03/km | 150 | 257 W | 3 m       |
+| 8   | 1.00 km  | 0:07:04 | 7:04/km | 149 | 257 W | 2 m       |
+| 9   | 0.50 km  | 0:03:30 | 7:01/km | 151 | 257 W | 1 m       |
+| 10  | 0.01 km  | 0:00:02 | 6:26/km | 147 | 249 W | 0 m       |
+
+---
 ### 2026-11-27 11:18:29 - S13 Tempo 3000m
 
 **Type**: Run
@@ -93,18 +133,3 @@
 | 15  | 0.01 km  | 0:00:06 | 12:10/km | 140 | 216 W | 0 m       |
 
 ---
-
-## Heart-Rate Zones
-
-- **Metodo**: Karvonen
-- **FC max**: 185 bpm
-- **FC riposo media**: 54.8 bpm
-- **Riserva cardiaca**: 130.2 bpm
-
-| Zona | % HRR | FC |
-| --- | ---: | ---: |
-| Zone 1 | 50-60% | 120-133 bpm |
-| Zone 2 | 60-75% | 133-152 bpm |
-| Zone 3 | 75-85% | 152-165 bpm |
-| Zone 4 | 85-93% | 165-176 bpm |
-| Zone 5 | 93-100% | 176-185 bpm |

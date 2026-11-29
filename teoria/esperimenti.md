@@ -23,7 +23,7 @@ Osservazioni dal diario di allenamento, annotate come esperimenti N=1: **ipotesi
 ## E3 — Partire forte col caldo 🟡 [G]
 **Ipotesi:** una partenza sopra soglia si paga nella seconda metà, tanto più col caldo.
 **Cosa è successo:** Race for the Cure (10/5/2026, 10K, >24°C): 2°-3° km a 6:31-6:24 con FC 159-165, poi crollo dal 5° km (7:03-7:45, FC 166-169) e 6' di cammino. VDOT 26.6 grezzo, ~28 corretto per il caldo.
-**Confondenti:** resistenza limitata (lungo massimo in allenamento 6.5 km): impossibile separare del tutto i tre fattori.
+**Confondenti:** resistenza limitata (lungo massimo in allenamento 6.5 km); percorso con due salite dure (dai Fori Imperiali su via Cavour fino sopra la Domus Aurea, e dietro le Terme di Caracalla), i due tratti camminati secondo l'atleta (29/11/2026): impossibile separare del tutto i quattro fattori. Il tempo di quella gara non è confrontabile con una 10K piatta.
 **Lezione:** caldo e partenza forte si sommano. Capitolo: [Energia e partire piano](03-energia-partire-piano.md).
 
 ## E4 — Partenza lenta e decoupling ⏳ [G]
@@ -76,6 +76,19 @@ Osservazioni dal diario di allenamento, annotate come esperimenti N=1: **ipotesi
 **Confondenti:** 5 giorni dalla gara (ultimi km a soglia), blocco più lungo di sempre (+500 m), settimana stressante (ospedale martedì), FC al polso (meno precisa della fascia), un solo km di confronto, perché la seduta si è fermata nel 2° km.
 **Lezione provvisoria:** la FC da sola non basta a dire se una seduta fallisce per il caldo o per la fatica, serve la sensazione accanto. Una FC più bassa del solito con sforzo percepito più alto è un segnale di fatica, non di forma. I vestiti restano un consiglio valido (vestirsi come con 10°C in più, impermeabile solo sotto i ~10°C), ma qui non sono la causa principale. Vedi [E3](#e3--partire-forte-col-caldo--g) per il caso del caldo vero, con la FC che sale. Capitolo: [Energia e partire piano](03-energia-partire-piano.md).
 **Da verificare:** il 2500 m di S12, vestiti leggeri e a 12 giorni dalla gara. Se va in controllo con FC simile, la causa era la fatica residua. Se la FC al 1° km è molto più bassa di 162 a parità di passo, anche i vestiti contavano.
+
+## E11 — L'atmosfera di gara fa accelerare senza accorgersene 🟡 [G]
+**Ipotesi:** la presenza di altri runner fa correre più veloce del previsto senza che lo sforzo percepito lo segnali.
+**Cosa è successo:** lungo 8.5 km del 29/11/2026 (S13), attraversando la zona di riscaldamento di una gara a Fiumicino: km 2-4 a 6:44-6:51 con FC 151-154, contro il riferimento di 148-150 e i 7:00-7:04 (FC 149-151) degli ultimi km, corsi da solo. L'atleta: "l'atmosfera mi ha fatto spingere un po' senza che me ne accorgessi". Stesso schema della Race for the Cure ([E3](#e3--partire-forte-col-caldo--g)), lì con il crollo.
+**Confondenti:** giornata di forma ("mi sentivo molto forte"), primi km di un lungo spesso più veloci, un solo episodio in allenamento.
+**Lezione provvisoria:** con altri runner intorno la sensazione non basta a frenare: serve un vincolo esterno (avviso FC sull'orologio, tetto di potenza, partenza dal fondo). Vale per i km 1-2 della Best Woman (6/12) e per le gare allenanti di P2 (Miguel, Fregene).
+**Da verificare:** alla Best Woman, passo e FC dei km 1-2 rispetto al piano (~7:00, FC ~150).
+
+## E12 — Passeggiata e massaggio dopo la seduta contro i DOMS ⏳ [?]
+**Ipotesi:** 1.5 km di passeggiata subito dopo la seduta, più un massaggio con la crema (Fisiocrem), riducono i DOMS dei giorni dopo.
+**Cosa è successo:** dopo il Tempo 3000 m del 27/11/2026 (passeggiata di 1.5 km con stretching, poi crema) l'atleta riferisce che "per la prima volta i DOMS non mi hanno dato fastidio". Dopo le ripetute del 24/11, senza protocollo, DOMS tutto il giorno e fastidio alle anche ancora a 48h. Protocollo ripetuto dopo il lungo del 29/11.
+**Confondenti:** il Tempo carica le anche meno delle ripetute (falcata più corta); *repeated bout effect* dopo settimane di stimoli simili; una sola osservazione; l'effetto della crema viene soprattutto dal massaggio ([note di week-14](../coaching-log/week-14-coaching-notes.md)).
+**Da verificare:** DOMS la sera del 29/11 e il 30/11 dopo il lungo; poi dopo le prime ripetute di P2, il caso più duro. Se funziona anche lì, il protocollo diventa fisso nelle checklist.
 
 ---
 

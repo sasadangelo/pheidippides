@@ -53,7 +53,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Visite approfondite, anche cardiologiche, sempre nella norma; nessun farmaco
 - 52 anni: un picco di FC anomalo si chiarisce prima con le domande sui sintomi. FC max 185 (zone in .claude/training-zones.yaml)
 - Fascia plantare: fastidio cronico, da sempre; controllo dei primi passi al mattino
-- ORL e vie respiratorie ricorrenti → orl-coach (health-log/orl-log.md)
+- ORL e vie respiratorie ricorrenti → orl-coach (health-log/orl-log.md); operato ai turbinati, lavaggi nasali con soluzione fisiologica indicati a vita; aerosol con Fluimucil quando sente muco nelle orecchie (già prescritto più volte in passato)
 - Ernia inguinale destra operata (fine 2018); fastidio al ginocchio nel 2017, senza intervento
 - DOMS per circa 2 giorni dopo le sedute di qualità
 

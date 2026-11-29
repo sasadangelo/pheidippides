@@ -1,4 +1,4 @@
-# Daily Health Log: 2026-08-24 to 2026-11-28
+# Daily Health Log: 2026-08-24 to 2026-11-29
 
 Baseline: rolling 7-day average; acceptable range is average +/- 1 rolling standard deviation.
 Ranges are descriptive recovery signals, not medical reference ranges or diagnoses.
@@ -103,7 +103,8 @@ Ranges are descriptive recovery signals, not medical reference ranges or diagnos
 | 2026-11-25 | 56 bpm     | 54-60 bpm           | 53 ms       | 44-53 ms            |
 | 2026-11-26 | 55 bpm     | 54-59 bpm           | N/A ms      | 44-53 ms            |
 | 2026-11-27 | 53 bpm     | 53-57 bpm           | 53 ms       | 45-54 ms            |
-| 2026-11-28 | N/A bpm    | 53-57 bpm           | N/A ms      | 45-55 ms            |
+| 2026-11-28 | 56 bpm     | 53-57 bpm           | 51 ms       | 46-54 ms            |
+| 2026-11-29 | 59 bpm     | 53-57 bpm           | 47 ms       | 47-54 ms            |
 
 ## Weight
 
@@ -243,7 +244,8 @@ Garmin body-composition data; only days with a recorded weigh-in are listed. 7d 
 | 2026-11-25 | 6h 16m      | 0h 55m     | 1h 14m    | 78    |
 | 2026-11-26 | N/A         | N/A        | N/A       | N/A   |
 | 2026-11-27 | 6h 48m      | 1h 09m     | 1h 14m    | 81    |
-| 2026-11-28 | N/A         | N/A        | N/A       | N/A   |
+| 2026-11-28 | 7h 11m      | 1h 27m     | 1h 21m    | 83    |
+| 2026-11-29 | 6h 30m      | 1h 10m     | 0h 32m    | 48    |
 
 ## Interpretation Notes
 
