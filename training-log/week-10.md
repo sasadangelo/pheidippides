@@ -153,3 +153,9 @@
 | Zone 3 | 75-85% | 154-166 bpm |
 | Zone 4 | 85-93% | 166-176 bpm |
 | Zone 5 | 93-100% | 176-185 bpm |
+
+## Coach Review
+
+### Week review · S9
+- 18.6 km, la settimana più voluminosa fin lì. 10x400 tutte fra 2:07 e 2:17; test Tempo 2000 m a 6:10-6:14: soglia ~6:15 confermata.
+- Lungo da 7 km con decoupling 0.7%, nonostante l'estrazione del molare. In anticipo sugli obiettivi.

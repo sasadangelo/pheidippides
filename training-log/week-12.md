@@ -134,3 +134,9 @@
 | Zone 3 | 75-85% | 154-166 bpm |
 | Zone 4 | 85-93% | 166-176 bpm |
 | Zone 5 | 93-100% | 176-185 bpm |
+
+## Coach Review
+
+### Week review · S11
+- Recupero breve. Il Tempo 2500 m si è fermato a 1.7 km per fatica residua a 5 giorni dalla gara (più i vestiti pesanti): fermarsi è stato giusto.
+- Lungo 6.5 km con FC 148: gara recuperata. Nascono la regola post-gara e le fasce sempre larghe 20".

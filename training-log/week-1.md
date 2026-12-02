@@ -97,3 +97,9 @@
 | 4   | 0.21 km  | 0:01:15 | 6:10/km | 153 | 298 W | 1 m       |
 
 ---
+
+## Coach Review
+
+### Week review · S0
+- Ripresa prima del piano: 3 uscite da ~3.2 km, con quasi metà del tempo camminando e FC 147-156 anche a ritmi blandi.
+- La resistenza aerobica è il punto debole: da qui il lungo governato dalla FC e il volume che parte basso.

@@ -196,3 +196,9 @@
 | Zone 3 | 75-85% | 160-173 bpm |
 | Zone 4 | 85-93% | 173-184 bpm |
 | Zone 5 | 93-100% | 184-194 bpm |
+
+## Coach Review
+
+### Week review · S3
+- Tre su tre, 14.4 km. Primo lungo al mattino: 4.5 km a 7:20 con FC 147, più veloce e con FC più bassa della settimana prima.
+- Le 10x200 ti hanno stancato ("ero davvero stanco"): è il momento giusto per lo scarico.

@@ -12,14 +12,15 @@ All in `docs/`, published on the project site (GitHub Pages):
 |---|---|---|
 | `docs/dashboard.html` | the plan dashboard: plan, volume, sessions, paces, aerobic endurance, power, RPE, monthly profile, CTL/ATL/TSB, ACWR, coach commentary, next sessions | edited in place by the coach |
 | `docs/progressi.html` | progress by session type (long, easy, Tempo, intervals, races) | generated: `python3 .claude/scripts/build_progress.py` (template `.claude/scripts/progress_template.html`) |
+| `docs/piano-p1.html` | the current plan week by week: planned sessions, activities with the athlete's notes, session reviews and the week review | generated: `python3 .claude/scripts/build_plan_page.py` (from `training-plan.md` and `training-log/week-*.md`) |
 | `docs/index.html` | the site home | only when the project's features change |
 
 ## When to update
 
 | After | What changes |
 |---|---|
-| **Session review** | the session in "Sedute" (and "Ritmi" or "Resistenza aerobica" if it is a Tempo, reps or long run), RPE, a short line in the coach commentary, "Prossime sedute" if Adapt changed something; rebuild `progressi.html` |
-| **Week review** | everything: header (week closed, volume, date), volume, sessions, paces, endurance, power, RPE, load and ACWR, coach commentary, next week's sessions; rebuild `progressi.html` |
+| **Session review** | the session in "Sedute" (and "Ritmi" or "Resistenza aerobica" if it is a Tempo, reps or long run), RPE, a short line in the coach commentary, "Prossime sedute" if Adapt changed something; rebuild `progressi.html` and `piano-p1.html` |
+| **Week review** | everything: header (week closed, volume, date), volume, sessions, paces, endurance, power, RPE, load and ACWR, coach commentary, next week's sessions; rebuild `progressi.html` and `piano-p1.html` |
 | **Adapt** | "Prossime sedute" and the plan section, with the reason in the commentary |
 | **Training planning** | the plan section (new macrocycle, phases, goal race), the pace table, the next sessions |
 | **End of month** | the monthly profile (`health-log/monthly-profile.md` and `.svg`, rebuilt by the sync) |
@@ -42,7 +43,8 @@ All in `docs/`, published on the project site (GitHub Pages):
    metrics decide; laboratory metrics are shown as trends, and said to be so.
 4. **Header and footer**: the plan, where we are (e.g. "S13 chiusa (3/3, 21.2 km)") and
    "aggiornato al <date>"; the footer's generation date.
-5. **Rebuild `progressi.html`** with `build_progress.py` whenever the training log changed.
+5. **Rebuild `progressi.html`** with `build_progress.py` and **`piano-p1.html`** with
+   `build_plan_page.py` whenever the training log, a Coach Review or the plan changed.
 
 ## Style
 

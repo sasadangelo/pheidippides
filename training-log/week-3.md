@@ -134,3 +134,9 @@
 | 18  | 0.42 km  | 0:06:10 | 14:58/km | 120 | 84 W  | 0 m       |
 
 ---
+
+## Coach Review
+
+### Week review · S2
+- Tre sedute su tre. 8x200 in fascia (recuperi camminati), 4x500 "come se potessi fare di più".
+- Primo lungo tutto di corsa: 4.2 km senza fermarsi. Volume 11.3 km, appena sotto il piano.

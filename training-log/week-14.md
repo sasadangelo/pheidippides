@@ -133,3 +133,9 @@
 | 15  | 0.01 km  | 0:00:06 | 12:10/km | 140 | 216 W | 0 m       |
 
 ---
+
+## Coach Review
+
+### Week review · S13
+- Il picco: tre su tre, 21.2 km. 3x400+3x800 con i recuperi nuovi, Tempo 3000 m a 6:19-6:23 (soglia 6:22), lungo 8.5 km a 6:56 con FC 150.
+- ES 13.6, oltre la "Base solida": la distanza non è più il limite. Strategia della 10K decisa, si va in scarico.

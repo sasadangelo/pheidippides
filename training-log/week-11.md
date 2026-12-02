@@ -96,6 +96,7 @@
 **Heart Rate**: 138 bpm (max: 147)
 **Power**: 245 W (NP: 249 W, 87% of threshold 285 W, P2 Easy) · 3.16 W/kg
 **Meteo**: 11°C, rugiada 7°C, umidità 74%, poco nuvoloso (stazione Roma Fiumicino, aria all'ombra)
+**Note**: Corsa leggera solo per tenermi attivo senza affaticarmi, in vista della gara di domenica.
 
 #### Lap Details
 
@@ -145,3 +146,9 @@
 | 11  | 0.01 km  | 0:00:03 | 7:33/km  | 149 | 230 W | 0 m       |
 
 ---
+
+## Coach Review
+
+### Week review · S10
+- Obiettivo raggiunto: Roma 5K tutta di corsa, 32:28 sull'orologio (6:18/km GPS), progressiva con 4 km a soglia in controllo, RPE 3.
+- Le ripetute del 3/11 "Debole" erano il solito calo d'autunno: lo scarico è arrivato al momento giusto.

@@ -145,3 +145,9 @@
 | Zone 3 | 75-85% | 160-173 bpm |
 | Zone 4 | 85-93% | 173-184 bpm |
 | Zone 5 | 93-100% | 184-194 bpm |
+
+## Coach Review
+
+### Week review · S4
+- Scarico riuscito: corsa facile a 7:09 con FC 146 senza sforzo, FC a riposo in calo e HRV alta.
+- Unico tema: il muco in corsa, da seguire con l'orl-coach. Si riparte freschi verso la Fase C.

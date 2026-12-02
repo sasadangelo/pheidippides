@@ -77,9 +77,9 @@
 ## Coach Review
 
 ### 2026-12-01 · S14 Light intervals
-- **Planned:** 0.5 km wu, 4 x 200 m @ 5:10-5:30/km (rec. 1'), 1 x 400 m @ 5:20-5:40/km (rec. 2'), 0.5 km cd — 2.20 km
-- **Done:** 2.93 km in 19:49, all as planned. 200s at 5:03-5:06 (all 1:01, a touch under the 5:10 floor but very even), 400 at 5:29 (2:11, in band). HR at the end of the reps 150→159, 161 on the 400. H9 strap
-- **Context:** RHR 56 and HRV 48, both in the 7-day range; short night before (5h26), recovered the next night (8h10, RHR 56, HRV 52). 8°C, park
-- **Athlete:** RPE 2, "Forte"; first time every recovery jogged (8:05-8:37/km), no walking. Plantar fascia fine at first steps (2/12)
-- **Verdict:** as expected, slightly better: recoveries jogged with HR under threshold, a good sign of the aerobic base. 200s slightly fast: fine in taper, keep 5:10 as the floor
-- **Next:** Thu 3/12 shakeout as planned (0.3 km + 1 km @ ~7:45), Fri-Sat rest, Sun 6/12 Best Woman 10K with the 29/11 strategy. Warm-up 8:30-8:50 (10' jog HR <140, 6' dynamic mobility, 3 x 80 m strides to ~6:10), grid at 8:50 keeping moving; if the start is late, 1-2' jog every 5'
+- **Planned:** 0.5 km risc., 4 x 200 m @ 5:10-5:30/km (rec. 1'), 1 x 400 m @ 5:20-5:40/km (rec. 2'), 0.5 km def. — 2.20 km
+- **Done:** 2.93 km in 19:49, tutto come da piano. 200 a 5:03-5:06 (tutti in 1:01, un pelo sotto il pavimento di 5:10 ma regolarissimi), 400 a 5:29 (2:11, in fascia). FC a fine frazione 150 → 159, 161 sul 400. Fascia H9
+- **Context:** FC a riposo 56 e HRV 48, nel range dei 7 giorni; notte corta prima (5h26), recuperata la notte dopo (8h10). 8°C, parco
+- **Athlete:** RPE 2, "Forte"; per la prima volta tutti i recuperi corricchiati (8:05-8:37/km), senza camminare. Fascia plantare a posto ai primi passi (2/12)
+- **Verdict:** come previsto, anzi un filo meglio: recuperi di corsa con la FC sotto soglia, un buon segno della base aerobica. I 200 un po' veloci: in scarico va bene, ma 5:10 resta il pavimento
+- **Next:** giovedì 3/12 shakeout come da piano (0.3 km + 1 km a ~7:45), venerdì e sabato riposo, domenica 6/12 Best Woman 10K con la strategia del 29/11. Riscaldamento 8:30-8:50 (10' di jog con FC sotto 140, 6' di mobilità dinamica, 3 allunghi da 80 m fino a ~6:10), in griglia alle 8:50 sempre in movimento; se la partenza slitta, 1-2' di jog ogni 5'

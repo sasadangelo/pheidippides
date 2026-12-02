@@ -137,3 +137,9 @@
 | 19  | 0.01 km  | 0:00:02 | 9:34/km  | 147 | 214 W | 0 m       |
 
 ---
+
+## Coach Review
+
+### Week review · S7
+- Tre su tre, 18.1 km, la settimana più carica fin lì. 8x400 duro ma in fascia; il 2x1500 è stato più facile del 2x1200; lungo 6.4 km con FC 146 il giorno dopo un trasloco.
+- Decisioni del 15/10: FC max 185, soglia ~165 bpm, ritmi delle ripetute e del Tempo rivisti.

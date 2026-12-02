@@ -111,3 +111,9 @@
 | 4   | 0.26 km  | 0:02:02 | 7:56/km | 168 | 213 W | 0 m       |
 
 ---
+
+## Coach Review
+
+### Week review · S1
+- In linea. Nel Tempo 2x1500 il primo è centrato, nel secondo due pause; lungo da 4 km con tre soste per FC alta.
+- Il collo di bottiglia è la continuità, non la velocità: il lungo diventa più facile e guidato dalla FC.

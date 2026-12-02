@@ -141,3 +141,9 @@
 | Zone 3 | 75-85% | 153-166 bpm |
 | Zone 4 | 85-93% | 166-176 bpm |
 | Zone 5 | 93-100% | 176-185 bpm |
+
+## Coach Review
+
+### Week review · S8
+- Scarico a metà: le 6x400 sono state la seduta più dura del piano (dopo una notte corta; il 191 della FC era un artefatto) e la corsa facile troppo veloce.
+- La scoperta: lungo a 8:04 con FC 139 grazie a "passi corti, rilassato". Il vero limite resta il sonno.

@@ -184,3 +184,9 @@
 | Zone 3 | 75-85% | 160-173 bpm |
 | Zone 4 | 85-93% | 173-184 bpm |
 | Zone 5 | 93-100% | 184-194 bpm |
+
+## Coach Review
+
+### Week review · S6
+- Tre su tre, 17.5 km. 15x200 quasi tutte in fascia; 2x1200 a 6:03-6:05 ma faticoso (FC 169-171); lungo 5.7 km con FC sotto 155 per il 98% del tempo.
+- Fascia plantare sx: segnali minimi e passeggeri, da monitorare. Le fasce delle ripetute si allargano a 20".

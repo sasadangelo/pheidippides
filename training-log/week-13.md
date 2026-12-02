@@ -148,3 +148,9 @@
 | Zone 3 | 75-85% | 153-166 bpm |
 | Zone 4 | 85-93% | 166-176 bpm |
 | Zone 5 | 93-100% | 176-185 bpm |
+
+## Coach Review
+
+### Week review · S12
+- Tre su tre, 18.4 km. Il Tempo 2500 m rifatto a 6:22-6:32 con 284 W, la potenza di soglia; lungo 7.5 km con FC 148 ed ES record 11.7.
+- Visita agonistica: idoneo. Fascia plantare con fastidio a fine seduta, sparito subito: da tenere d'occhio.

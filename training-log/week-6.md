@@ -186,3 +186,9 @@
 | Zone 3 | 75-85% | 160-173 bpm |
 | Zone 4 | 85-93% | 173-184 bpm |
 | Zone 5 | 93-100% | 184-194 bpm |
+
+## Coach Review
+
+### Week review · S5
+- Tre su tre, 16.2 km. Primo Tempo tutto di corsa (3x800 a 6:00-6:05) e lungo da 5 km con decoupling 2.1%.
+- Primo blocco di forza. Da curare: i 200 più veloci della fascia quando le gambe spingono.
