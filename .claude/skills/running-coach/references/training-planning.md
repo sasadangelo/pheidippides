@@ -67,7 +67,7 @@ missing, run onboarding or season planning first.
 - Session types and their role (e.g. reps for speed, Tempo for threshold, long run for
   endurance; easy runs when a day is added).
 - **Tempo**: a continuous block up to ~20' at threshold pace (Daniels). Beyond that, more minutes
-  come from cruise intervals (reps of 5-15' with ~1' of jog every 5'), not from slowing down: a
+  come from Cruise Intervals (reps of 5-15' with ~1' of jog every 5'), not from slowing down: a
   longer block may ease a few seconds, but always stays in the Tempo band (threshold -8"/+12",
   e.g. 6:10-6:30 at 6:18). Slower than the band is not a Tempo and the Capacity Score doesn't
   count it (agreed 2026-12-02).
@@ -126,7 +126,7 @@ What each race needs most, and the workouts that serve it (paces and limits from
 | Race | What limits it | Key workouts | Long run |
 |---|---|---|---|
 | **5K** | aerobic power, economy at fast pace | VO2max reps of 3-5', 5K-pace reps (400-1000 m), one threshold session, strides | present, easy, moderate length |
-| **10K** | threshold, aerobic strength | Tempo a ripetute and continuo (the key driver), 10K-pace reps (1-2 km), some short reps for economy | moderate and steady, sometimes a gentle progression at the end |
+| **10K** | threshold, aerobic strength | Cruise Intervals and Tempo continuo (the key driver), 10K-pace reps (1-2 km), some short reps for economy | moderate and steady, sometimes a gentle progression at the end |
 | **Half marathon** | holding near-threshold for long, fatigue resistance | longer and broken Tempo (20-50' in total), HM-pace blocks, long run with a steady finish; fueling practice begins | a major lever, longer, with controlled segments in the specific phase |
 | **Marathon** | fuel, tissue breakdown, pacing, endurance under fatigue | marathon-pace blocks inside the long run, medium-long runs, a threshold session to keep the ceiling, strides; fueling is a workout | central; several long efforts, never every long run a race |
 

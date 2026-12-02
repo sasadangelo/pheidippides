@@ -75,6 +75,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
+- 2026-12-02: limiti di seduta alla Daniels in training-rules: minimo 30' per ogni corsa; M max 110' o 29 km; Tempo continuo ~20' (+ qualche minuto per chiudere i km), oltre si va a Cruise Intervals; recuperi: Interval corsetta pari alla ripetuta o poco meno, Repetition corsetta sulla stessa distanza; le % sul volume settimanale valgono per chi corre 5-7 volte
 - 2026-12-02: soglia come intervallo 6:15-6:22/km, centro 6:18 (Roma 5K), fino alla 10K; fascia Tempo invariata 6:10-6:30
 - 2026-12-02: oltre i 20' di Tempo continuo si va a cruise intervals; il CS li misura leggendo ogni frazione senza i primi 2' e diluendo il lavoro con i recuperi ([coaching-log/week-15](coaching-log/week-15-coaching-notes.md))
 - 2026-11-27: profilo creato con l'onboarding; peso al mattino a digiuno da ora in poi

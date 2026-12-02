@@ -21,13 +21,18 @@ Names in Italian are the ones used in `training-plan.md` and in chat.
 | Easy, long | **Lungo** | Long run | Faster half of the E band, governed by HR |
 | Marathon / steady | **Medio / ritmo maratona** | Steady segments, HM/marathon specific work | M |
 | Threshold, continuous | **Tempo continuo** | Continuous block at threshold | T |
-| Threshold, reps | **Tempo a ripetute** | Cruise intervals: threshold reps (1000-2000 m) with short jog recoveries (~1' per 5' of work) | T |
+| Threshold, reps | **Cruise Intervals** | Threshold reps (1000-2000 m) with short jog recoveries (~1' per 5' of work) | T |
 | Interval | **Ripetute medie e lunghe** | VO2max reps (800, 1000, 1200 m and longer) | I |
 | Repetition | **Ripetute brevi** | Speed and economy reps (200, 400 m) | R |
 
 Rep length depends on the athlete's speed, not only on the distance:
 - **Interval** reps last **3-5 minutes** at I pace. A distance that takes longer than 5' at I pace is not done as an Interval (it becomes threshold work): for a slower runner a 1600 m rep is a threshold rep, not an Interval.
 - **Repetition** reps last **up to ~2 minutes** at R pace (a 400 m slightly over 2' is fine), with full recovery (walking allowed).
+
+Recoveries between reps:
+- **Cruise Intervals**: jog of ~1' for every 5' of work.
+- **Interval**: jog at easy pace lasting as long as the rep or slightly less.
+- **Repetition**: jog the same distance as the rep (about 1.5-2 times its duration), walking allowed; start the next rep when breathing is back to normal. Daniels' 2-3 times the rep duration is too much for this athlete (decision 2026-12-02).
 
 ## 2. Where paces come from
 
@@ -92,11 +97,16 @@ Each session must respect the **time limit** and the **share of weekly volume** 
 | Type | Time limit | Absolute distance limit | Share of weekly volume (5+ runs/week) | Single rep |
 |---|---|---|---|---|
 | Long / easy | 2h30 | 29 km | 25% | - |
-| Threshold | 60' of total T work (reps); a classic continuous Tempo is ~20' at precise T pace, longer only in race preparation | - | 10% | - |
+| Marathon (M) | 110' of M work | 29 km | 20% | - |
+| Threshold | 60' of total T work (Cruise Intervals); a continuous Tempo is ~20' at T pace (see below) | - | 10% | - |
 | Interval | 30' of work (recoveries excluded) | 10 km | 8% | max 5' |
 | Repetition | - | 8 km | 5% | max ~2' |
 
-The weekly shares assume 5-7 runs a week. With fewer runs each session is a larger share of the week, so the shares are scaled:
+Minimum for every run, easy and recovery included: **30 minutes**.
+
+**Continuous Tempo**: ~20' at T pace, with a tolerance of a few minutes only to complete a round number of kilometres. More threshold work goes into **Cruise Intervals**, or into a continuous run slightly slower than T pace, never so slow that it becomes M pace.
+
+**The weekly shares are Daniels' rules for experienced runners who run 5-7 times a week.** With fewer runs each session is a larger share of the week: the table below is only an indicative check, and the time and absolute limits govern:
 
 | Runs/week | Long | Threshold | Interval | Repetition |
 |---|---|---|---|---|
@@ -142,7 +152,7 @@ Rest days are the easy part of the week: with 3 runs and 4 rest days there is no
 
 **Default: every run is a quality session.** With 3 runs:
 - **Long run**
-- **Threshold** (Tempo continuo or Tempo a ripetute)
+- **Threshold** (Tempo continuo or Cruise Intervals)
 - **Reps** (Repetition or Interval)
 
 **If the runner does not tolerate 3 quality sessions**, replace one with an easy run. The week becomes:
@@ -170,7 +180,7 @@ Each step starts only when the previous one is handled well.
 
 1. **Base**: easy running only, at least 30 minutes, at conversational pace, walking when needed (beginners, and anyone returning after a break of 3-4 weeks or more: see section 2).
 2. **Strides**: short relaxed accelerations (60-100 m) after an easy run, once the runner runs 30 minutes continuously.
-3. **Threshold**, first as **Tempo a ripetute** (cruise intervals: short reps at T pace with short recoveries), then as **Tempo continuo** (a continuous block, grown over the weeks).
+3. **Threshold**, first as **Cruise Intervals** (short reps at T pace with short recoveries), then as **Tempo continuo** (a continuous block, grown over the weeks up to ~20', section 4).
 4. **Repetition** (short reps, 200-400 m at R pace, full recovery).
 5. **Interval** (800 m and longer at I pace, reps of 3-5 minutes), starting from the shortest reps.
 
