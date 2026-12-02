@@ -58,15 +58,15 @@ Dai dati Garmin, a ogni sincronizzazione:
 
 | Metrica | Cosa misura | Log |
 |---|---|---|
-| Zone FC (Karvonen) | zone aggiornate con la FC a riposo degli ultimi 7 giorni | [heart-rate-zones.md](health-log/heart-rate-zones.md) |
-| Decoupling | tenuta aerobica del lungo (deriva FC/passo) | [aerobic-decoupling.md](health-log/aerobic-decoupling.md) |
-| Endurance Score (ES) | resistenza aerobica dei lunghi | [endurance-score.md](health-log/endurance-score.md) |
-| Capacity Score (CS) | tenuta alla soglia nei Tempo continui ≥20' | [capacity-score.md](health-log/capacity-score.md) |
-| VO2max stimato | dalla relazione FC/passo (ACSM + Swain) | [vo2max.md](health-log/vo2max.md) |
-| Passo di soglia | dai Tempo e dalle gare (Friel, VDOT di Daniels) | [threshold.md](health-log/threshold.md) |
-| Economia di corsa | EF, meccanica (M) e RES nei lunghi | [running-economy.md](health-log/running-economy.md) |
-| CTL / ATL / TSB | forma, fatica e freschezza (modello di Banister) | [training-load.md](health-log/training-load.md) |
-| Profilo mensile | tutte le metriche come indice, con un radar | [monthly-profile.md](health-log/monthly-profile.md) |
+| Zone FC (Karvonen) | zone aggiornate con la FC a riposo degli ultimi 7 giorni | [heart-rate-zones.md](running-metrics-log/heart-rate-zones.md) |
+| Decoupling | tenuta aerobica del lungo (deriva FC/passo) | [aerobic-decoupling.md](running-metrics-log/aerobic-decoupling.md) |
+| Endurance Score (ES) | resistenza aerobica dei lunghi | [endurance-score.md](running-metrics-log/endurance-score.md) |
+| Capacity Score (CS) | tenuta alla soglia nei Tempo continui ≥20' | [capacity-score.md](running-metrics-log/capacity-score.md) |
+| VO2max stimato | dalla relazione FC/passo (ACSM + Swain) | [vo2max.md](running-metrics-log/vo2max.md) |
+| Passo di soglia | dai Tempo e dalle gare (Friel, VDOT di Daniels) | [threshold.md](running-metrics-log/threshold.md) |
+| Economia di corsa | EF, meccanica (M) e RES nei lunghi | [running-economy.md](running-metrics-log/running-economy.md) |
+| CTL / ATL / TSB | forma, fatica e freschezza (modello di Banister) | [training-load.md](running-metrics-log/training-load.md) |
+| Profilo mensile | tutte le metriche come indice, con un radar | [monthly-profile.md](running-metrics-log/monthly-profile.md) |
 
 Le metriche si dividono in **decisionali** (FC, decoupling, fascia plantare, sonno, FC a riposo e HRV, regolarità delle ripetute), che guidano il piano, e **di laboratorio** (le altre), da leggere come trend su 4-8 settimane e mai come base per decidere la seduta di domani.
 
@@ -81,7 +81,8 @@ running-coach-ai/               # Fidippide
 ├── docs/                       # il sito (GitHub Pages): logo, dashboard e progressi
 ├── training-log/               # una pagina per settimana (da Garmin)
 ├── coaching-log/               # le note del coach, settimana per settimana
-├── health-log/                 # salute giornaliera, metriche, test di forza e mobilità, ORL
+├── health-log/                 # salute giornaliera, test di forza e mobilità
+├── running-metrics-log/        # metriche di corsa: soglia, VO2max, economia, ES, CS, carico, zone FC, profilo mensile
 ├── nutrition-log/              # profilo, misure, diario alimentare
 ├── teoria/                     # appunti di teoria (esperimento N=1)
 └── .claude/

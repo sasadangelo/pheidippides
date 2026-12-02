@@ -33,7 +33,7 @@ most effective minutes is scored. Short reps with long recoveries (the old
   analysed block. Cruise intervals: analysed part of the first rep vs the last.
 
 Each scored session gets a "**CS**:" line in training-log/week-N.md, and the
-full breakdown goes to health-log/capacity-score.md.
+full breakdown goes to running-metrics-log/capacity-score.md.
 
 Usage:
     python3 .claude/skills/platform-sync/scripts/calculate_capacity_score.py
@@ -61,7 +61,7 @@ try:
 except ImportError:
     load_dotenv = None
 
-DEFAULT_OUTPUT = "health-log/capacity-score.md"
+DEFAULT_OUTPUT = "running-metrics-log/capacity-score.md"
 CS_LINE_PREFIX = "**CS**:"
 MIN_BLOCK_MINUTES = 20  # minutes of threshold work (continuous or summed over cruise reps)
 MIN_REP_SECONDS = 300  # cruise rep: at least 5' (Daniels: 5-15')

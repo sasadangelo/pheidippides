@@ -26,7 +26,7 @@ except ImportError:
     print("Missing dependency 'garminconnect'. Install the Garmin sync requirements.", file=sys.stderr)
     sys.exit(1)
 
-DEFAULT_OUTPUT = "health-log/aerobic-decoupling.md"
+DEFAULT_OUTPUT = "running-metrics-log/aerobic-decoupling.md"
 MIN_DURATION_MINUTES = 20
 MIN_SPEED_M_S = 0.3  # drop stopped/near-zero samples (traffic lights, etc.)
 WALK_SPEED_THRESHOLD_M_S = 1.85  # same threshold as garmin_sync.py's run/walk split (~9:00/km)

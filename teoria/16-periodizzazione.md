@@ -124,7 +124,7 @@ Nella pratica i modelli si mescolano. Le regole comuni: **un focus per blocco**,
 - **Lo scarico di S4 ha funzionato:** la settimana dopo è arrivato il miglior Tempo fino a quel momento.
 - **Lo scarico di S8 ha avuto un inizio duro:** le 6x400 del 20 ottobre, prima seduta dello scarico, sono state la seduta più faticosa del piano. La fatica di tre settimane di carico non sparisce il primo giorno. Intanto però l'HRV saliva (49 → 53 ms) e la FC a riposo scendeva (57 → 55): il recupero era in corso.
 - **La forma (CTL) è cresciuta di continuo:** da 8.8 a fine settembre a 14.4 il 18 ottobre, nonostante gli scarichi.
-- **La primavera 2026 non era periodizzata:** quasi tutte le corse erano a ritmo medio, senza blocchi né scarichi programmati. Il confronto è in [health-log/confronto-primavera-2026.md](../health-log/confronto-primavera-2026.md).
+- **La primavera 2026 non era periodizzata:** quasi tutte le corse erano a ritmo medio, senza blocchi né scarichi programmati. Il confronto è in [running-metrics-log/confronto-primavera-2026.md](../running-metrics-log/confronto-primavera-2026.md).
 
 **Limiti:** un solo macrociclo, con molte cose cambiate insieme (piano, ritmi, sonno, forza). Che gli scarichi abbiano aiutato è plausibile, ma con questi dati non è dimostrabile.
 

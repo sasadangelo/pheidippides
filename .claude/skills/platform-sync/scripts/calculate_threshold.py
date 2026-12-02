@@ -66,7 +66,7 @@ try:
 except ImportError:
     yaml = None
 
-DEFAULT_OUTPUT = "health-log/threshold.md"
+DEFAULT_OUTPUT = "running-metrics-log/threshold.md"
 WARMUP_SECONDS = 300
 STEADY_WINDOW_SECONDS = 120
 STEADY_TOLERANCE = 0.06

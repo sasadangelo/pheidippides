@@ -18,7 +18,7 @@ pace), past the first WARMUP_SECONDS of the run:
 
 Runs need at least MIN_SAMPLES seconds in the band. Each long run gets an
 "**Economia**:" line in its training-log/week-N.md section, and the full table
-goes to health-log/running-economy.md. Heat, short sleep and fatigue raise HR
+goes to running-metrics-log/running-economy.md. Heat, short sleep and fatigue raise HR
 and lower EF without economy getting worse: read 4-6 week trends.
 
 Usage:
@@ -54,7 +54,7 @@ try:
 except ImportError:
     load_dotenv = None
 
-DEFAULT_OUTPUT = "health-log/running-economy.md"
+DEFAULT_OUTPUT = "running-metrics-log/running-economy.md"
 ECONOMY_LINE_PREFIX = "**Economia**:"
 REFERENCE_BAND_SEC_KM = (420, 440)  # 7:00-7:20/km, the current long-run pace
 WARMUP_SECONDS = 600

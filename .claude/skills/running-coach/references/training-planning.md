@@ -18,7 +18,7 @@ missing, run onboarding or season planning first.
     every plan;
   - the history: `history/` (blocks at the same stage and with a similar prior base, recurring
     patterns), the closing macrocycle (`training-plan.md`, `coaching-log/`);
-  - the current state: the last 3-4 weeks of `training-log/` and `health-log/`, the zones in
+  - the current state: the last 3-4 weeks of `training-log/`, `health-log/` and `running-metrics-log/`, the zones in
     `.claude/training-zones.yaml`;
   - `training-rules.md` (next to this file) for paces, HR, session limits, the weekly structure
     (section 7) and how sessions are written (section 8), and `vdot-tables.md` for the VDOT.

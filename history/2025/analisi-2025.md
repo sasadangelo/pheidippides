@@ -1,6 +1,6 @@
 # Analisi 2025: sette settimane con Garmin Coach
 
-**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella, con note dell'atleta. Anno precedente: [2024](../2024/analisi-2024.md) · successivo: la stagione 2026 è in `training-log/` e in [health-log/confronto-primavera-2026.md](../../health-log/confronto-primavera-2026.md).
+**Analisi del 25 ottobre 2026.** Dati Garmin in questa cartella, con note dell'atleta. Anno precedente: [2024](../2024/analisi-2024.md) · successivo: la stagione 2026 è in `training-log/` e in [running-metrics-log/confronto-primavera-2026.md](../../running-metrics-log/confronto-primavera-2026.md).
 
 ## I numeri
 - **29 attività, 127 km**, 10 settimane attive. Lungo più lungo: 8.6 km.

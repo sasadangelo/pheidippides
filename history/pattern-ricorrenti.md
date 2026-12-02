@@ -70,7 +70,7 @@
 
 ## 9. Dati sbagliati, decisioni sbagliate
 - **Nei dati:** nel 2025 le zone di Garmin Coach erano calcolate su una FC max di 200 (mai vista nei log); nel 2024 l'atleta la porta a 193; oggi è 185. Con la FC max sbagliata sono sbagliati zone, soglia, carico e "sovrallenamento".
-- **Antidoto:** FC max e soglia si cambiano solo con gare o test veri, mai con le stime dell'orologio ([zone cardio](../health-log/heart-rate-zones.md)).
+- **Antidoto:** FC max e soglia si cambiano solo con gare o test veri, mai con le stime dell'orologio ([zone cardio](../running-metrics-log/heart-rate-zones.md)).
 
 ## 10. Sonno e stress
 - **Nei dati:** le note del 2024 parlano di sonno scarso (punteggio 54), FC a riposo 65, camomilla la sera. Oggi: notti corte in settimana (media 6h46), lavoro da informatico stressante.

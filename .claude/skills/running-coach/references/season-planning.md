@@ -24,7 +24,7 @@ The season plan fixes the macrocycles; mesocycles and weeks belong to the traini
 
 - **Read first.** `athlete-profile.md` (priority, goals, availability, health, risk windows,
   coaching preferences), `history/` (yearly analyses, recurring patterns, best volumes and
-  results), the last weeks of `training-log/` and `health-log/` (current volume and recovery),
+  results), the last weeks of `training-log/`, `health-log/` and `running-metrics-log/` (current volume, recovery and metrics),
   and the current zones and VDOT (`training-plan.md` if any, `.claude/training-zones.yaml`).
   If the athlete already has goal or planning notes, use them to pre-fill and ask to confirm.
 - **One step at a time**, in the order below. Propose, explain the why, wait for the answer.

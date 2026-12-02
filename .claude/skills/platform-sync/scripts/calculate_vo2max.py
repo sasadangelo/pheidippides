@@ -61,7 +61,7 @@ try:
 except ImportError:
     yaml = None
 
-DEFAULT_OUTPUT = "health-log/vo2max.md"
+DEFAULT_OUTPUT = "running-metrics-log/vo2max.md"
 ZONES_CONFIG = ".claude/training-zones.yaml"
 DAILY_HEALTH = "health-log/daily-health.md"
 WARMUP_SECONDS = 600

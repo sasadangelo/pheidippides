@@ -19,9 +19,9 @@ ES = (speed_m_s / HR_avg) * distance_km * 100 * C * M_dec * H
 
 Long runs are the Sunday runs in training-log/ (excluding strides, races and
 race warm-ups; the longest one if several remain on the same day), or the
-dates passed with --date. Besides the summary in health-log/endurance-score.md,
+dates passed with --date. Besides the summary in running-metrics-log/endurance-score.md,
 each long run's section in training-log/week-N.md gets "**Decoupling**:" and
-"**ES**:" lines, and its decoupling is recorded in health-log/aerobic-decoupling.md
+"**ES**:" lines, and its decoupling is recorded in running-metrics-log/aerobic-decoupling.md
 (re-running replaces all of them, so it is safe after every garmin_sync).
 
 Usage:
@@ -57,8 +57,8 @@ except ImportError:
     load_dotenv = None
 
 DEFAULT_LOGS_DIR = "training-log"
-DEFAULT_OUTPUT = "health-log/endurance-score.md"
-DECOUPLING_LOG = "health-log/aerobic-decoupling.md"
+DEFAULT_OUTPUT = "running-metrics-log/endurance-score.md"
+DECOUPLING_LOG = "running-metrics-log/aerobic-decoupling.md"
 MIN_STOP_SECONDS = 15
 SIMILAR_DISTANCE_RATIO = 0.85
 

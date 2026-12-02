@@ -59,7 +59,7 @@
 ## Decisioni del 15 ottobre
 - **FC max 185** in `.claude/training-zones.yaml` (Garmin resta a 194): zone Karvonen Z2 133-153, Z3 153-166, Z4 166-176. **FC di soglia ~165** (forbice 163-166), passo di soglia ~6:10-6:15/km.
 - **Piano aggiornato:** tabella dei ritmi (400m 5:20-5:40, 800m 5:35-5:55, Tempo a ripetute 6:00-6:20 puntando a 6:08-6:15, Tempo continuo 6:10-6:30 con FC ~165), tabella FC, criterio di regolarità, 1600m tolto, recupero camminato ammesso sulle ripetute brevi. Sedute S8-S14 allineate.
-- **VO2max stimato:** 40.7 ml/kg/min (mediana delle ultime 4 settimane, dai tratti stabili con FC max 185); Garmin indica 42-43 con FC max 194. Log in `health-log/vo2max.md`, aggiornato a ogni sync.
+- **VO2max stimato:** 40.7 ml/kg/min (mediana delle ultime 4 settimane, dai tratti stabili con FC max 185); Garmin indica 42-43 con FC max 194. Log in `running-metrics-log/vo2max.md`, aggiornato a ogni sync.
 - Il primo Tempo continuo di almeno 20' (Capacity Score) è il 3500m di **S13**, non di S12. La fascia del CS è allineata a 6:10-6:30.
 
 ## Recommendations
@@ -77,7 +77,7 @@
 **In linea, settimana promossa.** Tre sedute su tre nei ritmi, volume oltre il piano, lungo migliore di sempre a fine della settimana più carica. Il Tempo a ~6:15 è più facile e conferma la soglia a ~165 bpm. Unico punto da osservare: la fascia plantare sx, sempre transitoria e con mattine pulite.
 
 ## Questioni aperte
-- **Passo di soglia in `.claude/training-zones.yaml` (deciso il 18/10):** da 6:04 (stima Garmin) a **6:15** (375 s/km), mediana delle stime 6:11, 6:21, 6:15. Usato solo per IF/TSS: IF e TSS ricalcolati in tutti i file week dall'NGP registrato e `health-log/training-load.md` rigenerato. Con una soglia più lenta IF e TSS **salgono** (~+6%). Da rivedere dopo il test da 2000m di S9.
+- **Passo di soglia in `.claude/training-zones.yaml` (deciso il 18/10):** da 6:04 (stima Garmin) a **6:15** (375 s/km), mediana delle stime 6:11, 6:21, 6:15. Usato solo per IF/TSS: IF e TSS ricalcolati in tutti i file week dall'NGP registrato e `running-metrics-log/training-load.md` rigenerato. Con una soglia più lenta IF e TSS **salgono** (~+6%). Da rivedere dopo il test da 2000m di S9.
 
 ## Focus for Next Week
 - **Scarico vero (S8):** 6x400 @ 5:20-5:40, 4km facili FC ≤150, lungo 4.2km. Niente km in più anche se le gambe stanno bene: obiettivo arrivare freschi al test da 2000m di S9.

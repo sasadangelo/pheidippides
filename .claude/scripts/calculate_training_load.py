@@ -12,7 +12,7 @@ TSB = yesterday's CTL - yesterday's ATL (the "form" going into a given day,
 
 Usage:
     python3 .claude/scripts/calculate_training_load.py
-    python3 .claude/scripts/calculate_training_load.py --logs-dir training-log --output health-log/training-load.md
+    python3 .claude/scripts/calculate_training_load.py --logs-dir training-log --output running-metrics-log/training-load.md
 """
 
 import argparse
@@ -31,7 +31,7 @@ DATE_RE = re.compile(r"^### (\d{4}-\d{2}-\d{2}) ")
 TSS_RE = re.compile(r"^\*\*TSS\*\*:\s*([\d.]+)")
 
 DEFAULT_LOGS_DIR = "training-log"
-DEFAULT_OUTPUT = "health-log/training-load.md"
+DEFAULT_OUTPUT = "running-metrics-log/training-load.md"
 
 
 def collect_daily_tss(logs_dir: str) -> dict[date, float]:

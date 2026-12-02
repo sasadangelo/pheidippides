@@ -4,7 +4,7 @@ The rules for building the weeks and the single sessions of a training plan: pac
 
 - `training-plan.md`, section "Ritmi e FC di Riferimento": the current pace table and HR zones.
 - `.claude/training-zones.yaml`: HR max, resting HR average, threshold HR, threshold pace.
-- `health-log/threshold.md`, `health-log/vo2max.md`, `health-log/heart-rate-zones.md`: history and estimates.
+- `running-metrics-log/threshold.md`, `running-metrics-log/vo2max.md`, `running-metrics-log/heart-rate-zones.md`: history and estimates.
 - `vdot-tables.md` (next to this file): VDOT tables (A1 equivalent race times, A2 training paces).
 
 Never copy the numbers into a skill file: they would drift apart.
@@ -88,7 +88,7 @@ Pick the case that fits the athlete. When several sources exist, the priority is
 ### Reading HR data
 - Note which device is reliable for which session (chest strap or wrist) in the plan, and judge HR accordingly.
 - Heat, humidity, evening runs, stress, poor sleep and illness raise HR by a few beats at the same pace: say so, do not treat it as lost fitness.
-- Aerobic decoupling, Efficiency Factor and the other `health-log` metrics are trends: decide on several sessions, not on one.
+- Aerobic decoupling, Efficiency Factor and the other metrics in `running-metrics-log/` are trends: decide on several sessions, not on one.
 
 ## 4. Session limits
 

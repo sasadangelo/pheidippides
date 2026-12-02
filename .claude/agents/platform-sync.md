@@ -29,7 +29,7 @@ Run every command from the repository root.
 
 | Task | How |
 |---|---|
-| **Sync activities and health** | the Auto-Sync Workflow in `garmin.md`: missing weeks into `training-log/`, health and sleep into `health-log/`, then the metric scripts and the zone refresh it lists |
+| **Sync activities and health** | the Auto-Sync Workflow in `garmin.md`: missing weeks into `training-log/`, health and sleep into `health-log/`, then the metric scripts (into `running-metrics-log/`) and the zone refresh it lists |
 | **Sync history** | older periods into `history/<year>/` with `garmin_sync.py --output-dir`, never into `training-log/`; small chunks, newest first, stop and resume on errors or rate limits |
 | **Push workouts** | the Push Workouts Workflow in `garmin.md`: `garmin_workouts.py push` with the sessions given by the coach, `--dry-run` first, then the real push only if the task says the athlete agreed |
 | **Read profile data** | devices, gear and distance per shoe, weigh-ins, user profile (onboarding and reviews) |

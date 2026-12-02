@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the month-by-month runner profile from the metric logs in health-log/.
+"""Build the month-by-month runner profile from the metric logs in running-metrics-log/.
 
 No Garmin calls: it reads the tables written by the other calculate_*.py
 scripts and summarises each metric per calendar month:
@@ -11,8 +11,8 @@ scripts and summarises each metric per calendar month:
 Every metric is also turned into an index where 100 is its first month with
 data, so metrics in different units can be compared; for threshold pace,
 where lower is better, the index is inverted. Writes
-health-log/monthly-profile.md and an SVG radar of the last three months (the month in progress dashed) to
-health-log/monthly-profile.svg (embedded by the dashboard).
+running-metrics-log/monthly-profile.md and an SVG radar of the last three months (the month in progress dashed) to
+running-metrics-log/monthly-profile.svg (embedded by the dashboard).
 
 Usage:
     python3 .claude/skills/platform-sync/scripts/monthly_profile.py
@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from calculate_decoupling import markdown_table  # noqa: E402
 
-HEALTH_LOG = Path("health-log")
+METRICS_LOG = Path("running-metrics-log")
 MONTHS_IT = ["", "Gennaio", "Febbraio", "Marzo", "Aprile", "Maggio", "Giugno", "Luglio",
              "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"]
 
@@ -53,16 +53,16 @@ def number(text: str) -> float | None:
 
 # key, label, quality, source file, column, parser, aggregate, higher is better, display format
 METRICS = [
-    ("es", "ES", "Resistenza aerobica", "endurance-score.md", "ES", number, max, True, "{:.1f}"),
-    ("cs", "CS", "Capacita aerobica", "capacity-score.md", "CS", number, max, True, "{:.1f}"),
-    ("thr", "Soglia", "Potenza aerobica", "threshold.md", "Passo di soglia", pace_to_sec, statistics.median, False, None),
+    ("es", "ES", "Resistenza aerobica", "running-metrics-log/endurance-score.md", "ES", number, max, True, "{:.1f}"),
+    ("cs", "CS", "Capacita aerobica", "running-metrics-log/capacity-score.md", "CS", number, max, True, "{:.1f}"),
+    ("thr", "Soglia", "Potenza aerobica", "running-metrics-log/threshold.md", "Passo di soglia", pace_to_sec, statistics.median, False, None),
     # VO2max stimato is already a time-decayed mean: a median of it only adds lag, so take the month-end value.
-    ("vo2", "VO2max", "VO2max", "vo2max.md", "VO2max stimato", number, last, True, "{:.1f}"),
-    ("ef", "EF", "Economia (cuore)", "running-economy.md", "EF (m/battito)", number, statistics.median, True, "{:.3f}"),
-    ("m", "M", "Economia (meccanica)", "running-economy.md", "M", number, statistics.median, True, "{:.3f}"),
-    ("res", "RES", "Economia (totale)", "running-economy.md", "RES", number, statistics.median, True, "{:.1f}"),
-    ("fs", "FS", "Forza", "strength-mobility.md", "FS", number, statistics.median, True, "{:.0f}"),
-    ("mcs", "MCS", "Mobilita e controllo", "strength-mobility.md", "MCS", number, statistics.median, True, "{:.0f}"),
+    ("vo2", "VO2max", "VO2max", "running-metrics-log/vo2max.md", "VO2max stimato", number, last, True, "{:.1f}"),
+    ("ef", "EF", "Economia (cuore)", "running-metrics-log/running-economy.md", "EF (m/battito)", number, statistics.median, True, "{:.3f}"),
+    ("m", "M", "Economia (meccanica)", "running-metrics-log/running-economy.md", "M", number, statistics.median, True, "{:.3f}"),
+    ("res", "RES", "Economia (totale)", "running-metrics-log/running-economy.md", "RES", number, statistics.median, True, "{:.1f}"),
+    ("fs", "FS", "Forza", "health-log/strength-mobility.md", "FS", number, statistics.median, True, "{:.0f}"),
+    ("mcs", "MCS", "Mobilita e controllo", "health-log/strength-mobility.md", "MCS", number, statistics.median, True, "{:.0f}"),
 ]
 RADAR_KEYS = ["es", "cs", "thr", "vo2", "ef", "m", "fs", "mcs"]  # RES left out: it is EF x M
 
@@ -86,7 +86,7 @@ def read_table(path: Path) -> list[dict]:
 def collect() -> dict[str, dict[tuple[int, int], list[float]]]:
     data = {key: defaultdict(list) for key, *_ in METRICS}
     for key, _label, _quality, filename, column, parse, *_ in METRICS:
-        for row in sorted(read_table(HEALTH_LOG / filename), key=lambda r: r["Data"]):
+        for row in sorted(read_table(Path(filename)), key=lambda r: r["Data"]):
             value = parse(row.get(column, "")) if row.get(column) else None
             if value is None:
                 continue
@@ -230,9 +230,9 @@ def main() -> int:
     if not months:
         print("No metric data yet.")
         return 0
-    write_markdown(HEALTH_LOG / "monthly-profile.md", months, table, today)
-    (HEALTH_LOG / "monthly-profile.svg").write_text(radar_svg(months, table, today))
-    print(f"Logged {len(months)} months to health-log/monthly-profile.md and monthly-profile.svg")
+    write_markdown(METRICS_LOG / "monthly-profile.md", months, table, today)
+    (METRICS_LOG / "monthly-profile.svg").write_text(radar_svg(months, table, today))
+    print(f"Logged {len(months)} months to running-metrics-log/monthly-profile.md and monthly-profile.svg")
     return 0
 
 

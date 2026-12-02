@@ -14,7 +14,7 @@ except ImportError:
     yaml = None
 
 DEFAULT_CONFIG = ".claude/training-zones.yaml"
-DEFAULT_LOG = "health-log/heart-rate-zones.md"
+DEFAULT_LOG = "running-metrics-log/heart-rate-zones.md"
 DEFAULT_WEEK_LOG_DIR = "training-log"
 TRAINING_LOG_HEADER = re.compile(r"#\s*Training Log:\s*(\d{4}-\d{2}-\d{2})\s+to\s+(\d{4}-\d{2}-\d{2})")
 

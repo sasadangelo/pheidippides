@@ -14,7 +14,7 @@
 - Il rischio vero è il confronto cruise contro continuo: senza scarto il cruise ha 3-4 rampe, FC media più bassa, efficienza gonfiata, CS "gratis".
 
 ### Decisione (2/12, con l'atleta)
-CS esteso ai cruise intervals (`calculate_capacity_score.py`, risultati in `health-log/capacity-score.md`):
+CS esteso ai cruise intervals (`calculate_capacity_score.py`, risultati in `running-metrics-log/capacity-score.md`):
 - **Lavoro**: un blocco continuo, oppure frazioni di almeno 5' con recuperi di al massimo 3'. Almeno 20' di lavoro.
 - **Ogni blocco, continuo o frazione, si legge senza i suoi primi 2'**: passo e FC solo a regime.
 - **Minuti efficaci**: continuo = durata del blocco; frazioni = lavoro × lavoro ÷ (lavoro + recupero). Es. 3×8' con 1' → 24 × 24/27 = 21.3'. Convenzione N=1, non legge fisiologica.

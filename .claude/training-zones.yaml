@@ -11,7 +11,7 @@ heart_rate:
 pace:
   # Threshold pace, used as the IF (Intensity Factor) denominator for NGP-based
   # IF/TSS in garmin_sync.py. Median of the last three Tempo estimates in
-  # health-log/threshold.md (6:11, 6:21, 6:15), replacing Garmin's 6:04 on 2026-10-18;
+  # running-metrics-log/threshold.md (6:11, 6:21, 6:15), replacing Garmin's 6:04 on 2026-10-18;
   # update when a real threshold test/race gives a better number.
   # 2026-12-02, agreed with the athlete: threshold as a range until the Best Woman 10K (6 Dec)
   # gives a better number. 6:15 = median of the October Tempos; 6:22 = S13 Tempo 3000 m at

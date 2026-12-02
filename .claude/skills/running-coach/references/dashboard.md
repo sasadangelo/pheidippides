@@ -24,7 +24,7 @@ All in `docs/`, published on the project site (GitHub Pages):
 | **Week review** | everything: header (week closed, volume, date), volume, easy vs quality, sessions (new row linked to the detail pages), paces, endurance, power, RPE, load and ACWR, coach commentary, next week's sessions; rebuild `progressi.html` and `piano-p1.html` |
 | **Adapt** | "Prossime sedute" and the plan section, with the reason in the commentary |
 | **Training planning** | the plan section (new macrocycle, phases, goal race), the pace table, the next sessions |
-| **End of month** | the monthly profile (`health-log/monthly-profile.md` and `.svg`, rebuilt by the sync) |
+| **End of month** | the monthly profile (`running-metrics-log/monthly-profile.md` and `.svg`, rebuilt by the sync) |
 | **Race** | header, the race in "Sedute", paces if they changed, the commentary |
 
 ## How to update `dashboard.html`
@@ -33,10 +33,10 @@ All in `docs/`, published on the project site (GitHub Pages):
    - plan, phases, paces: `training-plan.md`;
    - sessions, volume, RPE, power: `training-log/week-*.md` (including `## Coach Review`);
    - load: run `python3 .claude/scripts/calculate_training_load.py`, then read
-     `health-log/training-load.md` (CTL, ATL, TSB, ACWR; ACWR is read as risk only once the
+     `running-metrics-log/training-load.md` (CTL, ATL, TSB, ACWR; ACWR is read as risk only once the
      history is long enough);
-   - endurance, economy, threshold, VO2max: the files in `health-log/`;
-   - monthly profile: `health-log/monthly-profile.svg`, embedded.
+   - endurance, economy, threshold, VO2max: the files in `running-metrics-log/`;
+   - monthly profile: `running-metrics-log/monthly-profile.svg`, embedded.
 2. **Edit in place**: keep the existing sections and their order; change only what the event
    above changes. Don't regenerate the page from scratch.
 3. **Coach commentary**: the same verdict and focus given in the chat, in the coach's voice,
