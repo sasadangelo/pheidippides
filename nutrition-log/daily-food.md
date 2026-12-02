@@ -2,6 +2,13 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
+## 2026-12-02 — 1.830 kcal (target 1.970, baseline) | P 103 g, C 156 g, G 86 g | score 80/100 | baseline prima del deficit dal 2026-12-07
+
+- Colazione: 2 caffè + 1 cappuccino (latte intero ~150 ml), senza zucchero (assunto) — ~95 kcal (P 5 g, C 7 g, G 5 g)
+- Pranzo: orecchiette (~100 g secche, porzione standard assunta) con condimento non riferito (~1 cucchiaio d'olio assunto) e un po' di parmigiano (~10 g) + fetta di vitello (~120 g cotta) con funghi (~100 g) in padella + carote (~80 g) condite — ~820 kcal (P 46 g, C 83 g, G 33 g)
+- Cena: kebab fatto in casa senza piadina, 2 porzioni da 3-4 cucchiaiate di carne (~200 g cotta totali, porzione assunta) + 3 fette di pane (~100 g, porzione standard assunta) + una manciata di semi di zucca (~20 g) + insalata di contorno (~100 g) con un filo d'olio (~1 cucchiaino, 5 g, assunto) + 1 bicchiere d'acqua; kebab senza salse (confermato) — ~915 kcal (P 52 g, C 66 g, G 48 g)
+- Note: verdura a pranzo (funghi, carote) e a cena (insalata), nessuna frutta; nessuno spuntino; nessun alcol; nessun allenamento Garmin oggi; target di riferimento 1.970 kcal, P 117 C 245 G 58 (validi dal 2026-12-07)
+
 ## 2026-09-20 — in corso (giornata non completa, nessuno score)
 
 - Colazione: 1 caffè — trascurabile
