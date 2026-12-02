@@ -12,6 +12,7 @@ Calorie and macro targets are practical estimates, not medical prescriptions.
 | `nutrition-log/daily-food.md` | the meal log |
 | `nutrition-log/nutrition-summary.md` | daily rows, weekly and month-to-date averages |
 | `nutrition-log/measurements.md` | waist circumference, entered by hand |
+| `nutrition-log/breakfast-ideas.md` | agreed breakfast ideas, quality vs rest days, race morning |
 | `health-log/daily-health.md` | Garmin weight (when available), sleep, resting HR, HRV |
 | `training-log/week-N.md` | sessions and Garmin activity calories |
 
