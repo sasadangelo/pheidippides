@@ -47,7 +47,7 @@
 ## 5. La salute: vie respiratorie, ernia, fascia
 - **Nei dati e nel racconto:** otite (ottobre 2017, poi negli anni seguenti), **ernia inguinale destra** e intervento (ottobre-novembre 2018), **intervento ai turbinati** (febbraio-marzo 2024), **tosse forte** per 3 settimane (aprile 2024), "problemi di salute" a gennaio-febbraio e maggio 2024, **fascite plantare sinistra** (ottobre 2023), dolore al ginocchio (settembre 2017). Oggi: tuba di Eustachio e muco.
 - **Il filo più lungo è ORL:** naso, orecchie e gola hanno fermato più stagioni di qualsiasi infortunio da corsa.
-- **Antidoto:** seguire il tema ORL con lo specialista e con l'[orl-coach](../health-log/orl-log.md); calf raise sull'asciugamano e stretching della fascia sempre; storia clinica completa (ernia, turbinati, fascite) alla visita medico-sportiva.
+- **Antidoto:** seguire il tema ORL con lo specialista e con l'health coach; calf raise sull'asciugamano e stretching della fascia sempre; storia clinica completa (ernia, turbinati, fascite) alla visita medico-sportiva.
 
 ## 6. Il caldo: prestazioni che calano e demoralizzazione
 - **Nei dati:** luglio 2016 (27 km in un mese), luglio-agosto 2017 (5-14 km a settimana), luglio 2018, giugno-agosto 2019, giugno-agosto 2021 (76 giorni fermo), estate 2025 (stop da metà giugno). Nelle gare: CorriRoma del 17 giugno 2017 a VDOT 30.2 contro il 34.9 di marzo; Race for the Cure del 10 maggio 2026 con più di 24°C, VDOT 26.6 (~28 corretto per il caldo). Nelle note del 2024: corse interrotte "per il caldo", decoupling dell'8-12% nei lunghi di luglio. Nel 2024 però l'estate è stata il periodo migliore.

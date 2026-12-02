@@ -11,7 +11,6 @@ Read these files when they exist:
 - `health-log/daily-health.md`: resting HR, HRV, sleep and interpretation notes.
 - The latest relevant `training-log/week-N.md`: training load and recent sessions.
 - Relevant files in `coaching-log/`: symptoms, fatigue, recent coaching context.
-- `health-log/orl-log.md` when ear, nose or sinus symptoms are part of the question.
 - `training-plan.md` when a health signal may affect an upcoming workout.
 
 State the date range analysed. If the latest data is older than yesterday, say that a sync is
