@@ -66,6 +66,11 @@ missing, run onboarding or season planning first.
 - The weekly template from the profile (which day is what), with rest days and the long-run day.
 - Session types and their role (e.g. reps for speed, Tempo for threshold, long run for
   endurance; easy runs when a day is added).
+- **Tempo**: a continuous block up to ~20' at threshold pace (Daniels). Beyond that, more minutes
+  come from cruise intervals (reps of 5-15' with ~1' of jog every 5'), not from slowing down: a
+  longer block may ease a few seconds, but always stays in the Tempo band (threshold -5"/+15",
+  e.g. 6:10-6:30 at 6:15). Slower than the band is not a Tempo and the Capacity Score doesn't
+  count it (agreed 2026-12-02).
 - Strength and cross-training slots, where they don't harm the key sessions.
 
 ## 5. Progressions

@@ -1,22 +1,36 @@
 #!/usr/bin/env python3
-"""Compute the Capacity Score (CS) for every Tempo run with a continuous
-threshold block of at least MIN_BLOCK_MINUTES.
+"""Compute the Capacity Score (CS) for every Tempo run, continuous or as cruise
+intervals, with at least MIN_BLOCK_MINUTES of threshold work.
 
-CS = (speed_m_s / HR) * block_minutes * 100 * C * M_drift
+CS = (speed_m_s / HR) * effective_minutes * 100 * C * M_drift
 
-Only the threshold block counts: warm-up, cool-down and anything outside the
-longest continuous stretch faster than BLOCK_PACE_LIMIT_SEC_KM are left out.
-Interval sessions (reps with recoveries) never reach MIN_BLOCK_MINUTES of
-continuous effort, so they get no CS.
+Only threshold work counts: warm-up, cool-down and recoveries are left out. A
+block is a stretch faster than BLOCK_PACE_LIMIT_SEC_KM. The work is either one
+continuous block (Tempo run) or a sequence of blocks of at least
+MIN_REP_SECONDS separated by recoveries of at most MAX_RECOVERY_SECONDS
+(cruise intervals, Daniels: ~1' of jog every 5' of work); the sequence with the
+most effective minutes is scored. Short reps with long recoveries (the old
+3x700m-style Tempos) are not cruise intervals and get no CS.
 
-- speed / HR: efficiency factor over the block minus its first LAG_SECONDS
-  (at threshold HR needs 1-2 minutes to catch up with pace).
-- block_minutes: duration of the whole continuous block.
-- C (pace control) = share of the analysed block whose 30s-smoothed pace sits
-  inside the Tempo band (TEMPO_BAND_SEC_KM): starting too fast and fading, or
-  slowing out of the band, both lower it.
-- M_drift = 1.0 if the pace:HR decoupling between the two halves of the
-  analysed block is <= 5%, else max(0.5, 1 - (dec - 5) / 100).
+- speed / HR: efficiency factor over every block minus its first LAG_SECONDS.
+  Every block has its own HR ramp (the first after the warm-up, the others
+  after a recovery), so each one is read only once HR has caught up with pace:
+  a continuous Tempo and cruise intervals are both measured at steady state,
+  and the cruise reps don't look more efficient just because their ramps pull
+  the average HR down.
+- effective_minutes: the whole block for a continuous Tempo; for cruise
+  intervals work * work / (work + recovery), so recoveries dilute the work and
+  4x5' with 1' counts less than 20' continuous (an N=1 convention, agreed with
+  the athlete on 2026-12-02, not a physiological law).
+- C (pace control) = share of the analysed seconds whose 30s-smoothed pace sits
+  inside the Tempo band (threshold pace -5"/+15", from training-zones.yaml):
+  starting too fast and fading, or slowing out of the band, both lower it. A
+  Tempo slower than the band is not a Tempo, so it scores close to 0: this is
+  what keeps the minutes honest, since speed/HR barely changes when pace and HR
+  drop together.
+- M_drift = 1.0 if the pace:HR decoupling is <= 5%, else
+  max(0.5, 1 - (dec - 5) / 100). Continuous: first half vs second half of the
+  analysed block. Cruise intervals: analysed part of the first rep vs the last.
 
 Each scored session gets a "**CS**:" line in training-log/week-N.md, and the
 full breakdown goes to health-log/capacity-score.md.
@@ -27,6 +41,7 @@ Usage:
 
 import argparse
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -48,12 +63,26 @@ except ImportError:
 
 DEFAULT_OUTPUT = "health-log/capacity-score.md"
 CS_LINE_PREFIX = "**CS**:"
-MIN_BLOCK_MINUTES = 20
+MIN_BLOCK_MINUTES = 20  # minutes of threshold work (continuous or summed over cruise reps)
+MIN_REP_SECONDS = 300  # cruise rep: at least 5' (Daniels: 5-15')
+MAX_RECOVERY_SECONDS = 180  # cruise recovery: short jog, HR barely drops (Daniels: ~1' per 5' of work)
 BLOCK_PACE_LIMIT_SEC_KM = 400  # 6:40/km: faster than warm-up/cool-down (7:10-7:50), slower than any Tempo pace
 MAX_GAP_SECONDS = 20  # brief dips below the limit (a bend, a crossing) don't split the block
 LAG_SECONDS = 120
 SMOOTHING_SECONDS = 30
-TEMPO_BAND_SEC_KM = (370, 390)  # 6:10-6:30/km, the plan's continuous Tempo band (revised 15 Oct)
+TRAINING_ZONES_CONFIG = Path(".claude/training-zones.yaml")
+TEMPO_BAND_OFFSETS = (-5, 15)  # Tempo band around threshold pace: a longer block may slow a little, never more
+
+
+def threshold_pace(config: Path = TRAINING_ZONES_CONFIG) -> int:
+    """pace.threshold_sec_per_km from training-zones.yaml (375 = 6:15/km if missing)."""
+    match = re.search(r"threshold_sec_per_km:\s*(\d+)", config.read_text()) if config.exists() else None
+    return int(match.group(1)) if match else 375
+
+
+# The Tempo band follows the threshold: 6:10-6:30/km at 6:15. Work slower than the band is not
+# a Tempo (agreed with the athlete on 2026-12-02): it lowers C, so a slow "Tempo" scores ~0.
+TEMPO_BAND_SEC_KM = tuple(threshold_pace() + off for off in TEMPO_BAND_OFFSETS)
 
 # (upper bound, name, typical continuous threshold block, description). The bounds
 # assume roughly 1.6-2 CS per minute at threshold: a more efficient runner moves
@@ -99,42 +128,79 @@ def smooth_speed(series: list[tuple[float, float, float]]) -> list[float]:
     return smoothed
 
 
-def longest_block(series: list[tuple[float, float, float]], smoothed: list[float]) -> tuple[int, int] | None:
-    """Indices [start, end] of the longest stretch faster than BLOCK_PACE_LIMIT_SEC_KM, gaps <= MAX_GAP_SECONDS bridged."""
+def find_blocks(series: list[tuple[float, float, float]], smoothed: list[float]) -> list[tuple[int, int]]:
+    """Indices [start, end] of every stretch faster than BLOCK_PACE_LIMIT_SEC_KM, gaps <= MAX_GAP_SECONDS bridged."""
     limit_speed = 1000 / BLOCK_PACE_LIMIT_SEC_KM
-    best = None
+    blocks: list[tuple[int, int]] = []
     start = last_fast = None
     for i, speed in enumerate(smoothed):
         if speed < limit_speed:
             continue
-        if start is None or series[i][0] - series[last_fast][0] > MAX_GAP_SECONDS:
+        if start is not None and series[i][0] - series[last_fast][0] > MAX_GAP_SECONDS:
+            blocks.append((start, last_fast))
+            start = None
+        if start is None:
             start = i
         last_fast = i
-        if best is None or series[i][0] - series[start][0] > series[best[1]][0] - series[best[0]][0]:
-            best = (start, i)
-    return best
+    if start is not None:
+        blocks.append((start, last_fast))
+    return blocks
+
+
+def work_sequences(series: list[tuple[float, float, float]], blocks: list[tuple[int, int]]) -> list[list[tuple[int, int]]]:
+    """Candidate threshold work: every single block, and every run of cruise reps joined by short recoveries."""
+    def secs(block: tuple[int, int]) -> float:
+        return series[block[1]][0] - series[block[0]][0]
+
+    candidates = [[b] for b in blocks]
+    reps = [b for b in blocks if secs(b) >= MIN_REP_SECONDS]
+    group: list[tuple[int, int]] = []
+    for rep in reps:
+        if group and series[rep[0]][0] - series[group[-1][1]][0] > MAX_RECOVERY_SECONDS:
+            if len(group) > 1:
+                candidates.append(group)
+            group = []
+        group.append(rep)
+    if len(group) > 1:
+        candidates.append(group)
+    return candidates
+
+
+def effective_minutes(series: list[tuple[float, float, float]], sequence: list[tuple[int, int]]) -> tuple[float, float, float]:
+    """(work, recovery, effective) minutes of a sequence of blocks."""
+    work = sum(series[e][0] - series[s][0] for s, e in sequence) / 60
+    recovery = sum(series[sequence[k + 1][0]][0] - series[sequence[k][1]][0] for k in range(len(sequence) - 1)) / 60
+    return work, recovery, work * work / (work + recovery)
 
 
 def score_block(series: list[tuple[float, float, float]]) -> dict | None:
-    """CS components for the longest threshold block, or None if it is shorter than MIN_BLOCK_MINUTES."""
-    smoothed = smooth_speed(series)
-    block = longest_block(series, smoothed)
-    if block is None:
-        return None
-    start, end = block
-    block_minutes = (series[end][0] - series[start][0]) / 60
-    if block_minutes < MIN_BLOCK_MINUTES:
-        return {"block_minutes": block_minutes, "cs": None}
+    """CS components for the best threshold work (continuous block or cruise intervals), or None if there is none.
 
-    analysed = [i for i in range(start, end + 1) if series[i][0] >= series[start][0] + LAG_SECONDS]
-    mid = series[analysed[0]][0] + (series[analysed[-1]][0] - series[analysed[0]][0]) / 2
+    When the best work is shorter than MIN_BLOCK_MINUTES the result has "cs": None.
+    """
+    smoothed = smooth_speed(series)
+    blocks = find_blocks(series, smoothed)
+    if not blocks:
+        return None
+    sequence = max(work_sequences(series, blocks), key=lambda seq: effective_minutes(series, seq)[2])
+    work, recovery, effective = effective_minutes(series, sequence)
+    base_info = {"block_minutes": effective, "work_minutes": work, "recovery_minutes": recovery, "reps": len(sequence)}
+    if work < MIN_BLOCK_MINUTES:
+        return {**base_info, "cs": None}
+
+    steady = [[i for i in range(s, e + 1) if series[i][0] >= series[s][0] + LAG_SECONDS] for s, e in sequence]
+    analysed = [i for part in steady for i in part]
 
     def avg(indices: list[int], col: int) -> float:
         return sum(series[i][col] for i in indices) / len(indices)
 
     hr, speed = avg(analysed, 1), avg(analysed, 2)
-    first = [i for i in analysed if series[i][0] <= mid]
-    second = [i for i in analysed if series[i][0] > mid]
+    if len(sequence) == 1:
+        mid = series[analysed[0]][0] + (series[analysed[-1]][0] - series[analysed[0]][0]) / 2
+        first = [i for i in analysed if series[i][0] <= mid]
+        second = [i for i in analysed if series[i][0] > mid]
+    else:
+        first, second = steady[0], steady[-1]
     ef1 = avg(first, 2) / avg(first, 1)
     ef2 = avg(second, 2) / avg(second, 1)
     decoupling_pct = (ef1 - ef2) / ef1 * 100
@@ -143,20 +209,27 @@ def score_block(series: list[tuple[float, float, float]]) -> dict | None:
     in_band = sum(1 for i in analysed if slow_band <= smoothed[i] <= fast_band) / len(analysed)
 
     m_drift = decoupling_multiplier(decoupling_pct)
-    base = speed / hr * block_minutes * 100
+    base = speed / hr * effective * 100
     return {
-        "block_minutes": block_minutes, "speed": speed, "hr": hr,
+        **base_info, "speed": speed, "hr": hr,
         "decoupling_pct": decoupling_pct, "m_drift": m_drift, "c": in_band,
         "base": base, "cs": base * in_band * m_drift,
     }
 
 
+def work_str(r: dict) -> str:
+    if r["reps"] == 1:
+        return f"continuo {r['work_minutes']:.1f} min"
+    return f"{r['reps']} frazioni, {r['work_minutes']:.1f} min (rec. {r['recovery_minutes']:.1f})"
+
+
 def write_log(path: Path, results: list[dict]) -> None:
-    headers = ["Data", "Attivita", "Blocco", "Passo blocco", "FC blocco", "C (in fascia)",
+    headers = ["Data", "Attivita", "Lavoro", "Minuti efficaci", "Passo blocco", "FC blocco", "C (in fascia)",
                "Decoupling", "M_drift", "Base", "CS", "Livello"]
     rows = [[
         r["date"].isoformat(),
         r["name"],
+        work_str(r),
         f"{r['block_minutes']:.1f} min",
         pace_str(r["speed"]),
         f"{r['hr']:.0f} bpm",
@@ -172,23 +245,24 @@ def write_log(path: Path, results: list[dict]) -> None:
     lines = [
         "# Capacity Score Log",
         "",
-        "Score di capacita aerobica dei Tempo run: `CS = (velocita m/s / FC) x minuti di blocco x 100 x C x M_drift`.",
+        "Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise intervals): `CS = (velocita m/s / FC) x minuti efficaci x 100 x C x M_drift`.",
         "",
-        f"- **Blocco**: il tratto continuo piu lungo sotto {pace_str(1000 / BLOCK_PACE_LIMIT_SEC_KM)}; riscaldamento e defaticamento esclusi. Solo blocchi di almeno {MIN_BLOCK_MINUTES} minuti: le sedute a ripetute non hanno CS.",
-        f"- **Passo e FC del blocco**: medie del blocco senza i primi {LAG_SECONDS // 60} minuti, in cui la FC sta ancora salendo.",
-        f"- **C (controllo del passo)**: quota del blocco corsa nella fascia Tempo {band}/km (passo medio su {SMOOTHING_SECONDS}s).",
-        "- **M_drift (deriva)**: decoupling passo:FC tra prima e seconda meta del blocco; 1.0 se <= 5%, altrimenti 1 - (decoupling - 5)/100.",
+        f"- **Lavoro**: i tratti sotto {pace_str(1000 / BLOCK_PACE_LIMIT_SEC_KM)}; riscaldamento, recuperi e defaticamento esclusi. Un blocco continuo, oppure frazioni di almeno {MIN_REP_SECONDS // 60} minuti con recuperi di al massimo {MAX_RECOVERY_SECONDS // 60} minuti. Serve almeno {MIN_BLOCK_MINUTES} minuti di lavoro.",
+        "- **Minuti efficaci**: continuo, la durata del blocco; a frazioni, lavoro x lavoro / (lavoro + recupero): i recuperi diluiscono il lavoro (convenzione N=1 del 2/12/2026).",
+        f"- **Passo e FC**: medie di ogni blocco senza i suoi primi {LAG_SECONDS // 60} minuti, in cui la FC sta ancora salendo (dopo il riscaldamento o dopo il recupero): continuo e frazioni si leggono entrambi a regime.",
+        f"- **C (controllo del passo)**: quota del lavoro analizzato corsa nella fascia Tempo {band}/km, cioe soglia -5\"/+15\" (passo medio su {SMOOTHING_SECONDS}s). Un Tempo piu lento della fascia non e un Tempo: C crolla e il CS con lui.",
+        "- **M_drift (deriva)**: decoupling passo:FC tra prima e seconda meta del blocco continuo, o tra la prima e l'ultima frazione; 1.0 se <= 5%, altrimenti 1 - (decoupling - 5)/100.",
         "- **Da guardare oltre al CS**: la FC del blocco a parita di passo. Se scende nelle settimane, la capacita aerobica sta migliorando.",
         "",
         "## Categorie",
         "",
-        *markdown_table(["Livello", "CS", "Blocco continuo a soglia", "Capacita aerobica"], level_rows()),
+        *markdown_table(["Livello", "CS", "Minuti a soglia", "Capacita aerobica"], level_rows()),
         "",
         "Le durate indicative valgono per circa 1.6-2 punti di CS al minuto: chi e piu efficiente, cioe piu veloce a parita di FC, sale di livello con meno minuti.",
         "",
         "## Tempo run",
         "",
-        *(markdown_table(headers, rows) if rows else [f"Nessun Tempo con un blocco continuo di almeno {MIN_BLOCK_MINUTES} minuti finora."]),
+        *(markdown_table(headers, rows) if rows else [f"Nessun Tempo con almeno {MIN_BLOCK_MINUTES} minuti di lavoro a soglia finora."]),
         "",
     ]
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -213,7 +287,7 @@ def main() -> int:
         print("Set GARMIN_EMAIL and GARMIN_PASSWORD before running this script.", file=sys.stderr)
         return 1
 
-    tempos = [r for r in parse_logged_runs(args.logs_dir) if "tempo" in r["name"].lower()]
+    tempos = [r for r in parse_logged_runs(args.logs_dir) if any(k in r["name"].lower() for k in ("tempo", "cruise"))]
     token_dir = os.path.expanduser(os.getenv("GARMINTOKENS") or "~/.garmin-running-coach-tokens")
     client = login(email, password, token_dir)
 
@@ -223,12 +297,12 @@ def main() -> int:
         block = score_block(extract_series(client, activity["activityId"]))
         if block is None or block["cs"] is None:
             minutes = 0 if block is None else block["block_minutes"]
-            print(f"{run['date']} {run['name']}: blocco continuo piu lungo {minutes:.1f} min - nessun CS")
+            print(f"{run['date']} {run['name']}: lavoro a soglia {minutes:.1f} min efficaci - nessun CS")
             scored.append({**run, "cs": None})
             continue
         r = {**run, **block}
         scored.append(r)
-        print(f"{r['date']} {r['name']}: CS {r['cs']:.1f} ({level(r['cs'])}) - blocco {r['block_minutes']:.1f} min, "
+        print(f"{r['date']} {r['name']}: CS {r['cs']:.1f} ({level(r['cs'])}) - {work_str(r)}, {r['block_minutes']:.1f} min efficaci, "
               f"{pace_str(r['speed'])} @ {r['hr']:.0f} bpm, C {r['c']:.2f}, dec {r['decoupling_pct']:.1f}%")
 
     write_log(Path(args.output), [r for r in scored if r["cs"] is not None])

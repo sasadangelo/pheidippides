@@ -1,0 +1,31 @@
+# Week 15 Coaching Notes
+**Data:** 2 dicembre 2026 (mercoledì, S14 del piano: scarico verso la Best Woman 10K del 6/12)
+
+## Tema: oltre i 20' di Tempo, e come misurare la capacità aerobica
+
+### Cosa chiede l'atleta
+- Daniels fissa a ~20' il blocco continuo al passo T: per crescere oltre servono i cruise intervals. Ma come si misura allora la capacità aerobica, se dopo il recupero ogni frazione riparte da una FC più bassa?
+- Osservazione dell'atleta: anche il primo blocco ha la sua rampa, dopo il riscaldamento; ogni blocco parte "da sotto", quindi vanno trattati tutti allo stesso modo.
+
+### Lettura
+- Il tetto dei 20' vale per il **passo T preciso**, non per il lavoro di soglia: oltre si va a frazioni (cruise intervals) o un po' più piano (Tempo sotto soglia). Oggi il continuo è a ~19' (Tempo 3000 m di S13): resta il gradino dei 20' (~3200 m), poi le frazioni.
+- Il CS esistente contava solo blocchi continui di almeno 20', ma la sua scala arriva a 45-60': col tetto di Daniels non sarebbe mai salito.
+- La FC più bassa all'inizio pesa solo nei primi 1-2' di ogni blocco. Dopo 1' di jog la FC scende a ~155, non ai ~139 del dopo-riscaldamento: la rampa più lunga è quella della prima frazione.
+- Il rischio vero è il confronto cruise contro continuo: senza scarto il cruise ha 3-4 rampe, FC media più bassa, efficienza gonfiata, CS "gratis".
+
+### Decisione (2/12, con l'atleta)
+CS esteso ai cruise intervals (`calculate_capacity_score.py`, risultati in `health-log/capacity-score.md`):
+- **Lavoro**: un blocco continuo, oppure frazioni di almeno 5' con recuperi di al massimo 3'. Almeno 20' di lavoro.
+- **Ogni blocco, continuo o frazione, si legge senza i suoi primi 2'**: passo e FC solo a regime.
+- **Minuti efficaci**: continuo = durata del blocco; frazioni = lavoro × lavoro ÷ (lavoro + recupero). Es. 3×8' con 1' → 24 × 24/27 = 21.3'. Convenzione N=1, non legge fisiologica.
+- **Deriva**: continuo, prima metà contro seconda; frazioni, parte stabile della prima contro quella dell'ultima. È il segnale di capacità aerobica: se l'ultima frazione chiude alla FC della prima, la soglia regge a lungo.
+- **Riferimento**: ogni mesociclo un Tempo continuo da 20' (o una gara). Le frazioni allenano, il continuo misura.
+- Esempi: 3×8' a 6:20 con 1' e FC 164 → CS ≈ 34; Tempo 3000 m di S13 (19', 6:22, FC ~165) → ≈ 30.
+
+### E un Tempo più lungo ma più lento? (2/12, con l'atleta)
+- Rallentando, passo e FC scendono insieme e l'efficienza resta quasi uguale (lungo S13: 6:56 a 150 → 1.60; Tempo S13: 6:22 a 165 → 1.59). Il CS premierebbe solo i minuti: 40' a 6:40 sembrerebbe "soglia avanzata".
+- **Deciso: niente Tempo troppo lenti, né nel piano né nel CS.** Il Tempo sta nella fascia soglia -5"/+15" (oggi 6:10-6:30); oltre i 20' si allunga con i cruise intervals, non rallentando. Un blocco più lungo può cedere qualche secondo, ma resta in fascia.
+- Nel CS la fascia ora segue la soglia di `training-zones.yaml`: se la soglia migliora, la fascia si sposta da sola. Un "Tempo" fuori fascia ha C ≈ 0 e quindi CS ≈ 0.
+
+### Quando si usa
+Nella pianificazione del prossimo macrociclo, dopo la 10K del 6/12.
