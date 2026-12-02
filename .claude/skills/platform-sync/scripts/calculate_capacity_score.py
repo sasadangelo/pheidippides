@@ -23,7 +23,7 @@ most effective minutes is scored. Short reps with long recoveries (the old
   4x5' with 1' counts less than 20' continuous (an N=1 convention, agreed with
   the athlete on 2026-12-02, not a physiological law).
 - C (pace control) = share of the analysed seconds whose 30s-smoothed pace sits
-  inside the Tempo band (threshold pace -5"/+15", from training-zones.yaml):
+  inside the Tempo band (threshold pace -8"/+12", from training-zones.yaml):
   starting too fast and fading, or slowing out of the band, both lower it. A
   Tempo slower than the band is not a Tempo, so it scores close to 0: this is
   what keeps the minutes honest, since speed/HR barely changes when pace and HR
@@ -71,7 +71,7 @@ MAX_GAP_SECONDS = 20  # brief dips below the limit (a bend, a crossing) don't sp
 LAG_SECONDS = 120
 SMOOTHING_SECONDS = 30
 TRAINING_ZONES_CONFIG = Path(".claude/training-zones.yaml")
-TEMPO_BAND_OFFSETS = (-5, 15)  # Tempo band around threshold pace: a longer block may slow a little, never more
+TEMPO_BAND_OFFSETS = (-8, 12)  # Tempo band around threshold pace: a longer block may slow a little, never more
 
 
 def threshold_pace(config: Path = TRAINING_ZONES_CONFIG) -> int:
@@ -80,7 +80,7 @@ def threshold_pace(config: Path = TRAINING_ZONES_CONFIG) -> int:
     return int(match.group(1)) if match else 375
 
 
-# The Tempo band follows the threshold: 6:10-6:30/km at 6:15. Work slower than the band is not
+# The Tempo band follows the threshold: 6:10-6:30/km at 6:18. Work slower than the band is not
 # a Tempo (agreed with the athlete on 2026-12-02): it lowers C, so a slow "Tempo" scores ~0.
 TEMPO_BAND_SEC_KM = tuple(threshold_pace() + off for off in TEMPO_BAND_OFFSETS)
 
@@ -250,7 +250,7 @@ def write_log(path: Path, results: list[dict]) -> None:
         f"- **Lavoro**: i tratti sotto {pace_str(1000 / BLOCK_PACE_LIMIT_SEC_KM)}; riscaldamento, recuperi e defaticamento esclusi. Un blocco continuo, oppure frazioni di almeno {MIN_REP_SECONDS // 60} minuti con recuperi di al massimo {MAX_RECOVERY_SECONDS // 60} minuti. Serve almeno {MIN_BLOCK_MINUTES} minuti di lavoro.",
         "- **Minuti efficaci**: continuo, la durata del blocco; a frazioni, lavoro x lavoro / (lavoro + recupero): i recuperi diluiscono il lavoro (convenzione N=1 del 2/12/2026).",
         f"- **Passo e FC**: medie di ogni blocco senza i suoi primi {LAG_SECONDS // 60} minuti, in cui la FC sta ancora salendo (dopo il riscaldamento o dopo il recupero): continuo e frazioni si leggono entrambi a regime.",
-        f"- **C (controllo del passo)**: quota del lavoro analizzato corsa nella fascia Tempo {band}/km, cioe soglia -5\"/+15\" (passo medio su {SMOOTHING_SECONDS}s). Un Tempo piu lento della fascia non e un Tempo: C crolla e il CS con lui.",
+        f"- **C (controllo del passo)**: quota del lavoro analizzato corsa nella fascia Tempo {band}/km, cioe soglia -8\"/+12\" (passo medio su {SMOOTHING_SECONDS}s). Un Tempo piu lento della fascia non e un Tempo: C crolla e il CS con lui.",
         "- **M_drift (deriva)**: decoupling passo:FC tra prima e seconda meta del blocco continuo, o tra la prima e l'ultima frazione; 1.0 se <= 5%, altrimenti 1 - (decoupling - 5)/100.",
         "- **Da guardare oltre al CS**: la FC del blocco a parita di passo. Se scende nelle settimane, la capacita aerobica sta migliorando.",
         "",

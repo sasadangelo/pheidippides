@@ -13,7 +13,12 @@ pace:
   # IF/TSS in garmin_sync.py. Median of the last three Tempo estimates in
   # health-log/threshold.md (6:11, 6:21, 6:15), replacing Garmin's 6:04 on 2026-10-18;
   # update when a real threshold test/race gives a better number.
-  threshold_sec_per_km: 375  # 6:15/km
+  # 2026-12-02, agreed with the athlete: threshold as a range until the Best Woman 10K (6 Dec)
+  # gives a better number. 6:15 = median of the October Tempos; 6:22 = S13 Tempo 3000 m at
+  # threshold HR (27/11). Point value = Rome 5K (6:18, 8/11), the most direct measure; the
+  # continuous Tempo band stays 6:10-6:30.
+  threshold_range_sec_per_km: [375, 382]  # 6:15-6:22/km
+  threshold_sec_per_km: 378  # 6:18/km
 
 power:
   # Garmin wrist running power (Forerunner 255): not comparable with Stryd or other brands.

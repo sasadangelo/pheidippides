@@ -600,7 +600,7 @@ function render() {
   const racePts = key => races.map(r => ({ d: r.date, y: key === "pace" ? r.pace : r.hr, tip: `<b>${r.name}</b><br>${fmtNum(r.km, 2)} km a ${fmtPace(r.pace)}/km · FC ${r.hr}` }));
   timeDots(document.getElementById("c-tempo-pace"), {
     series: [{ color: "--s3", points: blockPts("pace") }, { color: "--s5", points: racePts("pace") }],
-    invert: true, yFmt: fmtPace, refs: [{ y: 375, label: "6:15" }],
+    invert: true, yFmt: fmtPace, refs: [{ y: 378, label: "6:18" }],
   });
   legend("l-tempo-hr", [{ name: "Blocco Tempo", color: "--s3", cls: "dot" }, { name: "Gara (media)", color: "--s5", cls: "dot" }, { name: "FC soglia 165", cls: "line" }]);
   timeDots(document.getElementById("c-tempo-hr"), {

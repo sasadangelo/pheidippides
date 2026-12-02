@@ -68,8 +68,8 @@ missing, run onboarding or season planning first.
   endurance; easy runs when a day is added).
 - **Tempo**: a continuous block up to ~20' at threshold pace (Daniels). Beyond that, more minutes
   come from cruise intervals (reps of 5-15' with ~1' of jog every 5'), not from slowing down: a
-  longer block may ease a few seconds, but always stays in the Tempo band (threshold -5"/+15",
-  e.g. 6:10-6:30 at 6:15). Slower than the band is not a Tempo and the Capacity Score doesn't
+  longer block may ease a few seconds, but always stays in the Tempo band (threshold -8"/+12",
+  e.g. 6:10-6:30 at 6:18). Slower than the band is not a Tempo and the Capacity Score doesn't
   count it (agreed 2026-12-02).
 - Strength and cross-training slots, where they don't harm the key sessions.
 

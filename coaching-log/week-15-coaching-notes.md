@@ -19,13 +19,20 @@ CS esteso ai cruise intervals (`calculate_capacity_score.py`, risultati in `heal
 - **Ogni blocco, continuo o frazione, si legge senza i suoi primi 2'**: passo e FC solo a regime.
 - **Minuti efficaci**: continuo = durata del blocco; frazioni = lavoro × lavoro ÷ (lavoro + recupero). Es. 3×8' con 1' → 24 × 24/27 = 21.3'. Convenzione N=1, non legge fisiologica.
 - **Deriva**: continuo, prima metà contro seconda; frazioni, parte stabile della prima contro quella dell'ultima. È il segnale di capacità aerobica: se l'ultima frazione chiude alla FC della prima, la soglia regge a lungo.
-- **Riferimento**: ogni mesociclo un Tempo continuo da 20' (o una gara). Le frazioni allenano, il continuo misura.
 - Esempi: 3×8' a 6:20 con 1' e FC 164 → CS ≈ 34; Tempo 3000 m di S13 (19', 6:22, FC ~165) → ≈ 30.
 
 ### E un Tempo più lungo ma più lento? (2/12, con l'atleta)
 - Rallentando, passo e FC scendono insieme e l'efficienza resta quasi uguale (lungo S13: 6:56 a 150 → 1.60; Tempo S13: 6:22 a 165 → 1.59). Il CS premierebbe solo i minuti: 40' a 6:40 sembrerebbe "soglia avanzata".
-- **Deciso: niente Tempo troppo lenti, né nel piano né nel CS.** Il Tempo sta nella fascia soglia -5"/+15" (oggi 6:10-6:30); oltre i 20' si allunga con i cruise intervals, non rallentando. Un blocco più lungo può cedere qualche secondo, ma resta in fascia.
+- **Deciso: niente Tempo troppo lenti, né nel piano né nel CS.** Il Tempo sta nella fascia soglia -8"/+12" (oggi 6:10-6:30); oltre i 20' si allunga con i cruise intervals, non rallentando. Un blocco più lungo può cedere qualche secondo, ma resta in fascia.
 - Nel CS la fascia ora segue la soglia di `training-zones.yaml`: se la soglia migliora, la fascia si sposta da sola. Un "Tempo" fuori fascia ha C ≈ 0 e quindi CS ≈ 0.
+
+### Il confronto si fa solo con il CS (2/12, con l'atleta)
+- Il **3500 m** sarà l'ultimo Tempo continuo: ~22' a 6:20-6:30 (centro 6:25), il primo CS vero. Poi la soglia si allena a cruise intervals.
+- **Nessun test continuo per mesociclo**: in carico sarebbe sottoallenante, e nello scarico l'atleta non vuole Tempo. Niente nemmeno cruise "standard".
+- **Il CS è l'unico elemento di confronto**, con il passo a parità di FC e le gare come contesto. Perché funzioni:
+  - stessa fonte di FC in tutte le sedute di soglia (il CS dipende dalla FC: polso e fascia H9 non si mescolano);
+  - si legge il trend su 2-3 sedute, non il singolo valore;
+  - FC non valida (artefatto, fascia guasta come il 20/11) → la seduta non ha CS, non si stima.
 
 ### Quando si usa
 Nella pianificazione del prossimo macrociclo, dopo la 10K del 6/12.

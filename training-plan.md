@@ -51,6 +51,8 @@ FC max e FC di soglia stimate dalle gare 2026 (FC media degli ultimi 20' sempre 
 
 **Criterio di regolarità** (ripetute e Tempo): le frazioni devono restare entro 2-3" l'una dall'altra, l'ultima veloce come la prima. Se sono regolari, nella seduta successiva si può stare nella metà veloce della fascia; se le ultime calano di 3-4", nella metà lenta.
 
+**Soglia del 2 dicembre**: un intervallo, **6:15-6:22/km, centro 6:18** (la Roma 5K, la misura più diretta), finché la Best Woman 10K non dà un numero migliore. 6:15 è la mediana dei Tempo di ottobre, 6:22 il Tempo 3000 m di S13 alla FC di soglia. La fascia del Tempo continuo resta 6:10-6:30.
+
 **Revisione dei ritmi del 15 ottobre**: fasce di 400m, 800m e Tempo continuo riviste (appunti dell'11/10 nelle note di week-7, confermati dalle 8x400 del 13/10 a 2:08-2:14), FC max portata a 185, 1600m tolto dalle ripetute, recupero camminato ammesso sulle ripetute brevi. Dopo la Roma 5K si confronta il VDOT della gara con quello del test di soglia del 29/10 (6:15/km, VDOT ~30-31): la gara è progressiva, non a tutta, quindi il suo VDOT è un valore minimo. I ritmi si alzano solo se il VDOT della gara è più alto; se è più basso restano ancorati al test. Il primo VDOT vero arriverà da una gara corsa a fondo (la 5K di febbraio o la 10K, se chiusa forte).
 
 ## Struttura
