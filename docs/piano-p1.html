@@ -160,6 +160,15 @@ nav.weeks { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
 nav.weeks a { font-size: 12.5px; text-decoration: none; color: var(--text-secondary); border: 1px solid var(--border); border-radius: 99px; padding: 2px 9px; background: var(--surface-1); }
 nav.weeks a.done { color: var(--good-text); }
 nav.weeks a.now { color: var(--s1); border-color: currentColor; }
+.muted { color: var(--text-muted); font-weight: 400; }
+.sess h4 a { color: inherit; text-decoration: none; }
+.sess h4 a:hover { color: var(--s1); }
+.minor a { color: inherit; }
+.wi { margin-top: 12px; font-size: 13px; max-width: 520px; }
+.it { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; }
+.ib { position: relative; height: 9px; border-radius: 99px; background: var(--s2); margin-top: 4px; overflow: visible; flex: 1; }
+.ib i { position: absolute; inset: 0 auto 0 0; border-radius: 99px 0 0 99px; background: var(--s3); }
+.ib em { position: absolute; left: 80%; top: -3px; bottom: -3px; border-left: 2px dashed var(--text-primary); }
 </style>
 </head>
 <body>
@@ -170,7 +179,7 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
     <p class="sub">14 settimane: 10 verso la Roma 5K, 4 verso la Best Woman 10K. Per ogni settimana le sedute fatte, le note dell'atleta e il commento del coach.</p>
     <nav class="weeks"><a href="#s1" class="done">S1</a><a href="#s2" class="done">S2</a><a href="#s3" class="done">S3</a><a href="#s4" class="done">S4</a><a href="#s5" class="done">S5</a><a href="#s6" class="done">S6</a><a href="#s7" class="done">S7</a><a href="#s8" class="done">S8</a><a href="#s9" class="done">S9</a><a href="#s10" class="done">S10</a><a href="#s11" class="done">S11</a><a href="#s12" class="done">S12</a><a href="#s13" class="done">S13</a><a href="#s14" class="now">S14</a><a href="#s0">S0</a></nav>
   </header>
-  <div class="tiles"><div class="tile"><div class="k">Settimane</div><div class="v">13 / 14</div><div class="d">chiuse sul totale del piano</div></div><div class="tile"><div class="k">Km corsi</div><div class="v">200</div><div class="d">S1 → oggi, riscaldamenti inclusi</div></div><div class="tile"><div class="k">Sedute con RPE</div><div class="v">39</div><div class="d">votate a fine corsa</div></div><div class="tile"><div class="k">Gare</div><div class="v" style="font-size:18px">Roma 5K · Best Woman 10K</div><div class="d">8 novembre · 6 dicembre</div></div></div>
+  <div class="tiles"><div class="tile"><div class="k">Settimane</div><div class="v">13 / 14</div><div class="d">chiuse sul totale del piano</div></div><div class="tile"><div class="k">Km corsi</div><div class="v">200</div><div class="d">S1 → oggi, riscaldamenti inclusi</div></div><div class="tile"><div class="k">Sedute con RPE</div><div class="v">39</div><div class="d">votate a fine corsa</div></div><div class="tile"><div class="k">Lento / qualità</div><div class="v">78/22</div><div class="d">per tempo, S1 → oggi · per km 72/28</div></div><div class="tile"><div class="k">Gare</div><div class="v" style="font-size:18px">Roma 5K · Best Woman 10K</div><div class="d">8 novembre · 6 dicembre</div></div></div>
   <div class="card chartc"><h3>Km per settimana</h3><div class="legend"><span><i style="background:var(--s1)"></i>carico</span><span><i style="background:var(--neutral)"></i>scarico / recupero</span><span><i style="background:var(--s2)"></i>gara</span><span><i class="line" style="border-top:2px solid var(--text-primary)"></i>piano</span></div><div class="bars"><a class="col load" href="#s1" title="S1: 12.0 km su 9.0 di piano"><span class="bv">12</span><span class="bw"><i style="height:57%"></i><em style="bottom:42%"></em></span><span class="bl">S1</span></a><a class="col load" href="#s2" title="S2: 11.3 km su 12.4 di piano"><span class="bv">11</span><span class="bw"><i style="height:53%"></i><em style="bottom:58%"></em></span><span class="bl">S2</span></a><a class="col load" href="#s3" title="S3: 14.4 km su 13.0 di piano"><span class="bv">14</span><span class="bw"><i style="height:68%"></i><em style="bottom:61%"></em></span><span class="bl">S3</span></a><a class="col light" href="#s4" title="S4: 11.4 km su 10.6 di piano"><span class="bv">11</span><span class="bw"><i style="height:54%"></i><em style="bottom:50%"></em></span><span class="bl">S4</span></a><a class="col load" href="#s5" title="S5: 16.2 km su 14.2 di piano"><span class="bv">16</span><span class="bw"><i style="height:76%"></i><em style="bottom:67%"></em></span><span class="bl">S5</span></a><a class="col load" href="#s6" title="S6: 17.5 km su 15.3 di piano"><span class="bv">18</span><span class="bw"><i style="height:83%"></i><em style="bottom:72%"></em></span><span class="bl">S6</span></a><a class="col load" href="#s7" title="S7: 18.1 km su 16.8 di piano"><span class="bv">18</span><span class="bw"><i style="height:85%"></i><em style="bottom:79%"></em></span><span class="bl">S7</span></a><a class="col light" href="#s8" title="S8: 13.6 km su 12.6 di piano"><span class="bv">14</span><span class="bw"><i style="height:64%"></i><em style="bottom:59%"></em></span><span class="bl">S8</span></a><a class="col load" href="#s9" title="S9: 18.6 km su 17.0 di piano"><span class="bv">19</span><span class="bw"><i style="height:88%"></i><em style="bottom:80%"></em></span><span class="bl">S9</span></a><a class="col race" href="#s10" title="S10: 10.7 km su 3.4 di piano"><span class="bv">11</span><span class="bw"><i style="height:50%"></i><em style="bottom:16%"></em></span><span class="bl">S10</span></a><a class="col light" href="#s11" title="S11: 13.9 km su 15.0 di piano"><span class="bv">14</span><span class="bw"><i style="height:66%"></i><em style="bottom:71%"></em></span><span class="bl">S11</span></a><a class="col load" href="#s12" title="S12: 18.4 km su 17.2 di piano"><span class="bv">18</span><span class="bw"><i style="height:87%"></i><em style="bottom:81%"></em></span><span class="bl">S12</span></a><a class="col load" href="#s13" title="S13: 21.2 km su 19.1 di piano"><span class="bv">21</span><span class="bw"><i style="height:100%"></i><em style="bottom:90%"></em></span><span class="bl">S13</span></a><a class="col race now" href="#s14" title="S14: 2.9 km su 3.8 di piano"><span class="bv">3</span><span class="bw"><i style="height:14%"></i><em style="bottom:18%"></em></span><span class="bl">S14</span></a></div></div>
 <section id="s14" class="wk now">
 <div class="wh">
@@ -178,9 +187,10 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">30 novembre - 6 dicembre <span class="state cur">● in corso</span></div><h2>Gara 2</h2><div class="wp"><span class="chip">🏁 gara</span>I · Scarico Gara 2</div></div>
 <div class="vol"><div class="vt"><b>2.9</b> / 3.8 km</div><div class="vb"><i style="width:64%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 59/41)</span></span><div class="it"><span><b>68</b>% lento · <b>32</b>% qualità</span><span class="muted">13:34 / 6:15</span></div><div class="ib"><i style="width:68%"></i><em></em></div></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">1 dic</span><span class="feel f-good">Forte</span></div>
-<h4>S14 Light intervals</h4>
+<h4><a href="piano-p1/2026-12-01-s14-light-intervals.html">S14 Light intervals →</a></h4>
 <div class="stats"><div class="st"><b>2.9</b><span>km</span></div><div class="st"><b>6:49</b><span>min/km</span></div><div class="st"><b>149</b><span>FC media</span></div><div class="st"><b>2</b><span>RPE</span></div></div>
 <blockquote class="note">Inizia lo scarico pre gara. Per la prima volta intervalli tutti di corsa. Ho recuperato corricchiando anche se molto lentamente.</blockquote>
 <div class="rev"><span class="who">Coach</span>come previsto, anzi un filo meglio: recuperi di corsa con la FC sotto soglia, un buon segno della base aerobica. I 200 un po' veloci: in scarico va bene, ma 5:10 resta il pavimento
@@ -194,22 +204,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">23-29 novembre <span class="state ok">✓ chiusa</span></div><h2>Sviluppo verso 10K</h2><div class="wp"><span class="chip">carico</span>H · Sviluppo verso 10K</div></div>
 <div class="vol"><div class="vt"><b>21.2</b> / 19.1 km</div><div class="vb"><i style="width:92%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 69/31)</span></span><div class="it"><span><b>73</b>% lento · <b>27</b>% qualità</span><span class="muted">1:50:07 / 39:43</span></div><div class="ib"><i style="width:73%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Il picco: tre su tre, 21.2 km. 3x400+3x800 con i recuperi nuovi, Tempo 3000 m a 6:19-6:23 (soglia 6:22), lungo 8.5 km a 6:56 con FC 150.</li><li>ES 13.6, oltre la "Base solida": la distanza non è più il limite. Strategia della 10K decisa, si va in scarico.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">24 nov</span><span class="feel f-mid">Normale</span></div>
-<h4>S13 Intervals 3x400+3x800</h4>
+<h4><a href="piano-p1/2026-11-24-s13-intervals-3x400-3x800.html">S13 Intervals 3x400+3x800 →</a></h4>
 <div class="stats"><div class="st"><b>7.7</b><span>km</span></div><div class="st"><b>7:26</b><span>min/km</span></div><div class="st"><b>147</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. Con recuperi più ampi l&#x27;allenamento è stato più alla mia portata. Per la prima volta il recupero è stato sempre all&#x27;inizio camminato poi corricchiando quando la Fc andava in zona 1.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">27 nov</span><span class="feel f-good">Forte</span></div>
-<h4>S13 Tempo 3000m</h4>
+<h4><a href="piano-p1/2026-11-27-s13-tempo-3000m.html">S13 Tempo 3000m →</a></h4>
 <div class="stats"><div class="st"><b>5.0</b><span>km</span></div><div class="st"><b>6:46</b><span>min/km</span></div><div class="st"><b>158</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Ottimo Allenamento. Mobilità,  riscaldamento poi via con il Tempo. Stavo molto bene tanto che ho dovuto frenare nel riscaldamento perché arrivavo con facilità a 6:35. Durante il Tempo non ho mai avvertito troppa fatica tranne che sul finale ed ad inizio defaticamento per recuperare. Ho fatto poi una passeggiata di 1.5km per vedere se con stretching allevia un po&#x27; i DOMS. Fascite plantare si è fatta sentire nel finale, poi sparita.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">29 nov</span><span class="feel f-good">Molto forte</span></div>
-<h4>S13 Long run 8.5km</h4>
+<h4><a href="piano-p1/2026-11-29-s13-long-run-8-5km.html">S13 Long run 8.5km →</a></h4>
 <div class="stats"><div class="st"><b>8.5</b><span>km</span></div><div class="st"><b>6:56</b><span>min/km</span></div><div class="st"><b>150</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Ottimo allenamento, oggi mi sentivo molto forte. Forse ho spinto un pochino in più ma ad ogni modo non mi sembra la Fc sia aumentata nonostante il Km in più. Oggi potevo arrivare tranquillamente a 10Km a quel ritmo anche se sarebbe stato più lungo da recuperare. Considera che ieri ho fatto 2:30 di viaggio fino a Sarno e altre 2:30 al ritorno, poi ho dovuto scendere un frigo per una rampa di scale. Infine, non ho dormito benissimo come da dati Garmin.</blockquote>
 </article></div>
@@ -221,22 +232,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">16-22 novembre <span class="state ok">✓ chiusa</span></div><h2>Sviluppo verso 10K</h2><div class="wp"><span class="chip">carico</span>H · Sviluppo verso 10K</div></div>
 <div class="vol"><div class="vt"><b>18.4</b> / 17.2 km</div><div class="vb"><i style="width:89%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 69/31)</span></span><div class="it"><span><b>73</b>% lento · <b>27</b>% qualità</span><span class="muted">1:35:14 / 34:29</span></div><div class="ib"><i style="width:73%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Tre su tre, 18.4 km. Il Tempo 2500 m rifatto a 6:22-6:32 con 284 W, la potenza di soglia; lungo 7.5 km con FC 148 ed ES record 11.7.</li><li>Visita agonistica: idoneo. Fascia plantare con fastidio a fine seduta, sparito subito: da tenere d'occhio.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">17 nov</span><span class="feel f-mid">Normale</span></div>
-<h4>S12 Intervals 4x400m+2x800m</h4>
+<h4><a href="piano-p1/2026-11-17-s12-intervals-4x400m-2x800m.html">S12 Intervals 4x400m+2x800m →</a></h4>
 <div class="stats"><div class="st"><b>6.4</b><span>km</span></div><div class="st"><b>7:11</b><span>min/km</span></div><div class="st"><b>150</b><span>FC media</span></div><div class="st"><b>5</b><span>RPE</span></div></div>
 <blockquote class="note">Allenamento completato ma tosto. Stavo bene ma la seconda ripetuta da 800 è stata tostissima e mi erq sembrata un pochino lenta ma è nel range.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">20 nov</span><span class="feel f-good">Forte</span></div>
-<h4>S12 Tempo 2500m</h4>
+<h4><a href="piano-p1/2026-11-20-s12-tempo-2500m.html">S12 Tempo 2500m →</a></h4>
 <div class="stats"><div class="st"><b>4.5</b><span>km</span></div><div class="st"><b>6:47</b><span>min/km</span></div><div class="st"><b>86</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. Purtroppo la fascia cardiaca mi ha dato problemi e non wono riuscito a tracciare bene la frequenza. Per il resto tutto ok. Leggero sentore alla fascite durante defaticamento subito scomparso.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">22 nov</span><span class="feel f-good">Forte</span></div>
-<h4>S12 Long run 7.5km</h4>
+<h4><a href="piano-p1/2026-11-22-s12-long-run-7-5km.html">S12 Long run 7.5km →</a></h4>
 <div class="stats"><div class="st"><b>7.5</b><span>km</span></div><div class="st"><b>7:12</b><span>min/km</span></div><div class="st"><b>148</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Buon Allenamento. Correre a questo ritmo è un po&#x27; noioso ma alla fine l&#x27;abbiamo portato a casa. Verso la fine si è presentato qualche leggero fastidio ala fascite, sparito subito dopo la corsa.</blockquote>
 </article></div>
@@ -247,22 +259,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">9-15 novembre <span class="state ok">✓ chiusa</span></div><h2>Recupero breve</h2><div class="wp"><span class="chip">scarico</span>G · Recupero breve</div></div>
 <div class="vol"><div class="vt"><b>13.9</b> / 15.0 km</div><div class="vb"><i style="width:77%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 93/7)</span></span><div class="it"><span><b>94</b>% lento · <b>6</b>% qualità</span><span class="muted">1:35:47 / 6:13</span></div><div class="ib"><i style="width:94%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Recupero breve. Il Tempo 2500 m si è fermato a 1.7 km per fatica residua a 5 giorni dalla gara (più i vestiti pesanti): fermarsi è stato giusto.</li><li>Lungo 6.5 km con FC 148: gara recuperata. Nascono la regola post-gara e le fasce sempre larghe 20".</li></ul></div>
 <div class="sessions"><article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">10 nov</span><span class="feel f-low">Debole</span></div>
-<h4>S11 Easy run</h4>
+<h4><a href="piano-p1/2026-11-10-s11-easy-run.html">S11 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>4.0</b><span>km</span></div><div class="st"><b>7:53</b><span>min/km</span></div><div class="st"><b>148</b><span>FC media</span></div><div class="st"><b>2</b><span>RPE</span></div></div>
 <blockquote class="note">Corsa facile di recupero dalla 5K di Domenica. Oggi ho passato la giornata in ospedale per intervento mio figlio ma ho preferito correre oggi perché domani mattina devo andare in ufficio e preferisco non correre prima. Ho cercato di correre più lento possibile ma oggi la Fc è stata un po&#x27; altina sicuramente causa stress.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">13 nov</span><span class="feel f-low">Debole</span></div>
-<h4>S11 Tempo 2500m</h4>
+<h4><a href="piano-p1/2026-11-13-s11-tempo-2500m.html">S11 Tempo 2500m →</a></h4>
 <div class="stats"><div class="st"><b>3.4</b><span>km</span></div><div class="st"><b>7:05</b><span>min/km</span></div><div class="st"><b>152</b><span>FC media</span></div><div class="st"><b>5</b><span>RPE</span></div></div>
 <blockquote class="note">Pessimo allenamento. Primo allenamento fallito da Agosto. Purtroppo sono questi gli allenamenti che ti demoralizzano perché arrivano inaspettatamente quando tutto sembra andare meglio. Oggi non riuscivo a fare i 2.5 Km in soglia. Mi sono fermato dopo 1.7Km e ho camminato. Ho provato a ripartire ma alla fine ho deciso di tagliare allenamento e non insistere.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">15 nov</span><span class="feel f-good">Forte</span></div>
-<h4>S11 Long run 6.5km</h4>
+<h4><a href="piano-p1/2026-11-15-s11-long-run-6-5km.html">S11 Long run 6.5km →</a></h4>
 <div class="stats"><div class="st"><b>6.5</b><span>km</span></div><div class="st"><b>7:11</b><span>min/km</span></div><div class="st"><b>148</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Buona corsa segno che ho recuperato la gara 5k. Sarei potuto arrivare tranquillamente a 8k. Ho cercato di rimanere nel range di ritmo lento anche se il corpo avrebbe voluto fare di più. Ho guardato cercando di stare sotto 153 con tetto a 155.</blockquote>
 </article></div>
@@ -273,26 +286,27 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">2-8 novembre <span class="state ok">✓ chiusa</span></div><h2>Gara 1</h2><div class="wp"><span class="chip">🏁 gara</span>F · Scarico Gara 1</div></div>
 <div class="vol"><div class="vt"><b>10.7</b> / 3.4 km</div><div class="vb"><i style="width:100%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 44/56)</span></span><div class="it"><span><b>51</b>% lento · <b>49</b>% qualità</span><span class="muted">37:26 / 36:41</span></div><div class="ib"><i style="width:51%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Obiettivo raggiunto: Roma 5K tutta di corsa, 32:28 sull'orologio (6:18/km GPS), progressiva con 4 km a soglia in controllo, RPE 3.</li><li>Le ripetute del 3/11 "Debole" erano il solito calo d'autunno: lo scarico è arrivato al momento giusto.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">3 nov</span><span class="feel f-low">Debole</span></div>
-<h4>S10 Intervals 4x200m</h4>
+<h4><a href="piano-p1/2026-11-03-s10-intervals-4x200m.html">S10 Intervals 4x200m →</a></h4>
 <div class="stats"><div class="st"><b>2.2</b><span>km</span></div><div class="st"><b>7:20</b><span>min/km</span></div><div class="st"><b>148</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Oggi ero stanco, per fortuna l&#x27;allenamento era leggero. Non so se oggi avrei portato a termine un normale allenamento di ripetute. Penso di non aver completamente recuperato il lungo di Domenica. Inoltre, HRV e FC a riposo non sono buonissime. Credo che sia il classico calo di Ottobre a cui vado incontro quasi ogni anno. Tipicamente dopo 2 mesi intensi di allenamenti inizia ad arrivare il conto. Per ora penso allo scarico prima della gara 5K di Domenica poi vedrò con il coach.</blockquote>
 </article>
 <article class="sess k-easy">
 <div class="sh"><span class="kind">Shakeout</span><span class="day">5 nov</span><span class="feel f-good">Forte</span></div>
-<h4>S10 Shakeout 1.6km</h4>
+<h4><a href="piano-p1/2026-11-05-s10-shakeout-1-6km.html">S10 Shakeout 1.6km →</a></h4>
 <div class="stats"><div class="st"><b>1.6</b><span>km</span></div><div class="st"><b>7:32</b><span>min/km</span></div><div class="st"><b>138</b><span>FC media</span></div><div class="st"><b>1</b><span>RPE</span></div></div>
 <blockquote class="note">Corsa leggera solo per tenermi attivo senza affaticarmi, in vista della gara di domenica.</blockquote>
 </article>
 <article class="sess k-race">
 <div class="sh"><span class="kind">Gara</span><span class="day">8 nov</span><span class="feel f-good">Forte</span></div>
-<h4>Rome 5k</h4>
+<h4><a href="piano-p1/2026-11-08-rome-5k.html">Rome 5k →</a></h4>
 <div class="stats"><div class="st"><b>5.2</b><span>km</span></div><div class="st"><b>6:18</b><span>min/km</span></div><div class="st"><b>163</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Fc con fascia non funzionava bene quindi ho usata quella al polso. Corsa sempre in controllo, mai andato in difficoltà. Correre per Roma è più difficile rispetto a Fiumicino per via dei saliscendi. Tempo ufficiale è 32:58 a 6:36 min/km. Questa volta rispetto a altre due gare il mio orologio ha anticipato.</blockquote>
 </article></div>
-<div class="wf"><p class="minor">Extra: 8 nov Riscaldamento Rome 5k · 1.7 km</p></div>
+<div class="wf"><p class="minor">Extra: <a href="piano-p1/2026-11-08-riscaldamento-rome-5k.html">8 nov Riscaldamento Rome 5k</a> · 1.7 km</p></div>
 </section>
 <section id="s9" class="wk">
 <div class="wh">
@@ -300,22 +314,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">26 ottobre - 1 novembre <span class="state ok">✓ chiusa</span></div><h2>Test e Rifinitura</h2><div class="wp"><span class="chip">carico</span>E · Test e Rifinitura</div></div>
 <div class="vol"><div class="vt"><b>18.6</b> / 17.0 km</div><div class="vb"><i style="width:91%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 68/32)</span></span><div class="it"><span><b>74</b>% lento · <b>26</b>% qualità</span><span class="muted">1:39:48 / 34:19</span></div><div class="ib"><i style="width:74%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>18.6 km, la settimana più voluminosa fin lì. 10x400 tutte fra 2:07 e 2:17; test Tempo 2000 m a 6:10-6:14: soglia ~6:15 confermata.</li><li>Lungo da 7 km con decoupling 0.7%, nonostante l'estrazione del molare. In anticipo sugli obiettivi.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">27 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S9 Intervals 10x400m</h4>
+<h4><a href="piano-p1/2026-10-27-s9-intervals-10x400m.html">S9 Intervals 10x400m →</a></h4>
 <div class="stats"><div class="st"><b>7.6</b><span>km</span></div><div class="st"><b>7:31</b><span>min/km</span></div><div class="st"><b>152</b><span>FC media</span></div><div class="st"><b>5</b><span>RPE</span></div></div>
 <blockquote class="note">Buon Allenamento. Sicuramente tosto. Ho fatto mobilità,  drills, riscaldamento 1 km, 10x400 e poi defaticamento. Come sempre la terza ripetuta è tosta ma anche la nona lo è stata. Non ho provato nemmeno a recuperare corricchiando, tutto camminata. Per il resto tutto ok.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">29 ott</span><span class="feel f-good">Forte</span></div>
-<h4>S9 Tempo 2000m</h4>
+<h4><a href="piano-p1/2026-10-29-s9-tempo-2000m.html">S9 Tempo 2000m →</a></h4>
 <div class="stats"><div class="st"><b>4.0</b><span>km</span></div><div class="st"><b>6:45</b><span>min/km</span></div><div class="st"><b>158</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Buon test spostato ad oggi perché ho estrazione molare domani. Stamani HRV a 49 e FC rest 63 ma stavo bene e ho deciso di fare il test. All&#x27;inizio è stata dura stare nel range di ritmo perché mi veniva facile correre più forte e per 700 metri ho dovuto guardare orologio per rallentare. Sono contento il coach abbia stabilito solo un tempo 2K, 2.5K l&#x27;avrei fatto ma 3K sarebbe stata dura. A fine corsa si è fatta sentire sensazione alla fascite plantare sparita poco dopo. Ad ogni modo è un punto sensibile che sarebbe il caso di far vedere prima che arrivino carichi più importanti. Interessante ora Garmin calcola la frequenza di respirazione media 38 brpm max 45 non so se può essere utile e associarlo al talk test.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">1 nov</span><span class="feel f-good">Forte</span></div>
-<h4>S9 Long run 7km</h4>
+<h4><a href="piano-p1/2026-11-01-s9-long-run-7km.html">S9 Long run 7km →</a></h4>
 <div class="stats"><div class="st"><b>7.0</b><span>km</span></div><div class="st"><b>7:16</b><span>min/km</span></div><div class="st"><b>153</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Corsa dopo intervento odontoiatrico. Non potendo sputare è stato un po&#x27; più difficile da gestire muco. Ad ogni modo, buon allenamento. Ritmo andava naturale verso il 6:40 e ho dovuto controllare la corsa per rimanere nel ritmo stabilito. Ho notato battito più alto del solito. Comunque potevo fare tranquillamente un altro Km e con un po&#x27; di sforzo forse anche 2.</blockquote>
 </article></div>
@@ -327,22 +342,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">19-25 ottobre <span class="state ok">✓ chiusa</span></div><h2>Scarico</h2><div class="wp"><span class="chip">scarico</span>D · Scarico</div></div>
 <div class="vol"><div class="vt"><b>13.6</b> / 12.6 km</div><div class="vb"><i style="width:90%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 82/18)</span></span><div class="it"><span><b>87</b>% lento · <b>13</b>% qualità</span><span class="muted">1:28:27 / 13:12</span></div><div class="ib"><i style="width:87%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Scarico a metà: le 6x400 sono state la seduta più dura del piano (dopo una notte corta; il 191 della FC era un artefatto) e la corsa facile troppo veloce.</li><li>La scoperta: lungo a 8:04 con FC 139 grazie a "passi corti, rilassato". Il vero limite resta il sonno.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">20 ott</span><span class="feel f-low">Debole</span></div>
-<h4>S8 Intervals 6x400m</h4>
+<h4><a href="piano-p1/2026-10-20-s8-intervals-6x400m.html">S8 Intervals 6x400m →</a></h4>
 <div class="stats"><div class="st"><b>5.4</b><span>km</span></div><div class="st"><b>7:25</b><span>min/km</span></div><div class="st"><b>148</b><span>FC media</span></div><div class="st"><b>5</b><span>RPE</span></div></div>
 <blockquote class="note">Allenamento durissimo. Doveva essere il primo allenamento di scarico ma anche se solo 6 ripetizione è stato peggiore del 8x400 della scorsa settimana. Già stamane la voglia non era troppa. I dati del sonno sono sbagliati, sono andato a letto dopo mezzanotte. Bisogna capire se è corretto mettere allenamenti così duri nella settimana di scarico. La terza ripetizione è stata assurda, la fc è arrivata a 191 e avevo la fascia polar h9. Forse si è alzata così perché ho provato 2 volte un recupero di camminata e poi jogging. Ad ogni modo, alla sesta ero sfinito. Prima volta che arrivi esausto a fine allenamento. Nessun problema di fascite.</blockquote>
 </article>
 <article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">23 ott</span><span class="feel f-good">Forte</span></div>
-<h4>S8 Easy run</h4>
+<h4><a href="piano-p1/2026-10-23-s8-easy-run.html">S8 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>4.0</b><span>km</span></div><div class="st"><b>7:07</b><span>min/km</span></div><div class="st"><b>149</b><span>FC media</span></div><div class="st"><b>2</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. Nessun problema se non la difficoltà di andare piano. Ad ogni modo, il muco anche a ritmi così lenti e fastidioso e mi porta a sputare frequentemente a causa della sua discesa in gola.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">25 ott</span><span class="feel f-good">Forte</span></div>
-<h4>S8 Long run 4.2km</h4>
+<h4><a href="piano-p1/2026-10-25-s8-long-run-4-2km.html">S8 Long run 4.2km →</a></h4>
 <div class="stats"><div class="st"><b>4.2</b><span>km</span></div><div class="st"><b>8:04</b><span>min/km</span></div><div class="st"><b>139</b><span>FC media</span></div><div class="st"><b>1</b><span>RPE</span></div></div>
 <blockquote class="note">Prima volta che riesco a correre in modo continuo cosi lento e con fc così bassa.</blockquote>
 </article></div>
@@ -354,22 +370,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">12-18 ottobre <span class="state ok">✓ chiusa</span></div><h2>Sviluppo</h2><div class="wp"><span class="chip">carico</span>C · Sviluppo</div></div>
 <div class="vol"><div class="vt"><b>18.1</b> / 16.8 km</div><div class="vb"><i style="width:90%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 66/34)</span></span><div class="it"><span><b>72</b>% lento · <b>28</b>% qualità</span><span class="muted">1:34:01 / 36:23</span></div><div class="ib"><i style="width:72%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Tre su tre, 18.1 km, la settimana più carica fin lì. 8x400 duro ma in fascia; il 2x1500 è stato più facile del 2x1200; lungo 6.4 km con FC 146 il giorno dopo un trasloco.</li><li>Decisioni del 15/10: FC max 185, soglia ~165 bpm, ritmi delle ripetute e del Tempo rivisti.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">13 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S7 Intervals 8x400m</h4>
+<h4><a href="piano-p1/2026-10-13-s7-intervals-8x400m.html">S7 Intervals 8x400m →</a></h4>
 <div class="stats"><div class="st"><b>6.4</b><span>km</span></div><div class="st"><b>7:36</b><span>min/km</span></div><div class="st"><b>149</b><span>FC media</span></div><div class="st"><b>5</b><span>RPE</span></div></div>
 <blockquote class="note">Terza settimana di carico. È stato uno degli allenamenti più duri fatti finora. Solo un recupero in jogging molto lento poi altri camminando. 1Km di riscaldamento e defaticamento. Credo di essere stato sempre nel target.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">16 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S7 Tempo 2x1500m</h4>
+<h4><a href="piano-p1/2026-10-16-s7-tempo-2x1500m.html">S7 Tempo 2x1500m →</a></h4>
 <div class="stats"><div class="st"><b>5.2</b><span>km</span></div><div class="st"><b>6:42</b><span>min/km</span></div><div class="st"><b>158</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. 2x1500 sono risultati meno faticosi dei 2x1200 scorsa week. Secondo me l&#x27;allenamento 8x400 ha portato buoni benefici (ricordo che i 400 anche anni fa erano positivi per me). Nella prima ripetuta sentivo di poter arrivare con piccolo sforzo a 2km. Leggera sensazione a fine corsa su fascite plantare scomparsa dopo pochi min.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">18 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S7 Long run 6.4km</h4>
+<h4><a href="piano-p1/2026-10-18-s7-long-run-6-4km.html">S7 Long run 6.4km →</a></h4>
 <div class="stats"><div class="st"><b>6.4</b><span>km</span></div><div class="st"><b>7:22</b><span>min/km</span></div><div class="st"><b>146</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. Causa trasloco ieri ho cercato di tenerlo easy. Nessun problema fascite prima, durante e dopo. Un remoto sentore c&#x27;è ma è al limite della percettibilita&#x27;. Avrei potuto fare altro Km ma a fatica. Quasi sempre &lt;=151 tranne qualche punta fino a 155.</blockquote>
 </article></div>
@@ -381,26 +398,27 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">5-11 ottobre <span class="state ok">✓ chiusa</span></div><h2>Sviluppo</h2><div class="wp"><span class="chip">carico</span>C · Sviluppo</div></div>
 <div class="vol"><div class="vt"><b>17.5</b> / 15.3 km</div><div class="vb"><i style="width:95%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 70/30)</span></span><div class="it"><span><b>77</b>% lento · <b>23</b>% qualità</span><span class="muted">1:36:59 / 29:11</span></div><div class="ib"><i style="width:77%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Tre su tre, 17.5 km. 15x200 quasi tutte in fascia; 2x1200 a 6:03-6:05 ma faticoso (FC 169-171); lungo 5.7 km con FC sotto 155 per il 98% del tempo.</li><li>Fascia plantare sx: segnali minimi e passeggeri, da monitorare. Le fasce delle ripetute si allargano a 20".</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">6 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S6 Intervals 15x200m</h4>
+<h4><a href="piano-p1/2026-10-06-s6-intervals-15x200m.html">S6 Intervals 15x200m →</a></h4>
 <div class="stats"><div class="st"><b>6.3</b><span>km</span></div><div class="st"><b>7:17</b><span>min/km</span></div><div class="st"><b>153</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. Nessun problema in particolare. Fatte tutte e 15 le ripetute. 3 recuperi in jogging il resto camminata. Molte ripetute più veloci del planned. Il problema è che in un range di soli 10&quot; è difficile entrarci, sarebbe più facile un range di 20&quot; ma non so se spostare il 5&#x27;:20&quot; -&gt; 5&#x27;:10&quot; o 5&#x27;:30&quot; -&gt; 5&#x27;:40&quot;. Preferirei il primo ma vediamo cosa ne pensa il coach AI. Altra cosa è che il volume è superiore al lungo cosa davvero strana.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">9 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S6 Tempo 2x1200m</h4>
+<h4><a href="piano-p1/2026-10-09-s6-tempo-2x1200m.html">S6 Tempo 2x1200m →</a></h4>
 <div class="stats"><div class="st"><b>4.6</b><span>km</span></div><div class="st"><b>6:52</b><span>min/km</span></div><div class="st"><b>157</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. In target ma ho fatto più fatica dello scorso tempo run. Non credo avrei potuto fare di più, sarei arrivato al limite. Battito salito fino a 169-171 molto vicino alla soglia di 173. Nel recupero sono sceso di 10 battiti a 8 min/km. Riscaldamento a 7:30 e defaticamento a 7:50 (ho dovuto cominciare a 8:00). Ho sempre corso.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">11 ott</span><span class="feel f-mid">Normale</span></div>
-<h4>S6 Long run 5.7km</h4>
+<h4><a href="piano-p1/2026-10-11-s6-long-run-5-7km.html">S6 Long run 5.7km →</a></h4>
 <div class="stats"><div class="st"><b>5.7</b><span>km</span></div><div class="st"><b>7:09</b><span>min/km</span></div><div class="st"><b>149</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Corsa lunga 5.7km cercando di stare sotto 155 bpm. Ci sono riuscito per il 98/99 % del tempo. Sensazioni buone nessun problema particolare. A fine corsa adduttori e pianta del piede sx leggeri sensazioni di fatica. Ma parliamo di remote sensazioni. Ieri a letto stessa sensazione remotissima su fascite plantare sx sparita appena poggiato piede a terra.</blockquote>
 </article></div>
-<div class="wf"><p class="minor">Extra: 11 ott S6 Strides 8x · 0.9 km</p><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-7-coaching-notes.md">Note di coaching complete →</a></div>
+<div class="wf"><p class="minor">Extra: <a href="piano-p1/2026-10-11-s6-strides-8x.html">11 ott S6 Strides 8x</a> · 0.9 km</p><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-7-coaching-notes.md">Note di coaching complete →</a></div>
 </section>
 <section id="s5" class="wk">
 <div class="wh">
@@ -408,26 +426,27 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">28 settembre - 4 ottobre <span class="state ok">✓ chiusa</span></div><h2>Sviluppo</h2><div class="wp"><span class="chip">carico</span>C · Sviluppo</div></div>
 <div class="vol"><div class="vt"><b>16.2</b> / 14.2 km</div><div class="vb"><i style="width:95%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 70/30)</span></span><div class="it"><span><b>77</b>% lento · <b>23</b>% qualità</span><span class="muted">1:29:43 / 27:06</span></div><div class="ib"><i style="width:77%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Tre su tre, 16.2 km. Primo Tempo tutto di corsa (3x800 a 6:00-6:05) e lungo da 5 km con decoupling 2.1%.</li><li>Primo blocco di forza. Da curare: i 200 più veloci della fascia quando le gambe spingono.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">29 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S5 Intervals 12x200m</h4>
+<h4><a href="piano-p1/2026-09-29-s5-intervals-12x200m.html">S5 Intervals 12x200m →</a></h4>
 <div class="stats"><div class="st"><b>5.4</b><span>km</span></div><div class="st"><b>7:26</b><span>min/km</span></div><div class="st"><b>151</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Primo allenamento carico dopo settimana scarico. 12 ripetute solo 2 perfettamente in target 10 leggermente più veloci di pochi secondi. Del resto non è facile essere precisi. Solo 1 recupero in jogging altri in camminata. Meno problemi di muco stavolta. Temperature finalmente ragionevoli. L&#x27;allenamento garmin includeva 15 ripetute le ultime 3 volutamente saltate perché non parte del programma.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">2 ott</span><span class="feel f-good">Forte</span></div>
-<h4>S5 Tempo 3x800m</h4>
+<h4><a href="piano-p1/2026-10-02-s5-tempo-3x800m.html">S5 Tempo 3x800m →</a></h4>
 <div class="stats"><div class="st"><b>4.8</b><span>km</span></div><div class="st"><b>6:49</b><span>min/km</span></div><div class="st"><b>156</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Primo tempo run fatto tutto di corsa. Garmin dice eseguito bene al 90%. Ho fatto mobilità, corsa e stretching come al solito. Soddisfatto. Impercettibile sensazione alla fascite plantare, essendo un problema che ho sempre avuto mi chiedo se la sola mobilità delle Caviglie è sufficiente a prevenire eventuali problemi futuri.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">4 ott</span><span class="feel f-good">Forte</span></div>
-<h4>S5 Long run 5km</h4>
+<h4><a href="piano-p1/2026-10-04-s5-long-run-5km.html">S5 Long run 5km →</a></h4>
 <div class="stats"><div class="st"><b>5.0</b><span>km</span></div><div class="st"><b>7:11</b><span>min/km</span></div><div class="st"><b>149</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Buon allenamento. Garmin ha dato 91%. Mobilita. Ritmo quasi sempre &lt; 155. Inizio lento a 7:50 / 7:40. Nessun problema. Con aerosol di fluimucil anche il muco ha dato meno fastidio. Penso che avrei potuto fare tranquillamente altro Km a fatica forse 2. Ho fatto esercizi di forza: - 2x 12 squat - 2x 12 calf raise - 2x 10 step - 2x 10 ponte glutei - 1x 20&quot; sideplank ambo i lati Stretching</blockquote>
 </article></div>
-<div class="wf"><p class="minor">Extra: 4 ott S5 Strides 7x · 1.0 km</p><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-6-coaching-notes.md">Note di coaching complete →</a></div>
+<div class="wf"><p class="minor">Extra: <a href="piano-p1/2026-10-04-s5-strides-7x.html">4 ott S5 Strides 7x</a> · 1.0 km</p><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-6-coaching-notes.md">Note di coaching complete →</a></div>
 </section>
 <section id="s4" class="wk">
 <div class="wh">
@@ -435,22 +454,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">21-27 settembre <span class="state ok">✓ chiusa</span></div><h2>Scarico</h2><div class="wp"><span class="chip">scarico</span>B · Scarico</div></div>
 <div class="vol"><div class="vt"><b>11.4</b> / 10.6 km</div><div class="vb"><i style="width:90%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 86/14)</span></span><div class="it"><span><b>90</b>% lento · <b>10</b>% qualità</span><span class="muted">1:13:39 / 8:22</span></div><div class="ib"><i style="width:90%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Scarico riuscito: corsa facile a 7:09 con FC 146 senza sforzo, FC a riposo in calo e HRV alta.</li><li>Unico tema: il muco in corsa, da seguire con l'orl-coach. Si riparte freschi verso la Fase C.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">22 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S4 Intervals 8x200m</h4>
+<h4><a href="piano-p1/2026-09-22-s4-intervals-8x200m.html">S4 Intervals 8x200m →</a></h4>
 <div class="stats"><div class="st"><b>4.3</b><span>km</span></div><div class="st"><b>7:21</b><span>min/km</span></div><div class="st"><b>148</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Primo allenamento scarico. Mobilità, drills, riscaldamento e defaticamento in jogging. Tre recuperi in jogging e 5 in camminata. Tutte le ripetute in target tranne la 5 troppo veloce. Buon allenamento secondo me. Temperature in calo. Garmin lo classifica al 35% perché allenamento era 10x200 ma io dovevo farne solo 8.</blockquote>
 </article>
 <article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">25 set</span></div>
-<h4>S4 Easy run</h4>
+<h4><a href="piano-p1/2026-09-25-s4-easy-run.html">S4 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>3.5</b><span>km</span></div><div class="st"><b>7:09</b><span>min/km</span></div><div class="st"><b>146</b><span>FC media</span></div><div class="st"><b>—</b><span>RPE</span></div></div>
 <blockquote class="note">2 allenamento scarico. Corsa lenta continua e rilassata, battito 146 di media che si è stabilizzato sui 153/154 verso la fine in piena zona aerobica. Ritmo più veloce delle precedenti corse lente di 10/15&quot; nonostante non l&#x27;ho percepito. Tutto bene.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">27 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S4 Long run 3.5km</h4>
+<h4><a href="piano-p1/2026-09-27-s4-long-run-3-5km.html">S4 Long run 3.5km →</a></h4>
 <div class="stats"><div class="st"><b>3.5</b><span>km</span></div><div class="st"><b>7:12</b><span>min/km</span></div><div class="st"><b>146</b><span>FC media</span></div><div class="st"><b>2</b><span>RPE</span></div></div>
 <blockquote class="note">3 allenamento di scarico. Corsa lenta. Nessun problema tranne che molto muco sceso in gola, per i primi 2 km ho sputato parecchio. Credo serva un po&#x27; di decongestionamento con aerosol e Respirin.</blockquote>
 </article></div>
@@ -462,26 +482,27 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">14-20 settembre <span class="state ok">✓ chiusa</span></div><h2>Ripresa</h2><div class="wp"><span class="chip">carico</span>A · Ripresa</div></div>
 <div class="vol"><div class="vt"><b>14.4</b> / 13.0 km</div><div class="vb"><i style="width:92%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 71/29)</span></span><div class="it"><span><b>79</b>% lento · <b>21</b>% qualità</span><span class="muted">1:26:08 / 23:32</span></div><div class="ib"><i style="width:79%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Tre su tre, 14.4 km. Primo lungo al mattino: 4.5 km a 7:20 con FC 147, più veloce e con FC più bassa della settimana prima.</li><li>Le 10x200 ti hanno stancato ("ero davvero stanco"): è il momento giusto per lo scarico.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">15 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S3 Intervals 10x200m</h4>
+<h4><a href="piano-p1/2026-09-15-s3-intervals-10x200m.html">S3 Intervals 10x200m →</a></h4>
 <div class="stats"><div class="st"><b>3.4</b><span>km</span></div><div class="st"><b>7:54</b><span>min/km</span></div><div class="st"><b>154</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">1 km riscaldamento corsa. 10x200 solo la prima ho recuperato in jogging resto camminando. Defaticamento cammino corsa meno di 1km ero davvero stanco.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">18 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S3 Tempo 3x700m</h4>
+<h4><a href="piano-p1/2026-09-18-s3-tempo-3x700m.html">S3 Tempo 3x700m →</a></h4>
 <div class="stats"><div class="st"><b>4.5</b><span>km</span></div><div class="st"><b>7:24</b><span>min/km</span></div><div class="st"><b>152</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Buon Allenamento. Riscaldamento in jogging. 1 Recupero in jogging e 1 in camminata. Primi 200m defaticamento camminata il resto jogging. Nessun problema particolare a parte le orecchie che danno sempre un po&#x27; fastidio. Oggi ho cominciato ad allenarmi di mattina.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">20 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S3 Long run 4.5km</h4>
+<h4><a href="piano-p1/2026-09-20-s3-long-run-4-5km.html">S3 Long run 4.5km →</a></h4>
 <div class="stats"><div class="st"><b>4.5</b><span>km</span></div><div class="st"><b>7:20</b><span>min/km</span></div><div class="st"><b>147</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Primo lungo di mattina. Ottimo allenamento. Corsa continua 4.5 km. Zona 2 completa. Battito più basso del solito segno che il piano allenamento va bene. 5 secondi in meno al km scorsa volta.</blockquote>
 </article></div>
-<div class="wf"><p class="minor">Extra: 15 set S3 Warm-up · 1.0 km &nbsp;·&nbsp; 20 set S3 Strides 8x · 0.9 km</p><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-4-coaching-notes.md">Note di coaching complete →</a></div>
+<div class="wf"><p class="minor">Extra: <a href="piano-p1/2026-09-15-s3-warm-up.html">15 set S3 Warm-up</a> · 1.0 km &nbsp;·&nbsp; <a href="piano-p1/2026-09-20-s3-strides-8x.html">20 set S3 Strides 8x</a> · 0.9 km</p><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-4-coaching-notes.md">Note di coaching complete →</a></div>
 </section>
 <section id="s2" class="wk">
 <div class="wh">
@@ -489,22 +510,23 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">7-13 settembre <span class="state ok">✓ chiusa</span></div><h2>Ripresa</h2><div class="wp"><span class="chip">carico</span>A · Ripresa</div></div>
 <div class="vol"><div class="vt"><b>11.3</b> / 12.4 km</div><div class="vb"><i style="width:76%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 68/32)</span></span><div class="it"><span><b>77</b>% lento · <b>23</b>% qualità</span><span class="muted">1:11:23 / 20:45</span></div><div class="ib"><i style="width:77%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Tre sedute su tre. 8x200 in fascia (recuperi camminati), 4x500 "come se potessi fare di più".</li><li>Primo lungo tutto di corsa: 4.2 km senza fermarsi. Volume 11.3 km, appena sotto il piano.</li></ul></div>
 <div class="sessions"><article class="sess k-int">
 <div class="sh"><span class="kind">Ripetute</span><span class="day">8 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S2 Intervals 8x200m</h4>
+<h4><a href="piano-p1/2026-09-08-s2-intervals-8x200m.html">S2 Intervals 8x200m →</a></h4>
 <div class="stats"><div class="st"><b>3.6</b><span>km</span></div><div class="st"><b>9:01</b><span>min/km</span></div><div class="st"><b>135</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Riscaldamento 500m camminata 500 jogging. 8x200 con 1&#x27; recupero in camminata (jogging non riuscivo). Corsa tra 5:10 -5:46 min/km. Ultime 2 ripetute un po&#x27; a fatica a 5:38 e 5:46. Defaticamento 500m camminata. Alla fine un po&#x27; di mobilità e stretching.</blockquote>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">11 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S2 Tempo 4x500m</h4>
+<h4><a href="piano-p1/2026-09-11-s2-tempo-4x500m.html">S2 Tempo 4x500m →</a></h4>
 <div class="stats"><div class="st"><b>3.5</b><span>km</span></div><div class="st"><b>8:15</b><span>min/km</span></div><div class="st"><b>139</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">4x500 200m recupero a 6:00-6:20 min/km. Mobilità prima e stretching dopo. Tutto bene completato come se avessi potuto fare di più. Vo2max in leggero aumento. Secondo garmin allenamento è stato buono al 74%. Pensavo di più visto che l&#x27;ho seguito alla lettera.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">13 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S2 Long run 4.2km</h4>
+<h4><a href="piano-p1/2026-09-13-s2-long-run-4-2km.html">S2 Long run 4.2km →</a></h4>
 <div class="stats"><div class="st"><b>4.2</b><span>km</span></div><div class="st"><b>7:25</b><span>min/km</span></div><div class="st"><b>154</b><span>FC media</span></div><div class="st"><b>3</b><span>RPE</span></div></div>
 <blockquote class="note">Corsa 4.2 Km tutta di fila senza stop. 16 min in zona 3 e 17 in zona 1 e 2. Garmin aveva messo FC max a 194 poi abbassata a 192 poi a 191. Fc non ha mai superato 160 però risulta zona 3 già a 157. Io ho cercato di correre con respiro controllato in maniera confortevole il più possibile. A freddo gambe e bacino leggermente affaticati.</blockquote>
 </article></div>
@@ -516,21 +538,22 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">2-6 settembre <span class="state ok">✓ chiusa</span></div><h2>Ripresa</h2><div class="wp"><span class="chip">carico</span>A · Ripresa</div></div>
 <div class="vol"><div class="vt"><b>12.0</b> / 9.0 km</div><div class="vb"><i style="width:100%"></i><em style="left:83%"></em></div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 88/12)</span></span><div class="it"><span><b>90</b>% lento · <b>10</b>% qualità</span><span class="muted">1:25:54 / 9:20</span></div><div class="ib"><i style="width:90%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>In linea. Nel Tempo 2x1500 il primo è centrato, nel secondo due pause; lungo da 4 km con tre soste per FC alta.</li><li>Il collo di bottiglia è la continuità, non la velocità: il lungo diventa più facile e guidato dalla FC.</li></ul></div>
 <div class="sessions"><article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">1 set</span></div>
-<h4>S1 Easy run</h4>
+<h4><a href="piano-p1/2026-09-01-s1-easy-run.html">S1 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>3.3</b><span>km</span></div><div class="st"><b>7:17</b><span>min/km</span></div><div class="st"><b>158</b><span>FC media</span></div><div class="st"><b>—</b><span>RPE</span></div></div>
 </article>
 <article class="sess k-tempo">
 <div class="sh"><span class="kind">Tempo</span><span class="day">4 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S1 Tempo 2x1500m</h4>
+<h4><a href="piano-p1/2026-09-04-s1-tempo-2x1500m.html">S1 Tempo 2x1500m →</a></h4>
 <div class="stats"><div class="st"><b>4.7</b><span>km</span></div><div class="st"><b>8:53</b><span>min/km</span></div><div class="st"><b>138</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">2x1.5 km a 6:00-6:20 min/km. Buona prima ripetuta. Seconda ripetuta fermato a camminare 2 volte.</blockquote>
 </article>
 <article class="sess k-long">
 <div class="sh"><span class="kind">Lungo</span><span class="day">6 set</span><span class="feel f-mid">Normale</span></div>
-<h4>S1 Long run 4km</h4>
+<h4><a href="piano-p1/2026-09-06-s1-long-run-4km.html">S1 Long run 4km →</a></h4>
 <div class="stats"><div class="st"><b>4.0</b><span>km</span></div><div class="st"><b>7:22</b><span>min/km</span></div><div class="st"><b>151</b><span>FC media</span></div><div class="st"><b>4</b><span>RPE</span></div></div>
 <blockquote class="note">Lungo 4Km. Fermato a camminare 3 volte oltre zona 2. Resistenza aerobica ancora scarsa.</blockquote>
 </article></div>
@@ -542,20 +565,21 @@ nav.weeks a.now { color: var(--s1); border-color: currentColor; }
 <div class="wt"><div class="wd">24-30 agosto <span class="state ok">✓ chiusa</span></div><h2>Ripresa prima del piano</h2><div class="wp"><span class="chip">carico</span></div></div>
 <div class="vol"><div class="vt"><b>9.7</b> km</div></div>
 </div>
+<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km 100/0)</span></span><div class="it"><span><b>100</b>% lento · <b>0</b>% qualità</span><span class="muted">1:14:56 / 0:00</span></div><div class="ib"><i style="width:100%"></i><em></em></div></div>
 <div class="wr"><span class="who">Il commento del coach</span><ul><li>Ripresa prima del piano: 3 uscite da ~3.2 km, con quasi metà del tempo camminando e FC 147-156 anche a ritmi blandi.</li><li>La resistenza aerobica è il punto debole: da qui il lungo governato dalla FC e il volume che parte basso.</li></ul></div>
 <div class="sessions"><article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">25 ago</span></div>
-<h4>S0 Easy run</h4>
+<h4><a href="piano-p1/2026-08-25-s0-easy-run.html">S0 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>3.2</b><span>km</span></div><div class="st"><b>8:09</b><span>min/km</span></div><div class="st"><b>147</b><span>FC media</span></div><div class="st"><b>—</b><span>RPE</span></div></div>
 </article>
 <article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">27 ago</span></div>
-<h4>S0 Easy run</h4>
+<h4><a href="piano-p1/2026-08-27-s0-easy-run.html">S0 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>3.3</b><span>km</span></div><div class="st"><b>7:29</b><span>min/km</span></div><div class="st"><b>156</b><span>FC media</span></div><div class="st"><b>—</b><span>RPE</span></div></div>
 </article>
 <article class="sess k-easy">
 <div class="sh"><span class="kind">Facile</span><span class="day">29 ago</span></div>
-<h4>S0 Easy run</h4>
+<h4><a href="piano-p1/2026-08-29-s0-easy-run.html">S0 Easy run →</a></h4>
 <div class="stats"><div class="st"><b>3.2</b><span>km</span></div><div class="st"><b>7:44</b><span>min/km</span></div><div class="st"><b>153</b><span>FC media</span></div><div class="st"><b>—</b><span>RPE</span></div></div>
 </article></div>
 <div class="wf"><a class="more" href="https://github.com/sasadangelo/running-coach-ai/blob/main/coaching-log/week-1-coaching-notes.md">Note di coaching complete →</a></div>

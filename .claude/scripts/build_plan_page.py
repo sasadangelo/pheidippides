@@ -6,6 +6,14 @@ the coach's session reviews and the concise weekly review (both from the
 ``## Coach Review`` section of the week file). Plan week SX lives in
 training-log/week-(X+1).md (the sync numbering starts one week earlier).
 
+Every activity also gets a detail page in docs/piano-p1/ (all fields, laps, the
+planned session, the athlete's note and the full coach review), linked from its
+card. The page shows the intensity distribution (easy vs quality, by time and
+km): a lap counts as quality when it belongs to a race, or to an intervals or
+Tempo session and is faster than threshold pace + 20" (the slow edge of the
+Tempo band); warm-up, recoveries
+(walked or jogged), cool-down, long and easy runs, shakeouts and strides are easy.
+
 Usage:
     python .claude/scripts/build_plan_page.py
 """
@@ -24,6 +32,8 @@ LOG_DIR = ROOT / "training-log"
 PLAN = ROOT / "training-plan.md"
 TEMPLATE = Path(__file__).with_name("progress_template.html")
 OUTPUT = ROOT / "docs" / "piano-p1.html"
+DETAIL_DIR = ROOT / "docs" / "piano-p1"
+ZONES = ROOT / ".claude" / "training-zones.yaml"
 sys.path.insert(0, str(Path(__file__).parent))
 from build_progress import classify as classify_progress  # noqa: E402
 
@@ -46,6 +56,7 @@ REVIEW_LABELS = {
     "Adapt": "Modifiche",
     "Next week": "Prossima settimana",
 }
+WEEKDAYS = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
 MONTHS = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
 
 
@@ -56,6 +67,16 @@ class Activity:
     day: date
     name: str
     fields: dict[str, str]
+    laps: list[dict[str, str]] = field(default_factory=list)
+    week: int = 0
+
+    @property
+    def slug(self) -> str:
+        return f"{self.day.isoformat()}-{re.sub(r'[^a-z0-9]+', '-', self.name.lower()).strip('-')}"
+
+    @property
+    def href(self) -> str:
+        return f"piano-p1/{self.slug}.html"
 
 
 @dataclass
@@ -126,7 +147,9 @@ def parse_log(week: Week) -> None:
         if not match:
             continue
         fields = dict(re.findall(r"^\*\*([^*]+)\*\*:\s*(.+)$", block, re.M))
-        week.activities.append(Activity(date.fromisoformat(match.group(1)), match.group(2).strip(), fields))
+        week.activities.append(
+            Activity(date.fromisoformat(match.group(1)), match.group(2).strip(), fields, parse_laps(block), week.number)
+        )
     week.activities.sort(key=lambda a: a.day)
     for block in re.split(r"^### ", review, flags=re.M)[1:]:
         heading, _, body = block.partition("\n")
@@ -141,6 +164,113 @@ def parse_log(week: Week) -> None:
 
 def short_date(day: date) -> str:
     return f"{day.day} {MONTHS[day.month - 1]}"
+
+
+def parse_laps(block: str) -> list[dict[str, str]]:
+    """The lap table of an activity, as a list of {column: cell}."""
+    table = re.search(r"#### Lap Details\s*\n((?:\|.*\n?)+)", block)
+    if not table:
+        return []
+    rows = [[c.strip() for c in ln.strip().strip("|").split("|")] for ln in table.group(1).strip().splitlines()]
+    header, body = rows[0], [r for r in rows[2:] if len(r) == len(rows[0])]
+    return [dict(zip(header, r)) for r in body]
+
+
+def seconds(text: str) -> int:
+    """'0:07:03' or '7:03' -> seconds."""
+    parts = [int(p) for p in re.findall(r"\d+", text)]
+    total = 0
+    for part in parts:
+        total = total * 60 + part
+    return total
+
+
+def clock(secs: float) -> str:
+    secs = round(secs)
+    h, rem = divmod(secs, 3600)
+    return f"{h}:{rem // 60:02d}:{rem % 60:02d}" if h else f"{rem // 60}:{rem % 60:02d}"
+
+
+def threshold_pace() -> int:
+    match = re.search(r"threshold_sec_per_km:\s*(\d+)", ZONES.read_text()) if ZONES.exists() else None
+    return int(match.group(1)) if match else 375
+
+
+QUALITY_PACE = threshold_pace() + 20  # slow edge of the Tempo band: faster laps in intervals/Tempo are quality
+
+
+def lap_quality(kind: str, lap: dict[str, str]) -> bool:
+    """Whether a lap is quality work (see the module docstring for the rule)."""
+    if kind == "race":
+        return True
+    if kind not in ("intervals", "tempo"):
+        return False
+    km = float(re.match(r"[\d.]+", lap.get("Distance", "0")).group(0))
+    secs = seconds(lap.get("Time", "0"))
+    return km >= 0.05 and secs / km <= QUALITY_PACE
+
+
+@dataclass
+class Split:
+    """Easy and quality time (s) and distance (km)."""
+
+    easy_s: float = 0.0
+    qual_s: float = 0.0
+    easy_km: float = 0.0
+    qual_km: float = 0.0
+
+    def __add__(self, other: "Split") -> "Split":
+        return Split(self.easy_s + other.easy_s, self.qual_s + other.qual_s, self.easy_km + other.easy_km, self.qual_km + other.qual_km)
+
+    @property
+    def total_s(self) -> float:
+        return self.easy_s + self.qual_s
+
+    def pct(self, by_km: bool = False) -> int | None:
+        """Easy share in percent (by time unless by_km)."""
+        easy, qual = (self.easy_km, self.qual_km) if by_km else (self.easy_s, self.qual_s)
+        return round(easy / (easy + qual) * 100) if easy + qual else None
+
+    def ratio(self, by_km: bool = False) -> str:
+        pct = self.pct(by_km)
+        return "—" if pct is None else f"{pct}/{100 - pct}"
+
+
+def activity_split(act: Activity) -> Split:
+    if act.fields.get("Type", "Run") != "Run":
+        return Split()
+    kind = classify(act.name)
+    if act.laps:
+        out = Split()
+        for lap in act.laps:
+            km = float(re.match(r"[\d.]+", lap.get("Distance", "0")).group(0))
+            secs = seconds(lap.get("Time", "0"))
+            out += Split(0, secs, 0, km) if lap_quality(kind, lap) else Split(secs, 0, km, 0)
+        return out
+    km_match = re.match(r"([\d.]+)", act.fields.get("Distance", ""))
+    km = float(km_match.group(1)) if km_match else 0.0
+    secs = seconds(act.fields.get("Duration", "0"))
+    return Split(0, secs, 0, km) if kind == "race" else Split(secs, 0, km, 0)
+
+
+def week_split(week: Week) -> Split:
+    out = Split()
+    for act in week.activities:
+        out += activity_split(act)
+    return out
+
+
+def split_bar(split: Split, label: bool = True) -> str:
+    """A horizontal easy/quality bar with an 80% reference mark."""
+    pct = split.pct()
+    if pct is None:
+        return ""
+    text = (
+        f'<div class="it"><span><b>{pct}</b>% lento · <b>{100 - pct}</b>% qualità</span>'
+        f'<span class="muted">{clock(split.easy_s)} / {clock(split.qual_s)}</span></div>'
+        if label else ""
+    )
+    return f'{text}<div class="ib"><i style="width:{pct}%"></i><em></em></div>'
 
 
 def run_km(week: Week) -> float:
@@ -198,7 +328,7 @@ def render_activity(act: Activity, review: list[str] | None) -> str:
     out = [
         f'<article class="sess {css}">',
         f'<div class="sh"><span class="kind">{label}</span><span class="day">{short_date(act.day)}</span>{feel}</div>',
-        f'<h4>{html.escape(act.name)}</h4>',
+        f'<h4><a href="{act.href}">{html.escape(act.name)} →</a></h4>',
         f'<div class="stats">{"".join(stats)}</div>',
     ]
     if f.get("Note"):
@@ -221,7 +351,7 @@ def render_minor(acts: list[Activity]) -> str:
     items = []
     for act in acts:
         km = re.match(r"([\d.]+)", act.fields.get("Distance", ""))
-        items.append(f"{short_date(act.day)} {html.escape(act.name)}{f' · {float(km.group(1)):.1f} km' if km else ''}")
+        items.append(f'<a href="{act.href}">{short_date(act.day)} {html.escape(act.name)}</a>{f" · {float(km.group(1)):.1f} km" if km else ""}')
     return f'<p class="minor">Extra: {" &nbsp;·&nbsp; ".join(items)}</p>'
 
 
@@ -272,6 +402,12 @@ def render_week(week: Week, phase: str, current: bool) -> str:
         bar,
         "</div>",
     ]
+    split = week_split(week)
+    if split.total_s:
+        parts.append(
+            f'<div class="wi"><span class="who">Lento vs qualità <span class="muted">(tempo · km {split.ratio(True)})</span></span>'
+            f"{split_bar(split)}</div>"
+        )
     if week.week_review:
         parts.append(f'<div class="wr"><span class="who">Il commento del coach</span><ul>{review_items(week.week_review)}</ul></div>')
     if main:
@@ -366,6 +502,15 @@ nav.weeks { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
 nav.weeks a { font-size: 12.5px; text-decoration: none; color: var(--text-secondary); border: 1px solid var(--border); border-radius: 99px; padding: 2px 9px; background: var(--surface-1); }
 nav.weeks a.done { color: var(--good-text); }
 nav.weeks a.now { color: var(--s1); border-color: currentColor; }
+.muted { color: var(--text-muted); font-weight: 400; }
+.sess h4 a { color: inherit; text-decoration: none; }
+.sess h4 a:hover { color: var(--s1); }
+.minor a { color: inherit; }
+.wi { margin-top: 12px; font-size: 13px; max-width: 520px; }
+.it { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; }
+.ib { position: relative; height: 9px; border-radius: 99px; background: var(--s2); margin-top: 4px; overflow: visible; flex: 1; }
+.ib i { position: absolute; inset: 0 auto 0 0; border-radius: 99px 0 0 99px; background: var(--s3); }
+.ib em { position: absolute; left: 80%; top: -3px; bottom: -3px; border-left: 2px dashed var(--text-primary); }
 """
 
 
@@ -382,10 +527,12 @@ def build() -> str:
     done_weeks = sum(w.done for w in weeks)
     sessions = sum(1 for w in weeks for a in w.activities if a.fields.get("RPE"))
     total_km = sum(run_km(w) for w in weeks)
+    plan_split = sum((week_split(w) for w in weeks), Split())
     tiles = [
         ("Settimane", f"{done_weeks} / {len(weeks)}", "chiuse sul totale del piano"),
         ("Km corsi", f"{total_km:.0f}", "S1 → oggi, riscaldamenti inclusi"),
         ("Sedute con RPE", str(sessions), "votate a fine corsa"),
+        ("Lento / qualità", plan_split.ratio(), f"per tempo, S1 → oggi · per km {plan_split.ratio(True)}"),
         ("Gare", "Roma 5K · Best Woman 10K", "8 novembre · 6 dicembre"),
     ]
     tiles_html = "".join(f'<div class="tile"><div class="k">{k}</div><div class="v">{v}</div><div class="d">{d}</div></div>' for k, v, d in tiles)
@@ -423,9 +570,165 @@ def build() -> str:
 """
 
 
+PLAN_LABELS = {
+    "intervals": ("Ripetute", "Ripetute leggere"),
+    "tempo": ("Tempo",),
+    "long": ("Lungo",),
+    "easy": ("Corsa facile",),
+    "shakeout": ("Shakeout",),
+}
+DETAIL_FIELDS = [
+    "Distance", "Duration", "Run time", "Walk time", "Pace", "NGP medio", "Heart Rate", "Power",
+    "IF", "TSS", "RPE", "sRPE", "Sensazione", "Decoupling", "ES", "Economia", "Elevation", "Calories", "Meteo",
+]
+FIELD_LABELS = {
+    "Distance": "Distanza", "Duration": "Durata", "Run time": "Tempo di corsa", "Walk time": "Tempo di cammino",
+    "Pace": "Passo medio", "Heart Rate": "FC", "Power": "Potenza", "Elevation": "Dislivello", "Calories": "Calorie",
+}
+DETAIL_CSS = """
+.grid2 { margin-top: 14px; }
+.card + .card, .grid2 + .card, .card + .grid2 { margin-top: 14px; }
+.card ul { margin: 6px 0 4px; padding-left: 18px; } .card li { margin: 3px 0; }
+.note { font-size: 14px; }
+.kv { width: 100%; border-collapse: collapse; font-size: 13px; }
+.kv th { text-align: left; font-weight: 500; color: var(--text-secondary); padding: 5px 12px 5px 0; white-space: nowrap; vertical-align: top; }
+.kv td { padding: 5px 0; border-bottom: 1px solid var(--grid); }
+.laps td.q { color: var(--s2); font-weight: 600; } .laps td.e { color: var(--s3); }
+.laps tr.q td { background: color-mix(in srgb, var(--s2) 7%, transparent); }
+.pn { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; font-size: 13px; }
+.pn a { color: var(--s1); }
+"""
+
+
+def plan_line(act: Activity, week: Week) -> str:
+    """The planned session of this activity, from the week's plan text."""
+    for label in PLAN_LABELS.get(classify(act.name), ()):
+        match = re.search(rf"^- \*\*(?:[^*—]*— )?{re.escape(label)}\b.*$", week.plan_md, re.M)
+        if match:
+            return inline(match.group(0)[2:])
+    if classify(act.name) == "race":
+        match = re.search(r"^- \*\*[^*]*GARA.*$", week.plan_md, re.M)
+        if match:
+            return inline(match.group(0)[2:])
+    return ""
+
+
+def render_detail(act: Activity, week: Week, phase: str, prev: Activity | None, nxt: Activity | None, css: str) -> str:
+    f = act.fields
+    kind = classify(act.name)
+    label, _ = SESSION_KINDS.get(kind, ("Corsa", "k-easy"))
+    if kind == "warmup":
+        label = "Riscaldamento"
+    elif kind == "strides":
+        label = "Allunghi"
+    split = activity_split(act)
+    km = re.match(r"([\d.]+)", f.get("Distance", ""))
+    pace = re.match(r"(\d+:\d+)", f.get("Pace", ""))
+    hr = re.match(r"(\d+)", f.get("Heart Rate", ""))
+    tiles = [
+        ("Distanza", f"{float(km.group(1)):.2f}" if km else "—", "km"),
+        ("Durata", f.get("Duration", "—"), f"corsa {f.get('Run time', '—')}"),
+        ("Passo medio", pace.group(1) if pace else "—", f"NGP {f.get('NGP medio', '—')}"),
+        ("FC media", hr.group(1) if hr else "—", f.get("Heart Rate", "").partition("(")[2].rstrip(")") or "bpm"),
+        ("RPE", f.get("RPE", "—").replace("/10", ""), re.sub(r"\s*\(\d+/100\)", "", f.get("Sensazione", "")) or "non votata"),
+        ("Lento / qualità", split.ratio() if split.total_s else "—", f"per km {split.ratio(True)}" if split.total_s else ""),
+    ]
+    tiles_html = "".join(f'<div class="tile"><div class="k">{k}</div><div class="v">{html.escape(v)}</div><div class="d">{html.escape(d)}</div></div>' for k, v, d in tiles)
+    blocks = []
+    plan = plan_line(act, week) if week.number else ""
+    if plan:
+        blocks.append(f'<div class="card"><h3>Il piano</h3><p>{plan}</p></div>')
+    if f.get("Note"):
+        blocks.append(f'<div class="card"><h3>Le note dell\'atleta</h3><blockquote class="note">{html.escape(f["Note"])}</blockquote></div>')
+    review = week.session_reviews.get(act.day.isoformat())
+    if review and kind not in ("warmup", "strides"):
+        blocks.append(f'<div class="card"><h3>Il commento del coach</h3><ul>{review_items(review)}</ul></div>')
+    if split.total_s:
+        blocks.append(
+            '<div class="card"><h3>Lento vs qualità</h3>'
+            f'<p class="hint">Qualità: in ripetute e Tempo i giri più veloci di {clock(QUALITY_PACE)}/km (soglia + 20", il limite lento della fascia Tempo), in gara tutto. '
+            "Lento: riscaldamento, recuperi (camminati o corricchiati), defaticamento, lunghi, facili.</p>"
+            f'{split_bar(split)}<p class="hint" style="margin-top:6px">Per km: {split.easy_km:.2f} lenti · {split.qual_km:.2f} di qualità ({split.ratio(True)})</p></div>'
+        )
+    if act.laps:
+        cols = list(act.laps[0].keys())
+        head = "".join(f'<th{" class=\"l\"" if c == "Lap" else ""}>{html.escape(c)}</th>' for c in cols) + '<th class="l">Parte</th>'
+        rows = []
+        for lap in act.laps:
+            q = lap_quality(kind, lap)
+            cells = "".join(f'<td{" class=\"l\"" if c == "Lap" else ""}>{html.escape(lap[c])}</td>' for c in cols)
+            rows.append(f'<tr class="{"q" if q else ""}">{cells}<td class="l {"q" if q else "e"}">{"qualità" if q else "lento"}</td></tr>')
+        blocks.append(f'<div class="card"><h3>Giri</h3><div class="tw"><table class="laps"><thead><tr>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div></div>')
+    kv = "".join(
+        f"<tr><th>{FIELD_LABELS.get(k, k)}</th><td>{inline(f[k])}</td></tr>" for k in DETAIL_FIELDS if f.get(k)
+    )
+    blocks.append(f'<div class="card"><h3>Tutti i dati</h3><div class="tw"><table class="kv">{kv}</table></div></div>')
+    nav = '<div class="pn">'
+    nav += f'<a href="{prev.slug}.html">← {short_date(prev.day)} · {html.escape(prev.name)}</a>' if prev else "<span></span>"
+    nav += f'<a href="{nxt.slug}.html">{short_date(nxt.day)} · {html.escape(nxt.name)} →</a>' if nxt else "<span></span>"
+    nav += "</div>"
+    when = f"{WEEKDAYS[act.day.weekday()]} {short_date(act.day)} {act.day.year}"
+    week_label = f"S{week.number}" + (f" · {phase}" if phase else "")
+    return f"""<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{html.escape(act.name)} · {short_date(act.day)}</title>
+<link rel="icon" href="../icon.png">
+<style>{css}{DETAIL_CSS}</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="../piano-p1.html#s{week.number}">← Periodo 1, settimana S{week.number}</a> · <a href="../dashboard.html">Dashboard del piano</a> · <a href="../progressi.html">Progressi</a>
+    <h1>{html.escape(act.name)}</h1>
+    <p class="sub"><span class="chip">{label}</span>{when} · {html.escape(week_label)}</p>
+  </header>
+  <div class="tiles">{tiles_html}</div>
+  {"".join(blocks)}
+  {nav}
+  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da training-log/week-{week.number + 1}.md e training-plan.md</p>
+</div>
+</body>
+</html>
+"""
+
+
+def build_details() -> int:
+    """Write one page per activity in docs/piano-p1/; return how many."""
+    _, phases, weeks = parse_plan()
+    pre = Week(0, "", "", True)
+    for week in [pre, *weeks]:
+        parse_log(week)
+    template = TEMPLATE.read_text()
+    css = template[template.index("<style>") + 7 : template.index("</style>")]
+    css = css[: css.index("#tip")] + PAGE_CSS
+    pairs = [(a, w) for w in sorted([pre, *weeks], key=lambda w: w.number) for a in w.activities]
+    DETAIL_DIR.mkdir(parents=True, exist_ok=True)
+    for old in DETAIL_DIR.glob("*.html"):
+        old.unlink()
+    for i, (act, week) in enumerate(pairs):
+        prev = pairs[i - 1][0] if i else None
+        nxt = pairs[i + 1][0] if i + 1 < len(pairs) else None
+        page = render_detail(act, week, phases.get(week.number, ""), prev, nxt, css)
+        (DETAIL_DIR / f"{act.slug}.html").write_text(page)
+    return len(pairs)
+
+
 def main() -> None:
     OUTPUT.write_text(build())
     print(f"Wrote {OUTPUT}")
+    print(f"Wrote {build_details()} session pages in {DETAIL_DIR}")
+    _, _, weeks = parse_plan()
+    total = Split()
+    for week in weeks:
+        parse_log(week)
+        split = week_split(week)
+        total += split
+        if split.total_s:
+            print(f"  S{week.number}: easy/quality {split.ratio()} by time, {split.ratio(True)} by km")
+    print(f"  S1 -> today: {total.ratio()} by time ({clock(total.easy_s)} / {clock(total.qual_s)}), {total.ratio(True)} by km")
 
 
 if __name__ == "__main__":

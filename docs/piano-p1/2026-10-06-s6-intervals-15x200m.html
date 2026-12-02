@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S6 Intervals 15x200m · 6 ott</title>
+<link rel="icon" href="../icon.png">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f4f3ef;
+  --surface-1: #fcfcfb;
+  --border: #e2e1dc;
+  --grid: #ebeae6;
+  --axis: #a3a29c;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #77766f;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --neutral: #b9b8b1;
+  --ref: #77766f;
+  --good: #0ca30c; --warning: #fab219; --critical: #d03b3b;
+  --good-text: #006300;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #111110;
+    --surface-1: #1a1a19;
+    --border: #2e2e2b;
+    --grid: #2a2a28;
+    --axis: #5d5c56;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #96958d;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+    --neutral: #55544f;
+    --ref: #96958d;
+    --good-text: #3fbf3f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #111110;
+  --surface-1: #1a1a19;
+  --border: #2e2e2b;
+  --grid: #2a2a28;
+  --axis: #5d5c56;
+  --text-primary: #f0efec;
+  --text-secondary: #c3c2b7;
+  --text-muted: #96958d;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --neutral: #55544f;
+  --ref: #96958d;
+  --good-text: #3fbf3f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+header { margin-bottom: 20px; }
+header a { color: var(--text-secondary); font-size: 13px; }
+h1 { font-size: 26px; margin: 6px 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--text-secondary); margin: 0; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 0; font-size: 13px; }
+nav.toc a { color: var(--text-secondary); text-decoration: none; border-bottom: 1px solid var(--border); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0 28px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.tile .k { font-size: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.04em; }
+.tile .v { font-size: 28px; font-weight: 650; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.tile .d { font-size: 12.5px; color: var(--text-secondary); }
+.tile .tag { display: inline-block; font-size: 11px; color: var(--text-muted); margin-left: 4px; }
+section { margin-top: 36px; }
+h2 { font-size: 19px; margin: 0 0 4px; }
+.lead { color: var(--text-secondary); margin: 0 0 14px; max-width: 75ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 14px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px 10px; min-width: 0; }
+.card h3 { font-size: 14px; margin: 0; }
+.card .hint { font-size: 12.5px; color: var(--text-secondary); margin: 2px 0 8px; }
+.card .read { font-size: 13px; color: var(--text-primary); border-top: 1px solid var(--grid); margin-top: 6px; padding-top: 8px; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px; border: 1px solid var(--border); color: var(--text-secondary); margin-left: 6px; vertical-align: 1px; }
+.badge.decide { color: var(--good-text); border-color: currentColor; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--text-secondary); margin: 0 0 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.legend i.dot { border-radius: 50%; }
+.legend i.hollow { background: transparent !important; border: 2px solid var(--text-secondary); border-radius: 50%; }
+.legend i.line { height: 0; width: 16px; border-top: 2px dashed var(--ref); border-radius: 0; }
+.chart { width: 100%; position: relative; }
+.chart svg { display: block; overflow: visible; }
+.chart text { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tw { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child, th.l, td.l { text-align: left; }
+th { color: var(--text-secondary); font-weight: 600; font-size: 12px; }
+details { margin-top: 8px; }
+summary { cursor: pointer; color: var(--text-secondary); font-size: 13px; }
+.foot { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; }
+
+a { color: var(--s1); }
+.chartc { margin-top: 18px; }
+.bars { display: flex; gap: 6px; align-items: stretch; height: 170px; margin-top: 8px; }
+.col { flex: 1; display: flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--text-muted); min-width: 0; }
+.bw { flex: 1; width: 100%; position: relative; display: block; }
+.bw i { position: absolute; bottom: 0; left: 12%; right: 12%; border-radius: 4px 4px 0 0; background: var(--s1); }
+.col.light .bw i { background: var(--neutral); }
+.col.race .bw i { background: var(--s2); }
+.bw em { position: absolute; left: 4%; right: 4%; height: 0; border-top: 2px solid var(--text-primary); }
+.bv { font-size: 11px; font-variant-numeric: tabular-nums; }
+.bl { font-size: 11px; margin-top: 4px; }
+.col.now .bl { color: var(--s1); font-weight: 650; }
+.col:hover .bw i { filter: brightness(1.12); }
+.wk { background: var(--surface-1); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 14px; margin-top: 22px; scroll-margin-top: 12px; overflow-wrap: anywhere; }
+.wk.now { border-color: var(--s1); box-shadow: 0 0 0 3px color-mix(in srgb, var(--s1) 14%, transparent); }
+.wh { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+.wn { font-size: 30px; font-weight: 750; letter-spacing: -0.02em; color: var(--s1); min-width: 58px; font-variant-numeric: tabular-nums; }
+.wt { flex: 1 1 220px; min-width: 0; }
+.wt h2 { font-size: 18px; margin: 1px 0 3px; }
+.wd { font-size: 12.5px; color: var(--text-muted); }
+.wp { font-size: 12.5px; color: var(--text-secondary); }
+.chip { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--border); margin-right: 8px; color: var(--text-secondary); }
+.state { margin-left: 6px; font-weight: 600; } .ok { color: var(--good-text); } .cur { color: var(--s1); }
+.vol { flex: 0 1 190px; min-width: 150px; }
+.vt { font-size: 12.5px; color: var(--text-secondary); text-align: right; font-variant-numeric: tabular-nums; }
+.vt b { font-size: 18px; color: var(--text-primary); }
+.vb { position: relative; height: 7px; border-radius: 99px; background: var(--grid); margin-top: 5px; }
+.vb i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; background: var(--s1); }
+.vb em { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text-primary); }
+.wr { margin-top: 14px; padding: 10px 14px; border-radius: 10px; background: color-mix(in srgb, var(--s1) 8%, var(--surface-1)); border-left: 3px solid var(--s1); font-size: 13.5px; }
+.wr ul { margin: 4px 0 0; padding-left: 18px; } .wr li { margin: 3px 0; }
+.who { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); margin-bottom: 2px; }
+.sessions { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 12px; margin-top: 14px; }
+.sess { border: 1px solid var(--border); border-top: 4px solid var(--kc); border-radius: 10px; padding: 10px 12px 12px; background: var(--page); --kc: var(--neutral); }
+.k-int { --kc: var(--s1); } .k-tempo { --kc: var(--s2); } .k-long { --kc: var(--s3); } .k-race { --kc: var(--s4); } .k-easy { --kc: var(--neutral); }
+.sh { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.kind { font-weight: 650; color: var(--kc); text-transform: uppercase; letter-spacing: 0.04em; font-size: 11px; }
+.k-easy .kind { color: var(--text-secondary); }
+.day { color: var(--text-muted); }
+.feel { margin-left: auto; font-size: 11px; padding: 1px 8px; border-radius: 99px; }
+.f-good { color: var(--good-text); background: color-mix(in srgb, var(--good) 14%, transparent); }
+.f-mid { color: var(--text-secondary); background: var(--grid); }
+.f-low { color: var(--critical); background: color-mix(in srgb, var(--critical) 12%, transparent); }
+.sess h4 { margin: 4px 0 8px; font-size: 14px; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.st b { display: block; font-size: 17px; font-variant-numeric: tabular-nums; }
+.st span { font-size: 10.5px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.03em; }
+.note { margin: 10px 0 0; padding: 0 0 0 10px; border-left: 2px solid var(--border); font-size: 13px; color: var(--text-secondary); font-style: italic; }
+.rev { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: var(--surface-1); border: 1px solid var(--border); font-size: 13px; }
+.rev details { margin-top: 4px; } .rev summary { font-size: 12px; }
+.rev ul { margin: 4px 0 0; padding-left: 18px; } .rev li { margin: 3px 0; }
+.wf { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin-top: 12px; font-size: 12.5px; }
+.minor { margin: 0; color: var(--text-muted); }
+.more { margin-left: auto; }
+nav.weeks { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+nav.weeks a { font-size: 12.5px; text-decoration: none; color: var(--text-secondary); border: 1px solid var(--border); border-radius: 99px; padding: 2px 9px; background: var(--surface-1); }
+nav.weeks a.done { color: var(--good-text); }
+nav.weeks a.now { color: var(--s1); border-color: currentColor; }
+.muted { color: var(--text-muted); font-weight: 400; }
+.sess h4 a { color: inherit; text-decoration: none; }
+.sess h4 a:hover { color: var(--s1); }
+.minor a { color: inherit; }
+.wi { margin-top: 12px; font-size: 13px; max-width: 520px; }
+.it { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; }
+.ib { position: relative; height: 9px; border-radius: 99px; background: var(--s2); margin-top: 4px; overflow: visible; flex: 1; }
+.ib i { position: absolute; inset: 0 auto 0 0; border-radius: 99px 0 0 99px; background: var(--s3); }
+.ib em { position: absolute; left: 80%; top: -3px; bottom: -3px; border-left: 2px dashed var(--text-primary); }
+
+.grid2 { margin-top: 14px; }
+.card + .card, .grid2 + .card, .card + .grid2 { margin-top: 14px; }
+.card ul { margin: 6px 0 4px; padding-left: 18px; } .card li { margin: 3px 0; }
+.note { font-size: 14px; }
+.kv { width: 100%; border-collapse: collapse; font-size: 13px; }
+.kv th { text-align: left; font-weight: 500; color: var(--text-secondary); padding: 5px 12px 5px 0; white-space: nowrap; vertical-align: top; }
+.kv td { padding: 5px 0; border-bottom: 1px solid var(--grid); }
+.laps td.q { color: var(--s2); font-weight: 600; } .laps td.e { color: var(--s3); }
+.laps tr.q td { background: color-mix(in srgb, var(--s2) 7%, transparent); }
+.pn { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; font-size: 13px; }
+.pn a { color: var(--s1); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="../piano-p1.html#s6">← Periodo 1, settimana S6</a> · <a href="../dashboard.html">Dashboard del piano</a> · <a href="../progressi.html">Progressi</a>
+    <h1>S6 Intervals 15x200m</h1>
+    <p class="sub"><span class="chip">Ripetute</span>martedì 6 ott 2026 · S6 · C · Sviluppo</p>
+  </header>
+  <div class="tiles"><div class="tile"><div class="k">Distanza</div><div class="v">6.30</div><div class="d">km</div></div><div class="tile"><div class="k">Durata</div><div class="v">0:45:33</div><div class="d">corsa 0:34:28</div></div><div class="tile"><div class="k">Passo medio</div><div class="v">7:17</div><div class="d">NGP 6:51/km</div></div><div class="tile"><div class="k">FC media</div><div class="v">153</div><div class="d">max: 167</div></div><div class="tile"><div class="k">RPE</div><div class="v">4</div><div class="d">Normale</div></div><div class="tile"><div class="k">Lento / qualità</div><div class="v">65/35</div><div class="d">per km 52/48</div></div></div>
+  <div class="card"><h3>Il piano</h3><p><b>Ripetute</b>: 1km risc., 15 x 200m @ 5:10-5:30/km (rec. 1'), 1km def. — 5.00km, ~46min</p></div><div class="card"><h3>Le note dell'atleta</h3><blockquote class="note">Buon allenamento. Nessun problema in particolare. Fatte tutte e 15 le ripetute. 3 recuperi in jogging il resto camminata. Molte ripetute più veloci del planned. Il problema è che in un range di soli 10&quot; è difficile entrarci, sarebbe più facile un range di 20&quot; ma non so se spostare il 5&#x27;:20&quot; -&gt; 5&#x27;:10&quot; o 5&#x27;:30&quot; -&gt; 5&#x27;:40&quot;. Preferirei il primo ma vediamo cosa ne pensa il coach AI. Altra cosa è che il volume è superiore al lungo cosa davvero strana.</blockquote></div><div class="card"><h3>Lento vs qualità</h3><p class="hint">Qualità: in ripetute e Tempo i giri più veloci di 6:35/km (soglia + 20", il limite lento della fascia Tempo), in gara tutto. Lento: riscaldamento, recuperi (camminati o corricchiati), defaticamento, lunghi, facili.</p><div class="it"><span><b>65</b>% lento · <b>35</b>% qualità</span><span class="muted">29:43 / 15:50</span></div><div class="ib"><i style="width:65%"></i><em></em></div><p class="hint" style="margin-top:6px">Per km: 3.30 lenti · 3.00 di qualità (52/48)</p></div><div class="card"><h3>Giri</h3><div class="tw"><table class="laps"><thead><tr><th class="l">Lap</th><th>Distance</th><th>Time</th><th>Pace</th><th>HR</th><th>Power</th><th>Elevation</th><th class="l">Parte</th></tr></thead><tbody><tr class=""><td class="l">1</td><td>1.00 km</td><td>0:07:20</td><td>7:21/km</td><td>144</td><td>255 W</td><td>1 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">2</td><td>0.20 km</td><td>0:01:04</td><td>5:18/km</td><td>155</td><td>322 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">3</td><td>0.12 km</td><td>0:00:59</td><td>8:05/km</td><td>159</td><td>264 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">4</td><td>0.20 km</td><td>0:01:02</td><td>5:10/km</td><td>161</td><td>355 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">5</td><td>0.08 km</td><td>0:00:59</td><td>12:22/km</td><td>162</td><td>157 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">6</td><td>0.20 km</td><td>0:01:02</td><td>5:12/km</td><td>154</td><td>351 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">7</td><td>0.12 km</td><td>0:00:59</td><td>8:33/km</td><td>158</td><td>254 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">8</td><td>0.20 km</td><td>0:01:02</td><td>5:12/km</td><td>160</td><td>328 W</td><td>1 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">9</td><td>0.08 km</td><td>0:00:59</td><td>12:21/km</td><td>163</td><td>139 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">10</td><td>0.20 km</td><td>0:01:04</td><td>5:19/km</td><td>154</td><td>330 W</td><td>1 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">11</td><td>0.12 km</td><td>0:00:59</td><td>8:31/km</td><td>157</td><td>246 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">12</td><td>0.20 km</td><td>0:01:02</td><td>5:11/km</td><td>160</td><td>311 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">13</td><td>0.08 km</td><td>0:00:59</td><td>12:07/km</td><td>162</td><td>157 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">14</td><td>0.20 km</td><td>0:01:01</td><td>5:04/km</td><td>155</td><td>296 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">15</td><td>0.07 km</td><td>0:00:59</td><td>13:39/km</td><td>159</td><td>143 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">16</td><td>0.20 km</td><td>0:01:05</td><td>5:23/km</td><td>154</td><td>329 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">17</td><td>0.08 km</td><td>0:00:59</td><td>13:03/km</td><td>157</td><td>142 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">18</td><td>0.20 km</td><td>0:01:03</td><td>5:14/km</td><td>151</td><td>319 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">19</td><td>0.08 km</td><td>0:00:59</td><td>13:12/km</td><td>157</td><td>148 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">20</td><td>0.20 km</td><td>0:01:06</td><td>5:30/km</td><td>152</td><td>312 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">21</td><td>0.08 km</td><td>0:00:59</td><td>13:06/km</td><td>157</td><td>150 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">22</td><td>0.20 km</td><td>0:01:04</td><td>5:21/km</td><td>153</td><td>309 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">23</td><td>0.08 km</td><td>0:00:59</td><td>13:06/km</td><td>156</td><td>135 W</td><td>1 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">24</td><td>0.20 km</td><td>0:01:04</td><td>5:18/km</td><td>152</td><td>317 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">25</td><td>0.07 km</td><td>0:00:59</td><td>13:26/km</td><td>157</td><td>137 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">26</td><td>0.20 km</td><td>0:01:02</td><td>5:11/km</td><td>152</td><td>300 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">27</td><td>0.08 km</td><td>0:00:59</td><td>12:27/km</td><td>157</td><td>140 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">28</td><td>0.20 km</td><td>0:01:04</td><td>5:22/km</td><td>151</td><td>316 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">29</td><td>0.08 km</td><td>0:00:59</td><td>12:19/km</td><td>159</td><td>166 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class="q"><td class="l">30</td><td>0.20 km</td><td>0:01:05</td><td>5:25/km</td><td>152</td><td>321 W</td><td>0 m</td><td class="l q">qualità</td></tr><tr class=""><td class="l">31</td><td>0.07 km</td><td>0:00:59</td><td>14:09/km</td><td>157</td><td>143 W</td><td>0 m</td><td class="l e">lento</td></tr><tr class=""><td class="l">32</td><td>1.00 km</td><td>0:07:34</td><td>7:34/km</td><td>151</td><td>242 W</td><td>1 m</td><td class="l e">lento</td></tr><tr class=""><td class="l">33</td><td>0.01 km</td><td>0:00:04</td><td>9:35/km</td><td>152</td><td>250 W</td><td>0 m</td><td class="l e">lento</td></tr></tbody></table></div></div><div class="card"><h3>Tutti i dati</h3><div class="tw"><table class="kv"><tr><th>Distanza</th><td>6.30 km</td></tr><tr><th>Durata</th><td>0:45:33</td></tr><tr><th>Tempo di corsa</th><td>0:34:28</td></tr><tr><th>Tempo di cammino</th><td>0:11:21</td></tr><tr><th>Passo medio</th><td>7:17/km</td></tr><tr><th>NGP medio</th><td>6:51/km</td></tr><tr><th>FC</th><td>153 bpm (max: 167)</td></tr><tr><th>Potenza</th><td>248 W (NP: 277 W, 97% of threshold 285 W, P4 Threshold) · 3.20 W/kg</td></tr><tr><th>IF</th><td>0.91</td></tr><tr><th>TSS</th><td>63</td></tr><tr><th>RPE</th><td>4/10</td></tr><tr><th>sRPE</th><td>182</td></tr><tr><th>Sensazione</th><td>Normale (50/100)</td></tr><tr><th>Dislivello</th><td>6 m</td></tr><tr><th>Calorie</th><td>494 kcal</td></tr><tr><th>Meteo</th><td>20°C, rugiada 15°C, umidità 75%, pioggia debole (stazione Roma Fiumicino, aria all'ombra)</td></tr></table></div></div>
+  <div class="pn"><a href="2026-10-04-s5-long-run-5km.html">← 4 ott · S5 Long run 5km</a><a href="2026-10-09-s6-tempo-2x1200m.html">9 ott · S6 Tempo 2x1200m →</a></div>
+  <p class="foot" style="margin-top:28px">Generato il 2026-12-02 · dati da training-log/week-7.md e training-plan.md</p>
+</div>
+</body>
+</html>
