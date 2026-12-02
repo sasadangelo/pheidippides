@@ -115,16 +115,24 @@ Sono stime iniziali: dopo 2-3 settimane si ricalibrano usando media del peso, fa
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args()
+    parser.add_argument("--sex", choices=["uomo", "donna"])
+    parser.add_argument("--age", type=int)
+    parser.add_argument("--height", type=float, help="cm")
+    parser.add_argument("--weight", type=float, help="current weight, kg")
+    parser.add_argument("--goal-weight", type=float, help="kg")
+    parser.add_argument("--activity", choices=sorted(ACTIVITY_LEVELS))
+    parser.add_argument("--period", choices=sorted(PERIODS))
+    args = parser.parse_args()
     print("Assessment nutrizionale iniziale")
     print("Le calorie sono stime pratiche, non prescrizioni mediche.\n")
-    sex = ask_choice("Sesso biologico (uomo/donna): ", {"uomo", "donna"})
-    age = int(ask_float("Età in anni: ", 1))
-    height = ask_float("Altezza in cm: ", 100)
-    weight = ask_float("Peso attuale in kg: ", 30)
-    goal_weight = ask_float("Peso obiettivo in kg: ", 30)
-    activity = ask_choice("Livello attività (1 sedentario, 2 leggero, 3 moderato, 4 alto, 5 estremo): ", set(ACTIVITY_LEVELS))
-    period = ask_choice("Periodo dieta (breve/medio/lungo): ", set(PERIODS))
+    # Arguments missing on the command line are asked interactively.
+    sex = args.sex or ask_choice("Sesso biologico (uomo/donna): ", {"uomo", "donna"})
+    age = args.age or int(ask_float("Età in anni: ", 1))
+    height = args.height or ask_float("Altezza in cm: ", 100)
+    weight = args.weight or ask_float("Peso attuale in kg: ", 30)
+    goal_weight = args.goal_weight or ask_float("Peso obiettivo in kg: ", 30)
+    activity = args.activity or ask_choice("Livello attività (1 sedentario, 2 leggero, 3 moderato, 4 alto, 5 estremo): ", set(ACTIVITY_LEVELS))
+    period = args.period or ask_choice("Periodo dieta (breve/medio/lungo): ", set(PERIODS))
     weeks, period_label = PERIODS[period]
     factor, activity_description = ACTIVITY_LEVELS[activity]
     profile = {"assessment_date": date.today().isoformat(), "sex": sex, "age": age, "height_cm": height,

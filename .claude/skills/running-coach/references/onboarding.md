@@ -135,7 +135,7 @@ again; a week that was different because of life doesn't change it.
 - Current pains or niggles, injury and surgery history (what, when, recurring?), anything a
   doctor said to watch.
 - Recurring health problems that affect training (e.g. ear, sinus, allergies): route them to
-  the matching coach skill (`orl-coach`, `health-coach`).
+  the `health-coach` skill.
 - How they usually recover after quality sessions (e.g. muscle soreness for days).
 
 ## 10. Strength

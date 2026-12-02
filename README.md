@@ -40,15 +40,12 @@ Nel 490 a.C. Fidippide corse da Maratona ad Atene per annunciare la vittoria, e 
 
 ## I coach
 
-Il running coach è l'agente principale ([AGENTS.md](AGENTS.md), caricato da `CLAUDE.md`), con i modi operativi nella sua skill. Gli altri coach hanno ognuno una skill (in [.claude/skills/](.claude/skills/)). Il sync con le piattaforme gira in un subagent ([.claude/agents/platform-sync.md](.claude/agents/platform-sync.md)). Si attivano con un comando o semplicemente parlando.
+Il running coach è l'agente principale ([AGENTS.md](AGENTS.md), caricato da `CLAUDE.md`), con i modi operativi nella sua skill. L'health coach ha la sua skill ([.claude/skills/health-coach/](.claude/skills/health-coach/)) con i suoi modi (recupero, sonno, nutrizione) e gira in un subagent ([.claude/agents/health-coach.md](.claude/agents/health-coach.md)). Anche il sync con le piattaforme gira in un subagent ([.claude/agents/platform-sync.md](.claude/agents/platform-sync.md)). Si attivano con un comando o semplicemente parlando.
 
 | Coach | Di cosa si occupa | Come si attiva |
 |---|---|---|
 | 🏃 **Running coach** | onboarding, piano stagionale e piano del macrociclo (5K, 10K, mezza, maratona), parere dopo ogni seduta, revisione settimanale, adattamento del piano, aggiornamento delle dashboard | `/running-coach`, "come è andata la settimana?" |
-| ❤️ **Health coach** | recupero e benessere generale: FC a riposo, HRV, sintomi, se rallentare | `/health-coach`, "come sto recuperando?" |
-| 😴 **Sleep coach** | durata e qualità del sonno, e come incide sull'allenamento | `/sleep-coach`, "come ho dormito?" |
-| 🥗 **Nutrition coach** | valutazione iniziale, piano calorico e di macronutrienti, perdita di peso, diario alimentare | `/nutrition-coach` |
-| 👂 **ORL coach** | monitoraggio della disfunzione cronica della tuba di Eustachio, udito, esercizi, e i criteri per correre | `/orl-coach` |
+| ❤️ **Health coach** | recupero e benessere (FC a riposo, HRV, sintomi, se rallentare), sonno e come incide sull'allenamento, nutrizione (valutazione iniziale, piano calorico e di macronutrienti, diario alimentare, peso, mantenimento) | `/health-coach`, "come sto recuperando?", "come ho dormito?", "ho mangiato..." |
 
 ## Gli strumenti
 

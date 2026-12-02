@@ -36,6 +36,10 @@ decide.
   summary. Never run the platform scripts in this conversation: raw platform data would fill
   the context. Pass the task (e.g. "sync", "sync history 2025", "push week S15, athlete
   agreed") and read only the summary and the files it wrote.
+- **Health** (recovery, sleep, symptoms, nutrition) goes through the `health-coach` skill, which
+  runs in the `health-coach` subagent with its own modes (recovery, sleep, nutrition). Sync
+  first when the health log is stale, pass the athlete's request, relay its reply and its one
+  question, and act on the signals it gives for the plan.
 
 ### Planning hierarchy
 

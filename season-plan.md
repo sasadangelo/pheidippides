@@ -202,7 +202,7 @@ Dal 2016 al 2026: 22 stop di 3+ settimane, ~42% del tempo fermo (dettagli in [hi
   - **segnali da guardare:** FC a riposo e HRV fuori norma per più giorni, sonno corto, la voglia che cala. Si alleggerisce prima di arrivare allo stop.
 - **Estate (caldo).** Nel 2026 l'ultima corsa è del 5 luglio, poi 7 settimane a 0 km; lo stesso era successo nel 2016, 2017, 2019, 2021 e 2025. Contromisure in P4: corse all'alba, decisione sul meteo dell'ora della corsa, accorciare invece di saltare.
 - **Noia per progressi non visibili** (2021-22, 2023, 2025). Contromisure: gare allenanti circa una al mese, obiettivi intermedi, misurare e scrivere.
-- **ORL e vie respiratorie.** Seguiti con l'orl-coach; un episodio adatta la settimana, non ferma la stagione.
+- **ORL e vie respiratorie.** Seguiti con l'health coach; un episodio adatta la settimana, non ferma la stagione.
 - **Sempre:** **mai più di 7 giorni senza correre** senza una ragione di salute: dopo una settimana, una corsa facile da 20' anche se il resto salta.
 
 ## Regole per ogni piano
