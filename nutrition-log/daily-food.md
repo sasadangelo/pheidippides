@@ -2,6 +2,19 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
+## 2026-12-04 — in corso (parziale, nessuno score) ~720 kcal finora | P 28 g, C 110 g, G 15 g | baseline prima del deficit dal 2026-12-07; gara 10K domenica 6/12
+
+- Colazione: solo caffè, senza zucchero (assunto) — trascurabile
+- Pranzo: pasta e lenticchie, un piatto + un po' di bis (~110 g pasta secca + ~60 g lenticchie secche/~170 g cotte, ~1 cucchiaio d'olio, assunti) — ~720 kcal (P 28 g, C 110 g, G 15 g)
+- Note: cena e spuntini da aggiungere; obiettivo pre-gara ~300 g di carboidrati oggi; giorno di riposo pre-gara, carboidrati a ogni pasto oggi e sabato; raffreddore leggero (solo naso); nessun allenamento Garmin
+
+## 2026-12-03 — 1.520 kcal (target 1.970, baseline) | P 96 g, C 106 g, G 79 g | score 70/100 | baseline prima del deficit dal 2026-12-07
+
+- Colazione (dopo lo shakeout): 2 fette di pane bianco bauletto (~50 g, assunto) con miele (~20 g, assunto) + grana (~35 g, riferito 30-40 g) — ~330 kcal (P 16 g, C 41 g, G 12 g)
+- Pranzo (mensa, giovedì in ufficio): hamburger senza pane (~130 g cotto, assunto) + 2 pezzetti di spezzatino al sugo (~60 g carne, assunto) + 1 pezzo di pizza margherita (~150 g, trancio da teglia assunto) — ~830 kcal (P 59 g, C 58 g, G 40 g)
+- Cena: 2 fette di frittata di uova e zucchine (~2-3 uova, ~100 g zucchine, ~1 cucchiaino d'olio e un po' di parmigiano assunti) + insalata (~100 g) con un filo d'olio (~5 g assunto); pane non riferito — ~360 kcal (P 21 g, C 7 g, G 27 g)
+- Note: verdura a cena (zucchine, insalata), nessuna frutta riferita; nessun alcol; carboidrati molto bassi; Garmin S14 Shakeout 115 kcal (contesto, non sottratto)
+
 ## 2026-12-02 — 1.830 kcal (target 1.970, baseline) | P 103 g, C 156 g, G 86 g | score 80/100 | baseline prima del deficit dal 2026-12-07
 
 - Colazione: 2 caffè + 1 cappuccino (latte intero ~150 ml), senza zucchero (assunto) — ~95 kcal (P 5 g, C 7 g, G 5 g)
