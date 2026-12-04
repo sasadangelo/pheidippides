@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Strength (FS) and mobility/control (MCS) indices from the monthly test battery
-in health-log/strength-mobility.md.
+in strength-log/strength-mobility.md.
 
 Each test scores (weaker side / reference) x 100, capped at 100: 100 means
 "adequate for a runner", and only the weaker side counts, so the index moves
@@ -15,7 +15,7 @@ The results table is the input; a "## Indici" section (ISO dates, read by
 monthly_profile.py) is rewritten at the end of the file.
 
 Usage:
-    python3 .claude/scripts/calculate_strength_mobility.py
+    python3 .claude/skills/strength-coach/scripts/calculate_strength_mobility.py
 """
 
 import argparse
@@ -23,7 +23,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-DEFAULT_FILE = "health-log/strength-mobility.md"
+DEFAULT_FILE = "strength-log/strength-mobility.md"
 INDEX_HEADING = "## Indici"
 
 # label, results-table columns (dx, sx), reference value
@@ -104,7 +104,7 @@ def build_section(scores: list[dict]) -> str:
     lines = [
         INDEX_HEADING,
         "",
-        "Generato da `.claude/scripts/calculate_strength_mobility.py` dalla tabella dei risultati: rilanciarlo dopo ogni test. "
+        "Generato da `.claude/skills/strength-coach/scripts/calculate_strength_mobility.py` dalla tabella dei risultati: rilanciarlo dopo ogni test. "
         "Ogni test vale (lato piu debole / riferimento) x 100, con tetto a 100: 100 = adeguato per un runner. "
         "Conta solo il lato piu debole, quindi l'indice sale solo se migliora quello. Nel profilo mensile e nel radar entrano come indice 100 = primo test.",
         "",

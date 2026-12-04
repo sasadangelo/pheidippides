@@ -95,7 +95,7 @@ Progressione: si passa al livello successivo quando si tengono **30" per lato se
 
 ## 5. Cosa è successo a me
 
-**Test del 24 ottobre 2026** ([strength-mobility.md](../health-log/strength-mobility.md)):
+**Test del 24 ottobre 2026** ([strength-mobility.md](../strength-log/strength-mobility.md)):
 
 | Test | dx | sx | Lettura |
 |---|---|---|---|

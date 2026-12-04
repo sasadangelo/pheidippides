@@ -61,7 +61,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Dal 2026-12-07: calisthenics 2 volte a settimana, senza palestra
 - Casa: manubri regolabili (peso massimo per mano da verificare), tappetino, zaino; niente sbarra per trazioni. Mini band non ancora presa
 - Parco: sbarra alta e bassa, panchine, gradini, prato; con le scarpe da corsa
-- Test di partenza 2026-11-08: dead hang 10" × 3, 0 trazioni. Test mensile in health-log/strength-mobility.md
+- Test di partenza 2026-11-08: dead hang 10" × 3, 0 trazioni. Test mensile in strength-log/strength-mobility.md
 - Obiettivi 2027: pistol squat con entrambe le gambe, prima trazione
 
 ## Preferenze di coaching

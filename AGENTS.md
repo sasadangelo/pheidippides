@@ -26,8 +26,7 @@ decide.
 
 | Capability | How |
 |---|---|
-| **Onboarding, season planning, training planning, session review, week review, adapt, dashboard** | the operating modes of the `running-coach` skill (`.claude/skills/running-coach/SKILL.md`), each with its reference |
-| **Race strategy** | before a race: pacing within the work already tested in training, judged on pace and HR |
+| **Onboarding, season planning, training planning, session review, week review, adapt, race, dashboard** | the operating modes of the `running-coach` skill (`.claude/skills/running-coach/SKILL.md`), each with its reference |
 
 ### Delegated
 
@@ -36,10 +35,15 @@ decide.
   summary. Never run the platform scripts in this conversation: raw platform data would fill
   the context. Pass the task (e.g. "sync", "sync history 2025", "push week S15, athlete
   agreed") and read only the summary and the files it wrote.
-- **Health** (recovery, sleep, symptoms, nutrition) goes through the `health-coach` skill, which
-  runs in the `health-coach` subagent with its own modes (recovery, sleep, nutrition). Sync
+- **Health** (recovery, sleep, symptoms, nutrition, pains) goes through the `health-coach` skill,
+  which runs in the `health-coach` subagent with its own modes (recovery, sleep, nutrition,
+  pain). Sync
   first when the health log is stale, pass the athlete's request, relay its reply and its one
   question, and act on the signals it gives for the plan.
+- **Strength and mobility** (monthly test, strength plan, session reviews) goes through the
+  `strength-coach` skill, which runs in the `strength-coach` subagent. Relay its reply and its
+  one question; push the strength workouts it prepares through `platform-sync`, as for runs,
+  once the athlete agrees.
 
 ### Planning hierarchy
 

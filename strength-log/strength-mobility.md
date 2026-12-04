@@ -26,7 +26,7 @@ La metrica chiave è la **differenza destra/sinistra**: `asimmetria % = (lato mi
 ## Osservazioni sulla postura in corsa
 - **23 ottobre 2026 (moglie, a occhio, alla partenza della corsa, quindi a gambe fresche):** gomito sinistro più alto; tronco spostato di circa 3-5 gradi verso destra. Presente da subito: più probabile un'abitudine motoria o uno squilibrio di base che un cedimento da fatica. Escluse le cause banali: l'atleta usa un marsupio da corsa e non porta nulla in mano o in tasca. Restano: gluteo medio dx (test di sabato), rigidità iniziale (video di domenica, inizio contro fine), differenza di lunghezza delle gambe o postura abituale (solo con un fisioterapista). Ipotesi da verificare, non diagnosi: compenso per un gluteo medio dx debole (il tronco si sposta sopra la gamba d'appoggio per tenere il bacino; il braccio opposto si alza per bilanciare), coerente con il fastidio all'anca dx dell'11 e del 14 ottobre. Verifiche: side plank dx contro sx, mezzo squat su una gamba (il bacino scende?), video del lungo (inizio contro fine).
 
-Dopo ogni test: inserire la riga nella tabella dei risultati e lanciare `python3 .claude/scripts/calculate_strength_mobility.py`, che calcola gli indici FS e MCS (sezione Indici in fondo) usati dal profilo mensile.
+Dopo ogni test: inserire la riga nella tabella dei risultati e lanciare `python3 .claude/skills/strength-coach/scripts/calculate_strength_mobility.py`, che calcola gli indici FS e MCS (sezione Indici in fondo) usati dal profilo mensile.
 
 Versione stampabile del protocollo con scheda dei risultati: [test-forza-mobilita.pdf](test-forza-mobilita.pdf).
 
@@ -77,7 +77,7 @@ Test del 25/11/2026: calf raise nella variante sul pavimento, come il 24/10. Bri
 
 ## Indici
 
-Generato da `.claude/scripts/calculate_strength_mobility.py` dalla tabella dei risultati: rilanciarlo dopo ogni test. Ogni test vale (lato piu debole / riferimento) x 100, con tetto a 100: 100 = adeguato per un runner. Conta solo il lato piu debole, quindi l'indice sale solo se migliora quello. Nel profilo mensile e nel radar entrano come indice 100 = primo test.
+Generato da `.claude/skills/strength-coach/scripts/calculate_strength_mobility.py` dalla tabella dei risultati: rilanciarlo dopo ogni test. Ogni test vale (lato piu debole / riferimento) x 100, con tetto a 100: 100 = adeguato per un runner. Conta solo il lato piu debole, quindi l'indice sale solo se migliora quello. Nel profilo mensile e nel radar entrano come indice 100 = primo test.
 
 - **FS (Forza)**: media di calf raise, side plank e bridge su una gamba. Riferimenti: Calf raise 25, Side plank 90, Bridge 1 gamba 30.
 - **MCS (Mobilita e controllo)**: media di ginocchio-muro, equilibrio a occhi chiusi, mezzo squat su una gamba (bacino in bolla + ginocchio sopra il piede, per lato) e test di Thomas. Riferimenti: Ginocchio-muro 10, Equilibrio 30.

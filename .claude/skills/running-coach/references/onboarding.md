@@ -145,6 +145,8 @@ again; a week that was different because of life doesn't change it.
   bar at home, done in running shoes outdoors).
 - Experience, a simple baseline (e.g. dead hang, push-ups, single-leg squat) and any skill goals
   that motivate them (first pull-up, pistol squat).
+- If they want strength in the plan, the `strength-coach` takes it from here: a first test
+  (`strength-log/strength-mobility.md`) and a plan (`strength-log/strength-plan.md`).
 
 ## 11. Coaching preferences
 

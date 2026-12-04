@@ -65,7 +65,7 @@ Se la rigidità torna sempre e non migliora in qualche settimana, lo stretching 
 ## 4. Cosa è successo a me
 
 - **La fascite plantare sinistra** (ottobre 2023) è il motivo per cui soleo e fascia plantare non mancano mai dopo le mie corse. Nel piano autunnale 2026 la fascia si fa sentire ogni tanto al mattino, ma non ha mai fermato una seduta.
-- **Il test del 24 ottobre 2026** ([strength-mobility.md](../health-log/strength-mobility.md)) ha mostrato una mobilità sufficiente (ginocchio-muro 10.5 cm a destra, 9.5 a sinistra; test di Thomas negativo) ma un controllo scarso del lato sinistro. È l'esempio del paragrafo precedente: lo stretching mantiene la mobilità, ma il problema del sinistro si affronta con equilibrio e forza.
+- **Il test del 24 ottobre 2026** ([strength-mobility.md](../strength-log/strength-mobility.md)) ha mostrato una mobilità sufficiente (ginocchio-muro 10.5 cm a destra, 9.5 a sinistra; test di Thomas negativo) ma un controllo scarso del lato sinistro. È l'esempio del paragrafo precedente: lo stretching mantiene la mobilità, ma il problema del sinistro si affronta con equilibrio e forza.
 - **Otto ore seduto** al giorno: per questo i flessori dell'anca sono nella mia routine fissa.
 
 **Limiti:** non ho misure della mobilità prima del 2026, quindi non posso dire quanto lo stretching l'abbia conservata. La fascia è migliorata insieme a tante altre cose (scarpe, volumi graduali, forza del polpaccio).

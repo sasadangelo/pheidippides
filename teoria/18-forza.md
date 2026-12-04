@@ -1,6 +1,6 @@
 # La forza per il runner
 
-> Bozza, iniziata il 24 ottobre 2026. Collegati: [08 Mobilità e propriocezione](08-mobilita-propriocezione.md), [17 Drills](17-drills.md), [16 Periodizzazione](16-periodizzazione.md). Test mensili in [health-log/strength-mobility.md](../health-log/strength-mobility.md).
+> Bozza, iniziata il 24 ottobre 2026. Collegati: [08 Mobilità e propriocezione](08-mobilita-propriocezione.md), [17 Drills](17-drills.md), [16 Periodizzazione](16-periodizzazione.md). Test mensili in [strength-log/strength-mobility.md](../strength-log/strength-mobility.md).
 
 ## 1. Il principio
 
@@ -96,7 +96,7 @@ Saltelli a piedi pari, saltelli su una gamba, balzi, salti sul gradino. **Solo d
 | 11 ottobre | calf raise 2x12, squat 2x12, step-up 1x10, side plank 2x20" | come sopra |
 | 18 ottobre | calf raise sull'asciugamano 3x12 per gamba, ponte 2x15, squat 2x12, step-up 1x10, side plank 2x30" | come sopra |
 
-**Primo test del 24 ottobre** ([strength-mobility.md](../health-log/strength-mobility.md)):
+**Primo test del 24 ottobre** ([strength-mobility.md](../strength-log/strength-mobility.md)):
 
 | Test | dx | sx | Asimmetria | Riferimento |
 |---|---|---|---|---|

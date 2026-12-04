@@ -71,7 +71,8 @@ missing, run onboarding or season planning first.
   longer block may ease a few seconds, but always stays in the Tempo band (threshold -8"/+12",
   e.g. 6:10-6:30 at 6:18). Slower than the band is not a Tempo and the Capacity Score doesn't
   count it (agreed 2026-12-02).
-- Strength and cross-training slots, where they don't harm the key sessions.
+- Strength and cross-training slots, where they don't harm the key sessions; the `strength-coach`
+  fills the strength slots in `strength-log/strength-plan.md`.
 
 ## 5. Progressions
 
@@ -162,5 +163,5 @@ HR zones: | Zone | HR | Use |
 **Outcome:** filled in after the week
 
 ## Strength
-- Days, exercises or progression, baseline and goals
+- Pointer to `strength-log/strength-plan.md` (written by the strength coach)
 ```

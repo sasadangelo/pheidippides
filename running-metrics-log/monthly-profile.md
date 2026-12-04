@@ -14,4 +14,4 @@ Valore del mese e, tra parentesi, indice con **100 = primo mese con dati** (per 
 | Forza                | FS      | n/d            | 58 (100)      | 83 (143)      |
 | Mobilita e controllo | MCS     | n/d            | 76 (100)      | 85 (112)      |
 
-Le metriche si muovono a velocita diverse: ES, EF e meccanica in settimane, soglia in 4-6 settimane, VO2max in mesi. Il mese in corso e parziale. Il CS compare dal primo Tempo continuo di almeno 20' (S13). Forza (FS) e Mobilita e controllo (MCS) vengono dal test mensile di health-log/strength-mobility.md (primo test 24/10/2026).
+Le metriche si muovono a velocita diverse: ES, EF e meccanica in settimane, soglia in 4-6 settimane, VO2max in mesi. Il mese in corso e parziale. Il CS compare dal primo Tempo continuo di almeno 20' (S13). Forza (FS) e Mobilita e controllo (MCS) vengono dal test mensile di strength-log/strength-mobility.md (primo test 24/10/2026).

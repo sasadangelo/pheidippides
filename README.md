@@ -40,12 +40,13 @@ Nel 490 a.C. Fidippide corse da Maratona ad Atene per annunciare la vittoria, e 
 
 ## I coach
 
-Il running coach è l'agente principale ([AGENTS.md](AGENTS.md), caricato da `CLAUDE.md`), con i modi operativi nella sua skill. L'health coach ha la sua skill ([.claude/skills/health-coach/](.claude/skills/health-coach/)) con i suoi modi (recupero, sonno, nutrizione) e gira in un subagent ([.claude/agents/health-coach.md](.claude/agents/health-coach.md)). Anche il sync con le piattaforme gira in un subagent ([.claude/agents/platform-sync.md](.claude/agents/platform-sync.md)). Si attivano con un comando o semplicemente parlando.
+Il running coach è l'agente principale ([AGENTS.md](AGENTS.md), caricato da `CLAUDE.md`), con i modi operativi nella sua skill. L'health coach ([.claude/skills/health-coach/](.claude/skills/health-coach/), modi: recupero, sonno, nutrizione, dolori) e lo strength coach ([.claude/skills/strength-coach/](.claude/skills/strength-coach/), modi: test mensile, piano di forza, revisione della seduta) hanno ciascuno la sua skill e girano ciascuno nel suo subagent ([.claude/agents/](.claude/agents/)). Anche il sync con le piattaforme gira in un subagent ([.claude/agents/platform-sync.md](.claude/agents/platform-sync.md)). Si attivano con un comando o semplicemente parlando.
 
 | Coach | Di cosa si occupa | Come si attiva |
 |---|---|---|
-| 🏃 **Running coach** | onboarding, piano stagionale e piano del macrociclo (5K, 10K, mezza, maratona), parere dopo ogni seduta, revisione settimanale, adattamento del piano, aggiornamento delle dashboard | `/running-coach`, "come è andata la settimana?" |
-| ❤️ **Health coach** | recupero e benessere (FC a riposo, HRV, sintomi, se rallentare), sonno e come incide sull'allenamento, nutrizione (valutazione iniziale, piano calorico e di macronutrienti, diario alimentare, peso, mantenimento) | `/health-coach`, "come sto recuperando?", "come ho dormito?", "ho mangiato..." |
+| 🏃 **Running coach** | onboarding, piano stagionale e piano del macrociclo (5K, 10K, mezza, maratona), parere dopo ogni seduta, revisione settimanale, adattamento del piano, gare (strategia, controllo della mattina, analisi e recupero), aggiornamento delle dashboard | `/running-coach`, "come è andata la settimana?", "strategia di gara" |
+| ❤️ **Health coach** | recupero e benessere (FC a riposo, HRV, sintomi, se rallentare), sonno e come incide sull'allenamento, nutrizione (valutazione iniziale, piano calorico e di macronutrienti, diario alimentare, peso, mantenimento), dolori e fastidi (semaforo, diario dei dolori) | `/health-coach`, "come sto recuperando?", "come ho dormito?", "ho mangiato...", "mi fa male..." |
+| 💪 **Strength coach** | forza (calisthenics, manubri, sbarre al parco), mobilità, propriocezione e stretching: test mensile con indici FS e MCS, piano delle sedute intorno alla corsa, revisione delle sedute, allenamenti di forza sull'orologio | `/strength-coach`, "prepara la forza", "test mensile" |
 
 ## Gli strumenti
 
@@ -81,12 +82,13 @@ running-coach-ai/               # Fidippide
 ├── docs/                       # il sito (GitHub Pages): logo, dashboard e progressi
 ├── training-log/               # una pagina per settimana (da Garmin)
 ├── coaching-log/               # le note del coach, settimana per settimana
-├── health-log/                 # salute giornaliera, test di forza e mobilità
+├── health-log/                 # salute giornaliera, diario dei dolori
+├── strength-log/               # piano di forza e mobilità, test mensile, diario delle sedute
 ├── running-metrics-log/        # metriche di corsa: soglia, VO2max, economia, ES, CS, carico, zone FC, profilo mensile
 ├── nutrition-log/              # profilo, misure, diario alimentare
 ├── teoria/                     # appunti di teoria (esperimento N=1)
 └── .claude/
-    ├── agents/                 # subagent (platform-sync) e gli altri coach
+    ├── agents/                 # subagent: platform-sync, health-coach, strength-coach
     ├── skills/                 # running-coach (con i piani), platform-sync (script Garmin), dashboard
     ├── scripts/                # zone FC, carico di allenamento
     └── training-zones.yaml     # FC max, FC a riposo, FC e passo di soglia
