@@ -3,21 +3,52 @@
 ## Week Summary
 
 ### Overall Totals
-- **Total Activities**: 1
-- **Total Distance**: 2.93 km
-- **Total Time**: 0:19:49
-- **Total Elevation**: 2 m
-- **Total Calories**: 211 kcal (1/1 activities with data)
-- **Total TSS**: 31 (1/1 activities with a valid NGP/IF)
-- **Average RPE**: 2.0/10 (1/1 activities rated)
-- **Total sRPE**: 40 (RPE x minutes, rated activities only)
+- **Total Activities**: 2
+- **Total Distance**: 4.54 km
+- **Total Time**: 0:32:02
+- **Total Elevation**: 4 m
+- **Total Calories**: 326 kcal (2/2 activities with data)
+- **Total TSS**: 46 (2/2 activities with a valid NGP/IF)
+- **Average RPE**: 1.5/10 (2/2 activities rated)
+- **Total sRPE**: 52 (RPE x minutes, rated activities only)
 
 ### Running Totals
-- **Total Run Time**: 0:19:47
-- **Total Walk Time**: 0:00:09
+- **Total Run Time**: 0:31:52
+- **Total Walk Time**: 0:00:18
 
 ## Activities
 
+### 2026-12-03 07:44:26 - S14 Shakeout
+
+**Type**: Run
+**Distance**: 1.61 km
+**Duration**: 0:12:13
+**Pace**: 7:36/km
+**NGP medio**: 7:32/km
+**IF**: 0.84
+**TSS**: 14
+**RPE**: 1/10
+**sRPE**: 12
+**Sensazione**: Molto forte (100/100)
+**Run time**: 0:12:05
+**Walk time**: 0:00:09
+**Elevation**: 2 m
+**Calories**: 115 kcal
+**Heart Rate**: 133 bpm (max: 145)
+**Power**: 240 W (NP: 243 W, 85% of threshold 285 W, P2 Easy) · 3.10 W/kg
+**Meteo**: 3°C (percepiti -1°C), rugiada 1°C, umidità 85% (stazione Roma Fiumicino, aria all'ombra)
+**Note**: Shakeout completato senza problemi. Consueta mobilità pre-running e stretching. Siamo pronti per Domenica. Almeno so di aver fatto i compiti a casa, poi succeda quel che succeda.
+
+#### Lap Details
+
+| Lap | Distance | Time    | Pace    | HR  | Power | Elevation |
+|-----|----------|---------|---------|-----|-------|-----------|
+| 1   | 0.30 km  | 0:02:28 | 8:14/km | 119 | 223 W | 0 m       |
+| 2   | 1.00 km  | 0:07:29 | 7:30/km | 135 | 245 W | 2 m       |
+| 3   | 0.30 km  | 0:02:13 | 7:22/km | 141 | 244 W | 0 m       |
+| 4   | 0.01 km  | 0:00:03 | 7:11/km | 140 | 243 W | 0 m       |
+
+---
 ### 2026-12-01 08:03:36 - S14 Light intervals
 
 **Type**: Run
@@ -59,21 +90,6 @@
 
 ---
 
-## Heart-Rate Zones
-
-- **Metodo**: Karvonen
-- **FC max**: 185 bpm
-- **FC riposo media**: 55.5 bpm
-- **Riserva cardiaca**: 129.5 bpm
-
-| Zona | % HRR | FC |
-| --- | ---: | ---: |
-| Zone 1 | 50-60% | 120-133 bpm |
-| Zone 2 | 60-75% | 133-153 bpm |
-| Zone 3 | 75-85% | 153-166 bpm |
-| Zone 4 | 85-93% | 166-176 bpm |
-| Zone 5 | 93-100% | 176-185 bpm |
-
 ## Coach Review
 
 ### 2026-12-01 · S14 Light intervals
@@ -83,3 +99,22 @@
 - **Athlete:** RPE 2, "Forte"; per la prima volta tutti i recuperi corricchiati (8:05-8:37/km), senza camminare. Fascia plantare a posto ai primi passi (2/12)
 - **Verdict:** come previsto, anzi un filo meglio: recuperi di corsa con la FC sotto soglia, un buon segno della base aerobica. I 200 un po' veloci: in scarico va bene, ma 5:10 resta il pavimento
 - **Next:** giovedì 3/12 shakeout come da piano (0.3 km + 1 km a ~7:45), venerdì e sabato riposo, domenica 6/12 Best Woman 10K con la strategia del 29/11. Riscaldamento 8:30-8:50 (10' di jog con FC sotto 140, 6' di mobilità dinamica, 3 allunghi da 80 m fino a ~6:10), in griglia alle 8:50 sempre in movimento; se la partenza slitta, 1-2' di jog ogni 5'
+
+### 2026-12-04 · Nota di recupero
+- **Notte 3→4/12 senza orologio**: senza la notte Garmin prende il minimo del giorno. Al sync era 75 bpm, poi sceso a 59 (dato Garmin riferito dall'atleta) man mano che la giornata andava avanti.
+- È un minimo diurno, non una FC a riposo notturna: non confrontabile con la media (54.4) e escluso dal calcolo. Nessun segnale.
+
+## Heart-Rate Zones
+
+- **Metodo**: Karvonen
+- **FC max**: 185 bpm
+- **FC riposo media**: 54.4 bpm
+- **Riserva cardiaca**: 130.6 bpm
+
+| Zona | % HRR | FC |
+| --- | ---: | ---: |
+| Zone 1 | 50-60% | 120-133 bpm |
+| Zone 2 | 60-75% | 133-152 bpm |
+| Zone 3 | 75-85% | 152-165 bpm |
+| Zone 4 | 85-93% | 165-176 bpm |
+| Zone 5 | 93-100% | 176-185 bpm |

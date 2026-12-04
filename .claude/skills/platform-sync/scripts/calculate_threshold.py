@@ -51,7 +51,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from calculate_capacity_score import BLOCK_PACE_LIMIT_SEC_KM, longest_block, smooth_speed  # noqa: E402
+from calculate_capacity_score import BLOCK_PACE_LIMIT_SEC_KM, find_blocks, smooth_speed  # noqa: E402
 from calculate_decoupling import find_activity, is_race, login, markdown_table  # noqa: E402
 from calculate_endurance_score import DEFAULT_LOGS_DIR, pace_str, parse_logged_runs  # noqa: E402
 from calculate_vo2max import ZONES_CONFIG, extract_samples, rolling_mean  # noqa: E402
@@ -117,8 +117,8 @@ def tempo_estimate(samples: list[tuple[float, float, float]], hr_thr: float, hr_
     if len(speeds) < MIN_SAMPLES:
         return None
 
-    block = longest_block(samples, smooth_speed(samples))
-    block_minutes = 0 if block is None else (samples[block[1]][0] - samples[block[0]][0]) / 60
+    blocks = find_blocks(samples, smooth_speed(samples))
+    block_minutes = max(((samples[end][0] - samples[start][0]) / 60 for start, end in blocks), default=0)
     return {
         "source": "Tempo continuo" if block_minutes >= CONTINUOUS_BLOCK_MINUTES else "Tempo a ripetute",
         "minutes": len(speeds) / 60,

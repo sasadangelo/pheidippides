@@ -36,3 +36,9 @@ CS esteso ai cruise intervals (`calculate_capacity_score.py`, risultati in `runn
 
 ### Quando si usa
 Nella pianificazione del prossimo macrociclo, dopo la 10K del 6/12.
+
+## Tema: raffreddore leggero prima della 10K (4/12)
+
+- **Cosa**: naso che cola leggermente dal 3/12, dopo lo shakeout in una mattina fredda al parco. Niente febbre, niente sintomi sotto il collo. FC a riposo e HRV fino al 3/12 nella norma (HRV in salita); notte 3→4 senza orologio.
+- **Decisione**: si corre domenica, con il check della mattina. Non si corre con febbre, brividi, tosse di petto, dolori muscolari, stanchezza insolita o mal d'orecchio. Con naso peggiorato o FC notturna sopra 60-62 si corre il piano minimo (7:00 poi 6:30, FC max 163, niente accelerazione dal km 7). Sync prima di decidere, dormendo con l'orologio.
+- **Dopo**: la prima forza del 7/12 solo se nulla è sceso sotto il collo. Gli episodi alle vie aeree sono ricorrenti: annotare inizio, durata e se scendono sul petto.

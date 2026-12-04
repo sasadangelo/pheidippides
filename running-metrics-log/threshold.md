@@ -15,7 +15,7 @@ Passo di soglia: il passo sostenibile alla FC di soglia, oggi 165 bpm (`.claude/
 | 2026-09-04 | S1 Tempo 2x1500m | Tempo a ripetute | 6            | 6:22/km         | -                    | -    |
 | 2026-09-18 | S3 Tempo 3x700m  | Tempo a ripetute | 6            | 6:23/km         | -                    | -    |
 | 2026-10-02 | S5 Tempo 3x800m  | Tempo a ripetute | 8            | 6:11/km         | -                    | -    |
-| 2026-10-09 | S6 Tempo 2x1200m | Tempo a ripetute | 9            | 6:21/km         | -                    | -    |
+| 2026-10-09 | S6 Tempo 2x1200m | Tempo a ripetute | 9            | 6:20/km         | -                    | -    |
 | 2026-10-16 | S7 Tempo 2x1500m | Tempo a ripetute | 15           | 6:15/km         | -                    | -    |
 | 2026-10-29 | S9 Tempo 2000m   | Tempo continuo   | 11           | 6:15/km         | -                    | -    |
 | 2026-11-08 | Rome 5k          | Gara             | 33           | 6:18/km         | 168 bpm              | 29.1 |
