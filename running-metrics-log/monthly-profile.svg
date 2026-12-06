@@ -14,47 +14,52 @@
 <polygon points="300.0,57.0 445.0,117.0 505.0,262.0 445.0,407.0 300.0,467.0 155.0,407.0 95.0,262.0 155.0,117.0" fill="none" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7" stroke-dasharray="3,3"/>
 <text x="381.5" y="70.6" style="fill:var(--text-muted, #77766f)" font-size="10">200</text>
 <line x1="300" y1="262" x2="300.0" y2="57.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="300.0" y="61.0" text-anchor="middle" style="fill:var(--text-secondary, #52514e)" font-size="12">ES</text>
+<text x="300.0" y="42.5" text-anchor="middle" style="fill:var(--text-secondary, #52514e)" font-size="12">ES</text>
 <line x1="300" y1="262" x2="445.0" y2="117.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="445.0" y="121.0" text-anchor="start" style="fill:var(--text-muted, #77766f)" font-size="12">CS (n/d)</text>
+<text x="458.0" y="108.0" text-anchor="start" style="fill:var(--text-secondary, #52514e)" font-size="12">CS</text>
 <line x1="300" y1="262" x2="505.0" y2="262.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="505.0" y="266.0" text-anchor="start" style="fill:var(--text-secondary, #52514e)" font-size="12">Soglia</text>
+<text x="523.5" y="266.0" text-anchor="start" style="fill:var(--text-secondary, #52514e)" font-size="12">Soglia</text>
 <line x1="300" y1="262" x2="445.0" y2="407.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="445.0" y="411.0" text-anchor="start" style="fill:var(--text-secondary, #52514e)" font-size="12">VO2max</text>
+<text x="458.0" y="424.0" text-anchor="start" style="fill:var(--text-secondary, #52514e)" font-size="12">VO2max</text>
 <line x1="300" y1="262" x2="300.0" y2="467.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="300.0" y="471.0" text-anchor="middle" style="fill:var(--text-secondary, #52514e)" font-size="12">EF</text>
+<text x="300.0" y="489.5" text-anchor="middle" style="fill:var(--text-secondary, #52514e)" font-size="12">EF</text>
 <line x1="300" y1="262" x2="155.0" y2="407.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="155.0" y="411.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">M</text>
+<text x="142.0" y="424.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">M</text>
 <line x1="300" y1="262" x2="95.0" y2="262.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="95.0" y="266.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">FS</text>
+<text x="76.5" y="266.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">FS</text>
 <line x1="300" y1="262" x2="155.0" y2="117.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
-<text x="155.0" y="121.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">MCS</text>
-<polygon points="300.0,227.8 334.2,262.0 324.2,286.2 300.0,296.2 275.8,286.2" style="fill:var(--s3, #1baf7a);stroke:var(--s3, #1baf7a)" fill-opacity="0.12" stroke-width="2"/>
-<circle cx="300.0" cy="227.8" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Settembre 2026 · ES: 7.0 (indice 100)</title></circle>
-<circle cx="334.2" cy="262.0" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Settembre 2026 · Soglia: 6:22/km (indice 100)</title></circle>
-<circle cx="324.2" cy="286.2" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Settembre 2026 · VO2max: 40.1 (indice 100)</title></circle>
-<circle cx="300.0" cy="296.2" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Settembre 2026 · EF: 0.915 (indice 100)</title></circle>
-<circle cx="275.8" cy="286.2" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Settembre 2026 · M: 0.918 (indice 100)</title></circle>
-<polygon points="300.0,154.6 337.6,262.0 326.3,288.3 300.0,295.5 275.1,286.9 265.8,262.0 275.8,237.8" style="fill:var(--s2, #eb6834);stroke:var(--s2, #eb6834)" fill-opacity="0.12" stroke-width="2"/>
-<circle cx="300.0" cy="154.6" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · ES: 10.0 (indice 143)</title></circle>
-<circle cx="337.6" cy="262.0" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · Soglia: 6:15/km (indice 102)</title></circle>
-<circle cx="326.3" cy="288.3" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · VO2max: 40.8 (indice 102)</title></circle>
-<circle cx="300.0" cy="295.5" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · EF: 0.912 (indice 100)</title></circle>
-<circle cx="275.1" cy="286.9" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · M: 0.924 (indice 101)</title></circle>
-<circle cx="265.8" cy="262.0" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · FS: 58 (indice 100)</title></circle>
-<circle cx="275.8" cy="237.8" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · MCS: 76 (indice 100)</title></circle>
-<polygon points="300.0,66.8 335.7,262.0 327.2,289.2 300.0,297.6 274.5,287.5 192.2,262.0 261.5,223.5" style="fill:var(--s1, #2a78d6);stroke:var(--s1, #2a78d6)" fill-opacity="0.12" stroke-width="2"/>
-<circle cx="300.0" cy="66.8" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · ES: 13.6 (indice 194)</title></circle>
-<circle cx="335.7" cy="262.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · Soglia: 6:19/km (indice 101)</title></circle>
-<circle cx="327.2" cy="289.2" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · VO2max: 41.1 (indice 102)</title></circle>
-<circle cx="300.0" cy="297.6" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · EF: 0.923 (indice 101)</title></circle>
-<circle cx="274.5" cy="287.5" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · M: 0.928 (indice 101)</title></circle>
-<circle cx="192.2" cy="262.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · FS: 83 (indice 143)</title></circle>
-<circle cx="261.5" cy="223.5" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · MCS: 85 (indice 112)</title></circle>
+<text x="142.0" y="108.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">MCS</text>
+<polygon points="300.0,154.6 300.0,262.0 337.6,262.0 326.3,288.3 300.0,295.5 275.1,286.9 265.8,262.0 275.8,237.8" style="fill:var(--s3, #1baf7a);stroke:var(--s3, #1baf7a)" fill-opacity="0.12" stroke-width="2"/>
+<circle cx="300.0" cy="154.6" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · ES: 10.0 (indice 143)</title></circle>
+<circle cx="337.6" cy="262.0" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · Soglia: 6:15/km (indice 102)</title></circle>
+<circle cx="326.3" cy="288.3" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · VO2max: 40.8 (indice 102)</title></circle>
+<circle cx="300.0" cy="295.5" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · EF: 0.912 (indice 100)</title></circle>
+<circle cx="275.1" cy="286.9" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · M: 0.924 (indice 101)</title></circle>
+<circle cx="265.8" cy="262.0" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · FS: 58 (indice 100)</title></circle>
+<circle cx="275.8" cy="237.8" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · MCS: 76 (indice 100)</title></circle>
+<polygon points="300.0,66.8 324.2,237.8 335.7,262.0 327.2,289.2 300.0,297.6 274.5,287.5 192.2,262.0 261.5,223.5" style="fill:var(--s2, #eb6834);stroke:var(--s2, #eb6834)" fill-opacity="0.12" stroke-width="2"/>
+<circle cx="300.0" cy="66.8" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · ES: 13.6 (indice 194)</title></circle>
+<circle cx="324.2" cy="237.8" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · CS: 19.0 (indice 100)</title></circle>
+<circle cx="335.7" cy="262.0" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · Soglia: 6:19/km (indice 101)</title></circle>
+<circle cx="327.2" cy="289.2" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · VO2max: 41.1 (indice 102)</title></circle>
+<circle cx="300.0" cy="297.6" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · EF: 0.923 (indice 101)</title></circle>
+<circle cx="274.5" cy="287.5" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · M: 0.928 (indice 101)</title></circle>
+<circle cx="192.2" cy="262.0" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · FS: 83 (indice 143)</title></circle>
+<circle cx="261.5" cy="223.5" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · MCS: 85 (indice 112)</title></circle>
+<polygon points="300.0,66.8 445.0,117.0 338.5,262.0 326.9,288.9 300.0,297.6 274.5,287.5 192.2,262.0 261.5,223.5" style="fill:var(--s1, #2a78d6);stroke:var(--s1, #2a78d6)" fill-opacity="0.08" stroke-width="2.5" stroke-dasharray="7,4"/>
+<circle cx="300.0" cy="66.8" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · ES: n/d, ultimo valore noto di novembre (indice 194)</title></circle>
+<circle cx="300.0" cy="297.6" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · EF: n/d, ultimo valore noto di novembre (indice 101)</title></circle>
+<circle cx="274.5" cy="287.5" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · M: n/d, ultimo valore noto di novembre (indice 101)</title></circle>
+<circle cx="192.2" cy="262.0" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · FS: n/d, ultimo valore noto di novembre (indice 143)</title></circle>
+<circle cx="261.5" cy="223.5" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · MCS: n/d, ultimo valore noto di novembre (indice 112)</title></circle>
+<circle cx="445.0" cy="117.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · CS: 64.3 (indice 338)</title></circle>
+<text x="453.0" y="135.0" text-anchor="start" style="fill:var(--s1, #2a78d6)" font-size="11" font-weight="600">338 ↗</text>
+<circle cx="338.5" cy="262.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · Soglia: 6:13/km (indice 103)</title></circle>
+<circle cx="326.9" cy="288.9" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · VO2max: 41.0 (indice 102)</title></circle>
 <rect x="20" y="544" width="14" height="10" style="fill:var(--s3, #1baf7a)" rx="2"/>
-<text x="39" y="553" style="fill:var(--text-secondary, #52514e)" font-size="12">Settembre 2026</text>
+<text x="39" y="553" style="fill:var(--text-secondary, #52514e)" font-size="12">Ottobre 2026</text>
 <rect x="210" y="544" width="14" height="10" style="fill:var(--s2, #eb6834)" rx="2"/>
-<text x="229" y="553" style="fill:var(--text-secondary, #52514e)" font-size="12">Ottobre 2026</text>
+<text x="229" y="553" style="fill:var(--text-secondary, #52514e)" font-size="12">Novembre 2026</text>
 <rect x="400" y="544" width="14" height="10" style="fill:var(--s1, #2a78d6)" rx="2"/>
-<text x="419" y="553" style="fill:var(--text-secondary, #52514e)" font-size="12">Novembre 2026</text>
+<text x="419" y="553" style="fill:var(--text-secondary, #52514e)" font-size="12">Dicembre 2026 (in corso)</text>
 </svg>

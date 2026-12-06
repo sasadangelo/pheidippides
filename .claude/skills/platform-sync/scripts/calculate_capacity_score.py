@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Compute the Capacity Score (CS) for every Tempo run, continuous or as cruise
-intervals, with at least MIN_BLOCK_MINUTES of threshold work.
+intervals, and for every race, with at least MIN_BLOCK_MINUTES of threshold work.
+
+Races are scored with the same formula but logged as source "Gara": race
+adrenaline (and, so far, wrist HR) make them a separate reference, compared
+only with other races, never with the Tempo trend (agreed with the athlete on
+2026-12-06).
 
 CS = (speed_m_s / HR) * effective_minutes * 100 * C * M_drift
 
@@ -47,7 +52,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from calculate_decoupling import extract_series, find_activity, login, markdown_table  # noqa: E402
+from calculate_decoupling import extract_series, find_activity, is_race, login, markdown_table  # noqa: E402
 from calculate_endurance_score import (  # noqa: E402
     DEFAULT_LOGS_DIR,
     annotate_week_logs,
@@ -224,11 +229,12 @@ def work_str(r: dict) -> str:
 
 
 def write_log(path: Path, results: list[dict]) -> None:
-    headers = ["Data", "Attivita", "Lavoro", "Minuti efficaci", "Passo blocco", "FC blocco", "C (in fascia)",
+    headers = ["Data", "Attivita", "Fonte", "Lavoro", "Minuti efficaci", "Passo blocco", "FC blocco", "C (in fascia)",
                "Decoupling", "M_drift", "Base", "CS", "Livello"]
     rows = [[
         r["date"].isoformat(),
         r["name"],
+        "Gara" if r.get("race") else "Tempo",
         work_str(r),
         f"{r['block_minutes']:.1f} min",
         pace_str(r["speed"]),
@@ -245,8 +251,9 @@ def write_log(path: Path, results: list[dict]) -> None:
     lines = [
         "# Capacity Score Log",
         "",
-        "Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise intervals): `CS = (velocita m/s / FC) x minuti efficaci x 100 x C x M_drift`.",
+        "Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise intervals), e delle gare: `CS = (velocita m/s / FC) x minuti efficaci x 100 x C x M_drift`.",
         "",
+        "- **Gare**: stessa formula, fonte \"Gara\". Adrenalina di gara e FC spesso dal polso: un CS di gara si confronta solo con altre gare, non con il trend dei Tempo (deciso con l'atleta il 6/12/2026).",
         f"- **Lavoro**: i tratti sotto {pace_str(1000 / BLOCK_PACE_LIMIT_SEC_KM)}; riscaldamento, recuperi e defaticamento esclusi. Un blocco continuo, oppure frazioni di almeno {MIN_REP_SECONDS // 60} minuti con recuperi di al massimo {MAX_RECOVERY_SECONDS // 60} minuti. Serve almeno {MIN_BLOCK_MINUTES} minuti di lavoro.",
         "- **Minuti efficaci**: continuo, la durata del blocco; a frazioni, lavoro x lavoro / (lavoro + recupero): i recuperi diluiscono il lavoro (convenzione N=1 del 2/12/2026).",
         f"- **Passo e FC**: medie di ogni blocco senza i suoi primi {LAG_SECONDS // 60} minuti, in cui la FC sta ancora salendo (dopo il riscaldamento o dopo il recupero): continuo e frazioni si leggono entrambi a regime.",
@@ -260,9 +267,9 @@ def write_log(path: Path, results: list[dict]) -> None:
         "",
         "Le durate indicative valgono per circa 1.6-2 punti di CS al minuto: chi e piu efficiente, cioe piu veloce a parita di FC, sale di livello con meno minuti.",
         "",
-        "## Tempo run",
+        "## Tempo run e gare",
         "",
-        *(markdown_table(headers, rows) if rows else [f"Nessun Tempo con almeno {MIN_BLOCK_MINUTES} minuti di lavoro a soglia finora."]),
+        *(markdown_table(headers, rows) if rows else [f"Nessun Tempo o gara con almeno {MIN_BLOCK_MINUTES} minuti di lavoro a soglia finora."]),
         "",
     ]
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -270,7 +277,7 @@ def write_log(path: Path, results: list[dict]) -> None:
 
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="Compute the Capacity Score of every Tempo run with a long enough continuous block")
+    parser = argparse.ArgumentParser(description="Compute the Capacity Score of every Tempo run and race with enough threshold work")
     parser.add_argument("--logs-dir", default=DEFAULT_LOGS_DIR)
     parser.add_argument("--output", default=DEFAULT_OUTPUT)
     return parser.parse_args()
@@ -287,7 +294,11 @@ def main() -> int:
         print("Set GARMIN_EMAIL and GARMIN_PASSWORD before running this script.", file=sys.stderr)
         return 1
 
-    tempos = [r for r in parse_logged_runs(args.logs_dir) if any(k in r["name"].lower() for k in ("tempo", "cruise"))]
+    tempos = []
+    for r in parse_logged_runs(args.logs_dir):
+        race = is_race(None, r["name"])
+        if race or any(k in r["name"].lower() for k in ("tempo", "cruise")):
+            tempos.append({**r, "race": race})
     token_dir = os.path.expanduser(os.getenv("GARMINTOKENS") or "~/.garmin-running-coach-tokens")
     client = login(email, password, token_dir)
 

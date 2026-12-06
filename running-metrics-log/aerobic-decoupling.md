@@ -18,3 +18,4 @@ Pace:HR decoupling puro (split a meta tempo, efficiency factor passo/FC in ciasc
 | 2026-11-22 | Resistenza aerobica | S12 Long run 7.5km             | 7.50 km  | 54.0 min | 7:08/km       | 151 bpm    | 7:18/km       | 150 bpm    | 1.5%       |
 | 2026-11-29 | Resistenza aerobica | Fiumicino - S13 Long run 8.5km | 8.51 km  | 59.0 min | 6:51/km       | 153 bpm    | 7:03/km       | 150 bpm    | 1.1%       |
 | 2026-11-29 | Resistenza aerobica | S13 Long run 8.5km             | 8.51 km  | 59.0 min | 6:51/km       | 153 bpm    | 7:03/km       | 150 bpm    | 1.1%       |
+| 2026-12-06 | Resistenza aerobica | Best Woman (Race)              | 10.04 km | 62.4 min | 6:13/km       | 165 bpm    | 6:15/km       | 169 bpm    | 2.6%       |

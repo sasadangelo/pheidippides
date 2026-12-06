@@ -64,6 +64,7 @@ METRICS = [
     ("fs", "FS", "Forza", "strength-log/strength-mobility.md", "FS", number, statistics.median, True, "{:.0f}"),
     ("mcs", "MCS", "Mobilita e controllo", "strength-log/strength-mobility.md", "MCS", number, statistics.median, True, "{:.0f}"),
 ]
+RADAR_MAX_INDEX = 200  # outer ring cap of the radar (see radar_svg)
 RADAR_KEYS = ["es", "cs", "thr", "vo2", "ef", "m", "fs", "mcs"]  # RES left out: it is EF x M
 
 
@@ -129,9 +130,12 @@ def radar_svg(months, table, today: date) -> str:
     size, cx, cy, r_max = 540, 300, 262, 205
     shown = months[-3:]
     # Index range on the radial axis: 80 at the centre, outer ring at least 140 and raised
-    # in steps of 20 to the highest index shown, so a metric that grows a lot (ES) isn't clipped.
+    # in steps of 20 to the highest index shown, so a metric that grows a lot (ES) isn't clipped,
+    # but never past RADAR_MAX_INDEX: one outlier (the CS of a 10K against a 5K, index 338)
+    # would squash every other metric into the centre. Points beyond it sit on the outer ring
+    # with their index written next to them.
     top = max((table[(k, m)][1] or 0) for k in RADAR_KEYS for m in shown)
-    lo, hi = 80, max(140, math.ceil(top / 20) * 20)
+    lo, hi = 80, min(RADAR_MAX_INDEX, max(140, math.ceil(top / 20) * 20))
     palette = ["var(--s3, #1baf7a)", "var(--s2, #eb6834)", "var(--s1, #2a78d6)"]
     colors = {m: c for m, c in zip(shown, palette[-len(shown):])}
     current = (today.year, today.month)
@@ -139,9 +143,10 @@ def radar_svg(months, table, today: date) -> str:
     n = len(RADAR_KEYS)
     labels = {m[0]: m[1] for m in METRICS}
 
-    def point(i, idx):
+    def point(i, idx, clip=True):
         a = -math.pi / 2 + 2 * math.pi * i / n  # i may be fractional (ring labels sit between axes)
-        r = r_max * (min(max(idx, lo), hi) - lo) / (hi - lo)
+        v = min(max(idx, lo), hi) if clip else idx
+        r = r_max * (v - lo) / (hi - lo)
         return cx + r * math.cos(a), cy + r * math.sin(a)
 
     out = [f'<svg viewBox="0 0 {size + 60} {size + 20}" style="max-width:760px;width:100%;height:auto" xmlns="http://www.w3.org/2000/svg" '
@@ -155,29 +160,49 @@ def radar_svg(months, table, today: date) -> str:
     for i, key in enumerate(RADAR_KEYS):
         x, y = point(i, hi)
         out.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" style="stroke:{grid}" stroke-width="0.7"/>')
-        lx, ly = point(i, hi + 13)
+        lx, ly = point(i, hi + (hi - lo) * 0.09, clip=False)  # outside the outer ring, clear of clipped points
         anchor = "middle" if abs(lx - cx) < 10 else ("start" if lx > cx else "end")
         has_data = any(table[(key, m)][1] is not None for m in shown)
         text = labels[key] if has_data else f"{labels[key]} (n/d)"
         color = text_col if has_data else muted
         out.append(f'<text x="{lx:.1f}" y="{ly + 4:.1f}" text-anchor="{anchor}" style="fill:{color}" font-size="12">{text}</text>')
+    def carried(key, m):
+        """Last index measured up to month m and the month it comes from, or (None, None)."""
+        for prev in reversed([x for x in months if x <= m]):
+            if table[(key, prev)][1] is not None:
+                return table[(key, prev)][1], prev
+        return None, None
+
     for m in shown:
-        pts = []
-        for i, key in enumerate(RADAR_KEYS):
-            _v, idx = table[(key, m)]
-            pts.append((i, idx))
-        valid = [(i, idx) for i, idx in pts if idx is not None]
+        # Every edge joins neighbouring axes: an axis with no measure this month keeps the last
+        # known value (hollow dot), so a spike such as CS rises from ES and falls to Soglia; an
+        # axis never measured sits at the centre. No chord ever skips an axis.
+        pts = [(i, *carried(key, m)) for i, key in enumerate(RADAR_KEYS)]
+        valid = [(i, idx) for i, idx, src in pts if src == m]
         if len(valid) >= 3:
-            poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in (point(i, idx) for i, idx in valid))
-            dash = ' stroke-dasharray="6,4"' if m == current else ""
-            fill_op = 0.05 if m == current else 0.12
-            out.append(f'<polygon points="{poly}" style="fill:{colors[m]};stroke:{colors[m]}" fill-opacity="{fill_op}" stroke-width="2"{dash}/>')
+            poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in (point(i, lo if idx is None else idx) for i, idx, _src in pts))
+            dash = ' stroke-dasharray="7,4"' if m == current else ""
+            fill_op = 0.08 if m == current else 0.12
+            width = 2.5 if m == current else 2
+            out.append(f'<polygon points="{poly}" style="fill:{colors[m]};stroke:{colors[m]}" fill-opacity="{fill_op}" stroke-width="{width}"{dash}/>')
+        for i, idx, src in pts:
+            if idx is None or src == m or len(valid) < 3:
+                continue
+            x, y = point(i, idx)
+            key = RADAR_KEYS[i]
+            out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.5" style="fill:{surface};stroke:{colors[m]}" stroke-width="2">'
+                       f'<title>{month_label(m, today)} · {labels[key]}: n/d, ultimo valore noto di {MONTHS_IT[src[1]].lower()} (indice {idx:.0f})</title></circle>')
         for i, idx in valid:
             x, y = point(i, idx)
             key = RADAR_KEYS[i]
             metric = next(mt for mt in METRICS if mt[0] == key)
             out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" style="fill:{colors[m]};stroke:{surface}" stroke-width="2">'
                        f'<title>{month_label(m, today)} · {labels[key]}: {fmt_value(metric, table[(key, m)][0])} (indice {idx:.0f})</title></circle>')
+            if idx > hi:
+                anchor = "start" if x >= cx else "end"
+                dx = 8 if x >= cx else -8
+                out.append(f'<text x="{x + dx:.1f}" y="{y + 18:.1f}" text-anchor="{anchor}" style="fill:{colors[m]}" '
+                           f'font-size="11" font-weight="600">{idx:.0f} ↗</text>')
     lx = 20
     for m in shown:
         out.append(f'<rect x="{lx}" y="{size + 4}" width="14" height="10" style="fill:{colors[m]}" rx="2"/>')
@@ -193,7 +218,7 @@ def write_markdown(path: Path, months, table, today: date) -> None:
         "# Profilo mensile del runner",
         "",
         "Valore del mese e, tra parentesi, indice con **100 = primo mese con dati** (per il passo di soglia l'indice e invertito: piu alto = piu veloce). "
-        "ES e CS: migliore del mese; VO2max: ultimo valore del mese (la stima e gia una media mobile); le altre metriche: mediana del mese. n/d = nessuna misura valida nel mese.",
+        "ES e CS: migliore del mese; VO2max: ultimo valore del mese (la stima e gia una media mobile); le altre metriche: mediana del mese. n/d = nessuna misura valida nel mese (nel radar resta l'ultimo valore noto, punto vuoto; mai misurato = centro).",
         "",
     ]
     rows = []
@@ -208,7 +233,7 @@ def write_markdown(path: Path, months, table, today: date) -> None:
         *markdown_table(head, rows),
         "",
         "Le metriche si muovono a velocita diverse: ES, EF e meccanica in settimane, soglia in 4-6 settimane, VO2max in mesi. "
-        "Il mese in corso e parziale. Il CS compare dal primo Tempo continuo di almeno 20' (S13). "
+        "Il mese in corso e parziale. Il CS e il migliore del mese tra Tempo (almeno 20' a soglia) e gare: un CS di gara si confronta solo con altre gare (capacity-score.md, colonna Fonte). "
         "Forza (FS) e Mobilita e controllo (MCS) vengono dal test mensile di strength-log/strength-mobility.md (primo test 24/10/2026).",
         "",
     ]

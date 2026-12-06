@@ -42,3 +42,17 @@ Nella pianificazione del prossimo macrociclo, dopo la 10K del 6/12.
 - **Cosa**: naso che cola leggermente dal 3/12, dopo lo shakeout in una mattina fredda al parco. Niente febbre, niente sintomi sotto il collo. FC a riposo e HRV fino al 3/12 nella norma (HRV in salita); notte 3→4 senza orologio.
 - **Decisione**: si corre domenica, con il check della mattina. Non si corre con febbre, brividi, tosse di petto, dolori muscolari, stanchezza insolita o mal d'orecchio. Con naso peggiorato o FC notturna sopra 60-62 si corre il piano minimo (7:00 poi 6:30, FC max 163, niente accelerazione dal km 7). Sync prima di decidere, dormendo con l'orologio.
 - **Dopo**: la prima forza del 7/12 solo se nulla è sceso sotto il collo. Gli episodi alle vie aeree sono ricorrenti: annotare inizio, durata e se scendono sul petto.
+
+## Check della mattina della gara (6/12)
+
+- **Dati**: FC a riposo 56 (fascia 52-57), HRV 44 (sotto la fascia 47-54, di poco), sonno 51. Il 5/12 l'atleta ha lavorato tutto il giorno per sostituire la serratura di un'inferriata, smontando e sollevando un'inferriata molto pesante: carico di forza non pianificato su braccia, spalle e schiena, che spiega HRV e sonno.
+- **Sintomi**: naso normale, niente sotto il collo; schiena e gambe normali.
+- **Decisione**: piano normale, con i controlli al km 5 (FC >165 → -5"/km) e al km 7 (6:15 solo con FC ≤165) presi alla lettera. Passaggio al piano minimo (7:00 poi 6:30, FC max 163) se nel riscaldamento schiena o gambe sono rigide.
+- **Meteo alle 9**: sereno, 7 °C (percepiti 4), vento 10 km/h; canottiera + maglietta tecnica, pantaloncini, guanti leggeri, vecchio strato fino al via.
+
+## Lezione dalla Best Woman 10K (6/12)
+
+- **Cosa**: strategia progressiva (km 1-2 a 6:50-7:00, soglia solo negli ultimi 3 km), scritta per evitare il crollo della Race for the Cure di maggio. L'atleta è partito a 5:55, si è assestato a 6:10-6:15 e ha corso **10 km in soglia in controllo** (6:13/km, decoupling 2.6%, RPE 4, chiacchierando), chiudendo in 1:02:24 contro un bersaglio di ~1:05.
+- **Lettura**: la soglia dell'atleta regge molto oltre i 3 km provati nel Tempo; il limite stimato dalla durata del lungo (7-8.5 km) era troppo prudente. Ma resta una scommessa vinta: la regola "dentro il lavoro provato" non cambia, cambia la stima di cosa il lavoro provato permette.
+- **Per le prossime gare**: (1) dare più peso ai Tempo lunghi e al decoupling che alla sola lunghezza del lungo; (2) la partenza "da lungo" a 6:50-7:00 non è realistica per l'atleta in griglia: meglio una partenza appena sotto soglia (~6:25) con i controlli FC; (3) la FC al polso nel km 1 al freddo legge bassa: i controlli del km 1 vanno su passo e potenza.
+

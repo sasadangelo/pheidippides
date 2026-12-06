@@ -16,6 +16,12 @@ I muscoli si contraggono usando una sola "moneta" energetica: l'**ATP**. Nel mus
 - L'aerobico **non** usa solo grassi: brucia **entrambi**. Più si va veloci, più usa carboidrati, anche restando sotto soglia. Al lento prevalgono i grassi, alla soglia ormai quasi solo carboidrati. I grassi invece si bruciano **solo** in modo aerobico.
 - Il **lattato** non è un rifiuto né la causa della fatica: è un carburante che il corpo riusa. La fatica dello sforzo intenso viene dall'acidità e da altri prodotti che si accumulano insieme a lui. Il lattato è un buon *indicatore* (per questo le soglie si misurano in mmol di lattato), non il colpevole.
 
+**Il lattato nel sangue misura l'accumulo, non la produzione.** Il lattato si produce sempre, anche a riposo e correndo piano. Ma viene smaltito di continuo, per due vie:
+- il **cuore** e le **fibre lente** lo prendono dal sangue e lo bruciano nei mitocondri come carburante (è lo *shuttle del lattato* descritto da Brooks);
+- il **fegato** lo ritrasforma in glucosio, che torna in circolo (il *ciclo di Cori*).
+
+Quello che si legge con un prelievo è quindi la **differenza** tra quanto se ne produce e quanto se ne smaltisce. A riposo il valore è intorno a 1 mmol/L e, correndo piano, non sale: la produzione aumenta, ma lo smaltimento le sta dietro. Accelerando si arriva a un punto in cui lo smaltimento non ce la fa più e il lattato comincia a salire senza fermarsi. Quel punto è la **soglia** (capitoli [05](05-ritmi-zone-sedute.md) e [14](14-corsa-soglia.md)). Allenarsi sposta la soglia in due modi: si produce meno lattato allo stesso ritmo e se ne smaltisce di più, perché ci sono più mitocondri e più capillari (vedi il capitolo [07](07-corsa-lenta.md)). *(consolidato)*
+
 ```
  contributo
     ▲
@@ -71,5 +77,6 @@ Il corpo immagazzina carboidrati (glicogeno) per circa **90 minuti** di corsa so
 ## Da approfondire
 - [ ] Il "crossover" grassi/carboidrati e il ritmo di massimo consumo di grassi (FatMax)
 - [ ] Rifornimenti in gara: quando servono (dalla mezza in su)
-- [ ] Il ruolo del lungo lento nell'insegnare al corpo a usare i grassi
+- [x] Il ruolo del lungo lento nell'insegnare al corpo a usare i grassi (capitolo [07](07-corsa-lenta.md), sezioni 1 e 2)
 - [ ] Pacing di gara: strategie per 5K, 10K, mezza
+- [ ] Verificare le fonti: Brooks (shuttle del lattato), il ciclo di Cori, il lattato a riposo intorno a 1 mmol/L

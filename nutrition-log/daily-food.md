@@ -2,6 +2,13 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
+## 2026-12-06 — in corso (parziale, nessuno score) ~715 kcal finora | P 14 g, C 111 g, G 24 g | giorno di gara, baseline prima del deficit dal 2026-12-07
+
+- Colazione pre-gara: non riferita
+- Dopo la gara: 4 pizzette rosse piccole (~35-40 g l'una, assunte) + 1 crostatina piccola (~50 g, assunta) — ~610 kcal (P 13 g, C 84 g, G 24 g)
+- Più tardi: 1 banana — ~105 kcal (P 1 g, C 27 g, G 0 g)
+- Note: pranzo e cena da aggiungere; proteine molto basse finora; frutta presente (banana), nessuna verdura finora; Garmin Best Woman 10K 760 kcal (contesto, non sommato al target)
+
 ## 2026-12-04 — in corso (parziale, nessuno score) ~720 kcal finora | P 28 g, C 110 g, G 15 g | baseline prima del deficit dal 2026-12-07; gara 10K domenica 6/12
 
 - Colazione: solo caffè, senza zucchero (assunto) — trascurabile

@@ -1,7 +1,8 @@
 # Capacity Score Log
 
-Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise intervals): `CS = (velocita m/s / FC) x minuti efficaci x 100 x C x M_drift`.
+Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise intervals), e delle gare: `CS = (velocita m/s / FC) x minuti efficaci x 100 x C x M_drift`.
 
+- **Gare**: stessa formula, fonte "Gara". Adrenalina di gara e FC spesso dal polso: un CS di gara si confronta solo con altre gare, non con il trend dei Tempo (deciso con l'atleta il 6/12/2026).
 - **Lavoro**: i tratti sotto 6:40/km; riscaldamento, recuperi e defaticamento esclusi. Un blocco continuo, oppure frazioni di almeno 5 minuti con recuperi di al massimo 3 minuti. Serve almeno 20 minuti di lavoro.
 - **Minuti efficaci**: continuo, la durata del blocco; a frazioni, lavoro x lavoro / (lavoro + recupero): i recuperi diluiscono il lavoro (convenzione N=1 del 2/12/2026).
 - **Passo e FC**: medie di ogni blocco senza i suoi primi 2 minuti, in cui la FC sta ancora salendo (dopo il riscaldamento o dopo il recupero): continuo e frazioni si leggono entrambi a regime.
@@ -22,6 +23,9 @@ Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise interval
 
 Le durate indicative valgono per circa 1.6-2 punti di CS al minuto: chi e piu efficiente, cioe piu veloce a parita di FC, sale di livello con meno minuti.
 
-## Tempo run
+## Tempo run e gare
 
-Nessun Tempo con almeno 20 minuti di lavoro a soglia finora.
+| Data       | Attivita          | Fonte | Lavoro                          | Minuti efficaci | Passo blocco | FC blocco | C (in fascia) | Decoupling | M_drift | Base | CS   | Livello         |
+| ---------- | ----------------- | ----- | ------------------------------- | --------------- | ------------ | --------- | ------------- | ---------- | ------- | ---- | ---- | --------------- |
+| 2026-11-08 | Rome 5k           | Gara  | 3 frazioni, 22.4 min (rec. 3.2) | 19.6 min        | 6:10/km      | 168 bpm   | 60%           | 1.3%       | 1.00    | 31.6 | 19.0 | Soglia iniziale |
+| 2026-12-06 | Best Woman (Race) | Gara  | 2 frazioni, 61.6 min (rec. 0.6) | 61.0 min        | 6:13/km      | 166 bpm   | 65%           | 2.9%       | 1.00    | 98.4 | 64.3 | Soglia avanzata |

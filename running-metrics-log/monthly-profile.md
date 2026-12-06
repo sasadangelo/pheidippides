@@ -1,17 +1,17 @@
 # Profilo mensile del runner
 
-Valore del mese e, tra parentesi, indice con **100 = primo mese con dati** (per il passo di soglia l'indice e invertito: piu alto = piu veloce). ES e CS: migliore del mese; VO2max: ultimo valore del mese (la stima e gia una media mobile); le altre metriche: mediana del mese. n/d = nessuna misura valida nel mese.
+Valore del mese e, tra parentesi, indice con **100 = primo mese con dati** (per il passo di soglia l'indice e invertito: piu alto = piu veloce). ES e CS: migliore del mese; VO2max: ultimo valore del mese (la stima e gia una media mobile); le altre metriche: mediana del mese. n/d = nessuna misura valida nel mese (nel radar resta l'ultimo valore noto, punto vuoto; mai misurato = centro).
 
-| Qualita              | Metrica | Settembre 2026 | Ottobre 2026  | Novembre 2026 |
-| -------------------- | ------- | -------------- | ------------- | ------------- |
-| Resistenza aerobica  | ES      | 7.0 (100)      | 10.0 (143)    | 13.6 (194)    |
-| Capacita aerobica    | CS      | n/d            | n/d           | n/d           |
-| Potenza aerobica     | Soglia  | 6:22/km (100)  | 6:15/km (102) | 6:19/km (101) |
-| VO2max               | VO2max  | 40.1 (100)     | 40.8 (102)    | 41.1 (102)    |
-| Economia (cuore)     | EF      | 0.915 (100)    | 0.912 (100)   | 0.923 (101)   |
-| Economia (meccanica) | M       | 0.918 (100)    | 0.924 (101)   | 0.928 (101)   |
-| Economia (totale)    | RES     | 84.0 (100)     | 85.2 (101)    | 85.6 (102)    |
-| Forza                | FS      | n/d            | 58 (100)      | 83 (143)      |
-| Mobilita e controllo | MCS     | n/d            | 76 (100)      | 85 (112)      |
+| Qualita              | Metrica | Settembre 2026 | Ottobre 2026  | Novembre 2026 | Dicembre 2026 (in corso) |
+| -------------------- | ------- | -------------- | ------------- | ------------- | ------------------------ |
+| Resistenza aerobica  | ES      | 7.0 (100)      | 10.0 (143)    | 13.6 (194)    | n/d                      |
+| Capacita aerobica    | CS      | n/d            | n/d           | 19.0 (100)    | 64.3 (338)               |
+| Potenza aerobica     | Soglia  | 6:22/km (100)  | 6:15/km (102) | 6:19/km (101) | 6:13/km (103)            |
+| VO2max               | VO2max  | 40.1 (100)     | 40.8 (102)    | 41.1 (102)    | 41.0 (102)               |
+| Economia (cuore)     | EF      | 0.915 (100)    | 0.912 (100)   | 0.923 (101)   | n/d                      |
+| Economia (meccanica) | M       | 0.918 (100)    | 0.924 (101)   | 0.928 (101)   | n/d                      |
+| Economia (totale)    | RES     | 84.0 (100)     | 85.2 (101)    | 85.6 (102)    | n/d                      |
+| Forza                | FS      | n/d            | 58 (100)      | 83 (143)      | n/d                      |
+| Mobilita e controllo | MCS     | n/d            | 76 (100)      | 85 (112)      | n/d                      |
 
-Le metriche si muovono a velocita diverse: ES, EF e meccanica in settimane, soglia in 4-6 settimane, VO2max in mesi. Il mese in corso e parziale. Il CS compare dal primo Tempo continuo di almeno 20' (S13). Forza (FS) e Mobilita e controllo (MCS) vengono dal test mensile di strength-log/strength-mobility.md (primo test 24/10/2026).
+Le metriche si muovono a velocita diverse: ES, EF e meccanica in settimane, soglia in 4-6 settimane, VO2max in mesi. Il mese in corso e parziale. Il CS e il migliore del mese tra Tempo (almeno 20' a soglia) e gare: un CS di gara si confronta solo con altre gare (capacity-score.md, colonna Fonte). Forza (FS) e Mobilita e controllo (MCS) vengono dal test mensile di strength-log/strength-mobility.md (primo test 24/10/2026).

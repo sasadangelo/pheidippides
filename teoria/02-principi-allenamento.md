@@ -129,6 +129,13 @@ Lo stesso allenamento produce risposte diverse in persone diverse: genetica, et�
 
 Conseguenza pratica: **meglio poco ma con continuità** che tanto a periodi. Per mantenere la forma basta molto meno di quanto serve per costruirla (anche 1/3 del volume, se si mantiene un po' di intensità).
 
+**I primi giorni costano quasi zero, le settimane molto di più** *(consolidato)*. La perdita non è lineare. Nei primi **5 giorni** di stop non si perde praticamente nulla, e dopo **10-14 giorni** la perdita è ancora piccola. Da lì in poi accelera: nello studio di Coyle e colleghi (1984) su atleti di resistenza allenati il VO2max era sceso di circa il **7% a 3 settimane** e del **16% a 8 settimane**, e gli enzimi aerobici dei muscoli si erano più o meno dimezzati in poche settimane. Più lenta è invece la perdita dei **capillari** e di una parte degli adattamenti muscolari, che dopo mesi restano ancora sopra il livello di chi non si è mai allenato. In più, una forma persa si ricostruisce più in fretta di quanto ci sia voluto la prima volta. Per questo un giorno di riposo in più, o una settimana ferma per l'influenza, **non sono allenamento perso**: il riposo fa parte dell'allenamento. Bisogna preoccuparsi degli stop che durano settimane, non di quelli che durano giorni.
+
+### Quando ci si ferma per un infortunio
+Durante un infortunio il **cross-training** (bici, ellittica, nuoto, corsa in acqua) può tenere viva una parte della forma, ma vale il principio di [specificità](#2-specificità): si allena ciò che si usa. Nuotare con le sole braccia tiene allenato il cuore, ma lascia ferme gambe, tendini e ossa. Al rientro il limite sarà proprio lì, non nel cuore. Le attività più vicine alla corsa, come la corsa in acqua o l'ellittica, mantengono di più (*probabile*).
+
+C'è poi un rischio concreto: chi si è allenato forte durante lo stop **ha il fiato** e si sente in forma, così riprende a correre ai ritmi di prima e si fa male di nuovo. Il fiato torna prima dei tendini. Il rientro va quindi gestito come una ripresa graduale, qualunque sia stato il cross-training: volume ridotto, solo lento all'inizio, qualità solo dopo qualche settimana senza dolore. In questo caso le sensazioni ingannano, perché dicono "posso" prima che le strutture siano pronte (vedi anche [corsa lenta](07-corsa-lenta.md), sezione 2).
+
 ---
 
 ## 7. Variazione (e monotonia)
@@ -164,6 +171,27 @@ I miglioramenti di resistenza sono **cumulativi e lenti**: si costruiscono in me
 
 All'inizio si migliora in fretta; più ci si avvicina al proprio potenziale, più ogni miglioramento costa. Il primo anno può valere minuti sul 10K; dopo qualche anno, secondi. È normale, non è un fallimento: significa che si sta usando sempre meglio il proprio motore.
 
+```
+ forma
+    ▲                                    ____________ potenziale
+    │                         _____-----‾
+    │                ___---‾‾‾
+    │          __--‾‾
+    │      _-‾‾      ← i primi km a settimana valgono tantissimo,
+    │    _‾            gli ultimi molto meno
+    │  _‾
+    │ ‾
+    └──────────────────────────────────────────────▶ volume / anni di allenamento
+```
+
+**Raddoppiare non raddoppia** *(consolidato)*. La relazione tra quanto ci si allena e quanto si migliora è una curva che si appiattisce. I primi 30 km a settimana portano molto lontano chi parte da poco; passare a 60 aggiunge meno di quei primi 30, e passare a 120 aggiunge ancora meno. Vale per il volume, ma anche per l'intensità e per gli anni di allenamento. Un runner da 4 ore in maratona può arrivare a 3h50' con poco lavoro in più; a un atleta d'élite un solo minuto costa mesi di lavoro durissimo.
+
+**Il rischio non si appiattisce** *(probabile)*. Mentre il beneficio di ogni km in più diminuisce, il rischio di infortunio continua a crescere con il volume, e ancora di più con gli aumenti bruschi (vedi la [gradualità](#4-gradualità)). Oltre un certo punto il rapporto tra costo e beneficio peggiora da tutti e due i lati. Questo punto è diverso per ognuno e dipende da età, storia e tempo per recuperare: per questo non conviene inseguire il volume dei professionisti.
+
+**Il lato buono: chi ha perso forma la riprende in fretta** *(probabile)*. Chi è fuori forma si trova nella parte ripida della curva, dove poco lavoro rende molto. Dopo una o due settimane ferme per un'influenza o un infortunio **non serve recuperare con gli interessi**: basta riprendere con ragionevolezza, e la forma torna da sola (vedi la [reversibilità](#6-reversibilità)). Rientrare forte per "rimettersi in pari" aggiunge rischio proprio quando il corpo è meno pronto.
+
+> **Il mio caso.** Il VO2max stimato dal Garmin è ~41, il VDOT ~30 (capitolo [15](15-vdot.md)). Il motore c'è; economia di corsa e resistenza sono indietro, e lì sono ancora nella parte ripida della curva. Dal maggio 2026 il VDOT è passato da ~28 a ~30-31 con 3-4 uscite a settimana e volumi modesti. Più avanti ogni punto costerà di più: il confronto giusto è con me stesso, non con il 37 del 2017 (vedi il capitolo [15](15-vdot.md), sezione 5).
+
 ---
 
 ## Come si collegano
@@ -191,3 +219,5 @@ All'inizio si migliora in fretta; più ci si avvicina al proprio potenziale, pi�
 - [ ] Il recupero in pratica: sonno, alimentazione, recupero attivo
 - [ ] Scarico: meglio ridurre volume, intensità o entrambi? Di quanto?
 - [ ] Le fonti: Jakovlev, Selye, Banister, Daniels, Foster (bibliografia per la pubblicazione)
+- [ ] Verificare le fonti sul detraining: Coyle 1984 (VO2max -7% a 3 settimane, -16% a 8; enzimi), Mujika e Padilla 2000 (detraining breve e lungo), mantenimento dei capillari
+- [ ] Cross-training durante gli infortuni: quanto mantiene la corsa in acqua rispetto a bici ed ellittica

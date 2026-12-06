@@ -50,7 +50,7 @@ def classify(name: str) -> str:
     low = name.lower()
     if any(k in low for k in ("riscaldamento", "shakeout", "warm-up", "cool-down")):
         return "warmup"
-    if re.search(r"\b5k\b|\b10k\b|gara", low):
+    if re.search(r"\b5k\b|\b10k\b|gara|\brace\b", low):
         return "race"
     if "allungh" in low or "strides" in low:
         return "strides"

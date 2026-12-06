@@ -75,6 +75,22 @@ Per circa 10' si regge il 100% del VO2max, per 30' circa il 93%, per un'ora circ
 - usare il miglior tempo di anni fa;
 - trattare i ritmi come esatti al secondo: sono fasce, e caldo, sonno e fatica le spostano.
 
+**Senza tabelle: la "regola dei 6 secondi".** Daniels propone una scorciatoia che parte dal ritmo **attuale** sul miglio (circa i 1500 m), cioè il miglio che si correrebbe oggi e non il personale di anni fa:
+- **R** = ritmo del miglio;
+- **I** = R + 6-8" ogni 400 m;
+- **T** = I + 6-8" ogni 400 m;
+- **E** = ritmo del miglio + 2-3' per miglio (circa +75-110"/km).
+
+Confrontata con le tabelle dell'[appendice A](appendice-a-tabelle-vdot.md), i passi sono questi (per 400 m):
+
+| VDOT | R | I | T | I − R | T − I | E dalla regola | E dalla tabella |
+|---|---|---|---|---|---|---|---|
+| 50 | 1:28 | 1:34 | 1:42 | +6" | +8" | 4:55-5:32/km | 5:07-5:38/km |
+| 40 | 1:47 | 1:53 | 2:02 | +6" | +9" | 5:42-6:19/km | 6:07-6:44/km |
+| 30 | 2:16 | 2:22 | 2:34 | +6" | **+12"** | 6:55-7:32/km | **7:39-8:23/km** |
+
+La parte **da R a I regge a ogni livello**. Le altre due parti funzionano bene per chi è veloce, ma si allontanano dalle tabelle man mano che si è più lenti. A VDOT 30 la soglia uscirebbe di circa 15"/km troppo veloce, e il lento di quasi 1'/km. Il motivo è che le distanze tra un ritmo e l'altro crescono in secondi quando tutti i ritmi sono più lenti. La regola nasce da atleti veloci e va usata come promemoria, non come calcolo. Per chi è lento, e soprattutto per il lento, valgono le tabelle o la FC.
+
 ## 5. Cosa è successo a me
 
 | Quando | Gara | VDOT | Note |

@@ -29,6 +29,11 @@ Ci si guida invece con le **sensazioni**: imparare ad ascoltare il corpo e a cor
 
 La FC torna utile più avanti, quando la corsa continua è diventata normale e la FC a ritmo lento si è stabilizzata (vedi la [sezione 3](#3-cosa-è-successo-a-me)).
 
+### Il ritmo lento è una fascia, non un numero
+Il ritmo lento non è fisso: è una **fascia larga**, di circa 30-40"/km. Nei giorni in cui ci si sente bene, un passo un po' più svelto può risultare più comodo di uno trattenuto, e va bene così. Nei giorni no si va più piano di quanto dicono le tabelle, e va bene lo stesso. C'è un solo limite: anche nei giorni buoni si resta **sotto la soglia aerobica**. Il tetto lo danno la FC e il talk test, non il passo, altrimenti il lento scivola nel medio, la "zona grigia" (capitolo [05](05-ritmi-zone-sedute.md)).
+
+**Se la corsa si scompone, ci si ferma.** Nei giorni di vera stanchezza il gesto può peggiorare: appoggi pesanti, busto che crolla, passo trascinato. Mezz'ora di corsa lenta fatta così allena poco e carica male muscoli e tendini. Meglio accorciare, camminare o tornare a casa: un lento saltato non costa niente (vedi la [reversibilità](02-principi-allenamento.md#6-reversibilità)).
+
 ### Cosa conta alla fine di ogni seduta
 Due cose, e nessuna delle due è il passo:
 1. **La sensazione di aver potuto fare di più.** Se si finisce svuotati, la seduta era troppo dura.
@@ -56,12 +61,28 @@ Con 3 uscite valgono regole diverse:
 
 Esempio di progressione: 30-30-30 → 30-30-40 → 30-30-45 → 30-30-50 (lungo al 45%: si allungano le altre) → 35-35-50 → scarico 25-25-35.
 
+**Un lungo o due corse più corte?** Chi corre molto si chiede se sia meglio, per esempio, un lungo da 26 km o due uscite da 13 nello stesso giorno. Danno cose diverse:
+
+| | Una corsa lunga | Due corse più corte |
+|---|---|---|
+| **Pro** | il glicogeno cala e il corpo impara a usare di più i grassi; muscoli, tendini e testa si abituano a reggere a lungo; meno tempo perso (una doccia, un cambio, un viaggio) | si corre più freschi e con una meccanica migliore; nel mezzo si beve, si mangia e si recupera |
+| **Contro** | nel finale arrivano la fatica e una meccanica peggiore; più giorni per recuperare | manca lo stimolo "di durata" che serve per mezza e maratona |
+
+Le **doppie** hanno senso per chi corre 6 o più volte a settimana e ha bisogno di più volume senza allungare ogni uscita. Con 3-4 uscite il problema non si pone: il lungo resta una corsa sola, ed è proprio la seduta che dà lo stimolo di durata. Il resto della settimana si corre fresco già da solo.
+
+Una corsa lenta, infine, non è mai "troppo lenta" se il gesto resta buono. Per un amatore l'errore comune è l'opposto, cioè correre il lento troppo forte (vedi più sopra la fascia del lento).
+
 ## 2. Cosa dice la scienza
 
 - **Corsa e cammino alternati** (*consolidato nella pratica*): i programmi per principianti più usati, da *Couch to 5K* del servizio sanitario inglese al metodo di Jeff Galloway, partono proprio così. Il cammino abbassa il carico su muscoli e tendini senza interrompere lo stimolo aerobico. Quei programmi usano schemi fissi (es. 1' di corsa e 1' di cammino); che l'alternanza libera, guidata dalle sensazioni, faccia progredire più in fretta è un'osservazione dell'autore, non un risultato di studi.
 - **Il talk test** (*consolidato*): l'ultimo ritmo al quale si parla comodamente cade vicino alla prima soglia ventilatoria, cioè al tetto della corsa lenta (Foster e colleghi; revisione di Reed e Pipe, 2014). Funziona bene anche nei principianti e nei pazienti cardiopatici, per i quali è nato.
 - **La regola del 10%** (*discussa*): è un'indicazione di buon senso più che un risultato scientifico. In uno studio olandese sui principianti (Buist e colleghi, 2008) un programma che rispettava il 10% non ha avuto meno infortuni di uno più rapido. Uno studio danese su 874 principianti (Nielsen e colleghi, 2014) ha invece trovato più infortuni in chi aumentava il volume di **oltre il 30% in due settimane**. Il messaggio robusto è: **evitare i salti bruschi**, non il numero esatto.
 - **Il lungo al 25-30% e il tetto di 2h30'** (*pratica degli allenatori*): Daniels indica il lungo come il minore tra il 25-30% del volume settimanale e 150 minuti; molti piani per amatori fissano anche un tetto in km intorno ai 29-32 km. Oltre le 2-3 ore aumentano danno muscolare e tempi di recupero, mentre il guadagno aerobico in più è piccolo. È una regola pensata per atleti con molte uscite; per chi corre 3 volte a settimana non ci sono studi specifici.
+- **La corsa lenta allena il cuore** (*consolidato*): con l'allenamento aerobico il ventricolo sinistro diventa più grande e si riempie meglio. Così a ogni battito il cuore pompa più sangue (la **gittata sistolica**), e per mandare la stessa quantità di sangue ai muscoli gli bastano meno battiti. Per questo, con il tempo, scendono la FC a riposo e la FC allo stesso ritmo. Lo stimolo non richiede ritmi veloci, perché la gittata sale in fretta all'inizio dello sforzo: nelle persone non allenate arriva al massimo già intorno al 40-60% del VO2max, cioè proprio nella zona della corsa lenta, e oltre quel punto il cuore aumenta soprattutto i battiti. Negli atleti allenati invece la gittata può continuare a salire fino a sforzi alti (Gledhill e colleghi, 1994; *discusso*). Il messaggio robusto è che **un'ora di corsa lenta è un'ora di lavoro vero per il cuore**, anche se le gambe non lo sentono.
+- **Nei muscoli crescono mitocondri e capillari** (*consolidato*): i mitocondri sono le centrali che trasformano grassi e carboidrati in energia con l'ossigeno (vedi il capitolo [03](03-energia-partire-piano.md)). Con l'allenamento aumentano di numero e di dimensione, crescono gli enzimi aerobici e aumentano i capillari intorno alle fibre, quindi l'ossigeno arriva più vicino a dove serve. Il muscolo impara anche a usare di più i grassi, e così risparmia il glicogeno. La corsa lenta produce questi adattamenti soprattutto nelle **fibre lente**, che sono quelle che lavorano a quei ritmi.
+- **Il volume conta molto, ma l'intensità stimola** (*probabile*): un tempo si pensava che questi adattamenti dipendessero quasi solo dal tempo passato a correre. Oggi il quadro è più sfumato. Il **volume** pesa molto sull'aumento della quantità di mitocondri, mentre l'**intensità** è un segnale molto forte per avviarne la produzione e ne migliora la qualità. Gli sforzi intensi reclutano anche le fibre veloci, che la corsa lenta lascia quasi a riposo (revisioni di MacInnis e Gibala, 2017; Bishop e colleghi, 2019). Per un amatore la conseguenza pratica non cambia: la corsa lenta è il modo più sostenibile di accumulare volume, perché si recupera in fretta e si rischia poco. Una piccola parte di lavoro intenso aggiunge ciò che il lento da solo non dà. È la logica della distribuzione dell'intensità (80/20 e varianti), uno dei temi ancora aperti del capitolo [05](05-ritmi-zone-sedute.md).
+- **La cadenza a 180 non è una regola** (*consolidato*): il numero viene da un'osservazione di Daniels sui runner d'élite alle Olimpiadi del 1984, che correvano quasi tutti sopra i 180 passi al minuto, ma a ritmi di gara. La cadenza cresce con la velocità e cambia con l'altezza e la lunghezza delle gambe: un runner alto che corre piano può avere 160 e stare benissimo. In più chi corre da tempo tende a scegliere da solo una cadenza **vicina alla più economica**, e forzarla a un numero fisso di solito peggiora l'economia invece di migliorarla (*probabile*). L'unica eccezione con buone prove è un'altra: aumentare la propria cadenza del **5-10%**, cioè con passi un po' più corti, riduce il carico su ginocchio e anca (Heiderscheit e colleghi, 2011). Per questo si usa con chi ha dolori o con chi atterra con il piede molto avanti rispetto al corpo, come correzione mirata, non come obiettivo per tutti. Il tema dell'economia di corsa è aperto nel capitolo [05](05-ritmi-zone-sedute.md).
+- **Il lungo insegna a usare i grassi** (*probabile*): quando il glicogeno cala, il muscolo si affida di più ai grassi, e la ripetizione di questo stimolo aumenta gli enzimi e i trasportatori che li bruciano. Gli studi sull'allenamento "con poco glicogeno" (*train low*) mostrano adattamenti molecolari chiari, ma un vantaggio di prestazione meno costante (revisione di Impey e colleghi, 2018). Il lungo produce questo stimolo in modo naturale, senza bisogno di digiuni o protocolli particolari.
 - **Tendini e ossa si adattano più lentamente** (*consolidato*): il sistema cardiovascolare migliora in poche settimane, i tendini in mesi. Per questo il principiante si sente pronto a fare di più prima che lo siano le sue strutture, e il recupero tra le uscite conta più delle sensazioni.
 
 ## 3. Cosa è successo a me
@@ -104,7 +125,7 @@ Già dalle prime uscite conviene prendere due abitudini che costano pochi minuti
 Arrivati a 30' di corsa continua, il primo assaggio di velocità sono gli **allunghi**, alla fine di una corsa lenta: costano quasi niente e preparano il corpo alla prima seduta di qualità, il Tempo. Sono l'argomento del capitolo [11](11-allunghi.md).
 
 ## Da approfondire
-- [ ] Verificare le fonti: Reed e Pipe 2014 (talk test), Buist 2008, Nielsen 2014, la regola del lungo nella *Daniels' Running Formula*, l'origine del tetto dei 29 km
+- [ ] Verificare le fonti: Reed e Pipe 2014 (talk test), Buist 2008, Nielsen 2014, la regola del lungo nella *Daniels' Running Formula*, l'origine del tetto dei 29 km, Gledhill 1994 (gittata negli allenati), MacInnis e Gibala 2017 e Bishop 2019 (volume e intensità nei mitocondri), Heiderscheit 2011 (cadenza +5-10%), l'osservazione di Daniels sulla cadenza ai Giochi del 1984, Impey 2018 (train low)
 - [ ] Quando si passa dal tempo ai km: un criterio pratico
 - [ ] Il talk test per chi corre da solo: frasi o conteggi da usare
 - [ ] Quando reintrodurre la FC: per esempio quando il lento a FC stabile dura 30 minuti senza deriva

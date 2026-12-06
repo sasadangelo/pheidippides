@@ -61,6 +61,8 @@ Nelle I il recupero è **volutamente incompleto**: si riparte con il consumo di 
 ### La regolarità
 - Frazioni **entro 2-3"** l'una dall'altra; l'ultima come la prima.
 - **Il primo 800 non va corso forte.** È l'errore più comune: si paga in tutte le frazioni successive.
+
+**Perché più veloce non serve.** Al ritmo I il consumo di ossigeno arriva al massimo, e più in alto non può andare. Se si corre più forte, la quota di energia in più viene dall'anaerobico: aumentano acidità e fatica, ma non lo stimolo sul VO2max. In compenso le frazioni successive calano. Un esempio con 5 x 5': se tutte sono al ritmo giusto, ognuna dà circa 3' al VO2max (i primi 2' servono per arrivarci), per un totale di ~15'. Se la prima è troppo veloce e le ultime, per la stanchezza, scendono sotto il ritmo, il totale può crollare a meno della metà. Le frazioni lente non danno per forza zero: sopra la soglia il consumo di ossigeno continua a salire piano anche a ritmo costante, e a volte arriva comunque al massimo. Ma ci arriva tardi e con più fatica. **Frazioni regolari valgono più di frazioni eroiche.**
 - Si interrompe una frazione se il passo scende sotto la fascia o la tecnica si scompone: le ultime "a fatica" allenano solo la fatica.
 
 ### Quanto volume
@@ -84,6 +86,8 @@ Daniels: ritmo I al massimo **~8% dei km settimanali** (e non oltre 10 km). Con 
 
 - **Le ripetute lunghe migliorano il VO2max** più della corsa continua (*consolidato*): Helgerud e colleghi (2007), 4 x 4' al 90-95% della FC max con 3' di recupero jog, +7% di VO2max in 8 settimane, contro aumenti minimi con lento o soglia allo stesso carico.
 - **Conta il tempo passato vicino al VO2max** (*probabile*, Billat): frazioni di 3-5' con recupero jog lo massimizzano; frazioni troppo brevi o recuperi troppo lunghi lo riducono.
+- **Al ritmo del VO2max si regge pochi minuti** (*probabile*): negli studi di Billat il tempo limite alla velocità del VO2max è in media di circa 6', ma varia molto da persona a persona (più o meno da 4 a 11'). Daniels parla di 10-12' in gara, una stima più generosa, che si riferisce a un ritmo di gara un po' più lento della velocità esatta del VO2max. In ogni caso è questo il motivo del tetto di ~5' per frazione: oltre si arriva troppo vicini al proprio limite, e una seduta di 4-5 frazioni non si regge.
+- **La FC delle I: 90-95% o 97-100%?** (*discusso*): il protocollo di Helgerud indica il 90-95% della FC max come valore da mantenere durante la frazione. Daniels indica il 97-100%, cioè il picco che si raggiunge verso la fine di una frazione lunga. Le due cifre misurano cose diverse e non si contraddicono. Di Daniels resta utile un argomento pratico: conviene puntare **appena sotto il massimo**, perché se si arriva al 100% non si sa più se si sta andando troppo forte (oltre la FC non sale). Con il cardio da polso, inoltre, i picchi sono il dato meno affidabile.
 - **Il rischio** (*probabile*): come le R, sono il lavoro con più infortuni muscolari e tendinei se fatte troppo forte, a freddo o stanchi; in più pesano sul recupero generale (HRV, sonno) più di ogni altra seduta.
 
 ## 5. Cosa è successo a me
@@ -115,6 +119,7 @@ Le ripetute lunghe sono arrivate tardi, in S12, mescolate alle 400: prima c'eran
 
 ## Da approfondire
 - [ ] Recupero jog contro camminato sulle 800: differenza di FC e di tempo al VO2max
+- [ ] Verificare le fonti: Billat sul tempo limite alla velocità del VO2max (media ~6', range 4-11'), la componente lenta del VO2 sopra soglia, la FC delle I in Daniels (97-100%) e in Helgerud 2007 (90-95%)
 - [x] Il 3 x 800 del 24/11: la terza frazione regge con 4' di recupero? (sì, ma a fatica e 1" fuori fascia, dopo una seconda troppo veloce: sezione 5)
 - [ ] Con il 3 x 800 regolare a ~4:40, il recupero da 3'30" tiene la FC in zona 2 senza far calare l'ultima?
 - [ ] Daniels: limiti di volume I per volumi settimanali bassi (verificare sul libro)
