@@ -42,7 +42,7 @@ def classify(name: str) -> str:
     """Session type as in progressi.html, but a shakeout is a planned session of its own."""
     return "shakeout" if "shakeout" in name.lower() else classify_progress(name)
 
-REPO_URL = "https://github.com/sasadangelo/running-coach-ai/blob/main/"
+REPO_URL = "https://github.com/sasadangelo/pheidippides/blob/main/"
 
 REVIEW_LABELS = {
     "Planned": "Piano",
@@ -548,22 +548,22 @@ def build() -> str:
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Periodo 1 · Autunno 2026</title>
+<title>Training Plan (Period 1)</title>
 <link rel="icon" href="icon.png">
 <style>{css}</style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a href="index.html">← Fidippide</a> · <a href="dashboard.html">Dashboard del piano</a> · <a href="progressi.html">Progressi</a>
-    <h1>Periodo 1 · Autunno 2026</h1>
-    <p class="sub">14 settimane: 10 verso la Roma 5K, 4 verso la Best Woman 10K. Per ogni settimana le sedute fatte, le note dell'atleta e il commento del coach.</p>
+    <a href="index.html">← Pheidippides</a> · <a href="dashboard.html">Dashboard dei risultati</a> · <a href="progressi.html">Progressi</a>
+    <h1>Training Plan (Period 1)</h1>
+    <p class="sub">Autunno 2026 · 14 settimane: 10 verso la Roma 5K, 4 verso la Best Woman 10K. Per ogni settimana le sedute fatte, le note dell'atleta e il commento del coach.</p>
     <nav class="weeks">{chips}</nav>
   </header>
   <div class="tiles">{tiles_html}</div>
   {render_chart(weeks, phases, current)}
 {body}
-  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da training-plan.md e training-log/week-*.md · <a href="dashboard.html">← Dashboard del piano</a></p>
+  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da training-plan.md e training-log/week-*.md · <a href="dashboard.html">← Dashboard dei risultati</a></p>
 </div>
 </body>
 </html>
@@ -681,7 +681,7 @@ def render_detail(act: Activity, week: Week, phase: str, prev: Activity | None, 
 <body>
 <div class="wrap">
   <header>
-    <a href="../piano-p1.html#s{week.number}">← Periodo 1, settimana S{week.number}</a> · <a href="../dashboard.html">Dashboard del piano</a> · <a href="../progressi.html">Progressi</a>
+    <a href="../piano-p1.html#s{week.number}">← Training Plan (Period 1), settimana S{week.number}</a> · <a href="../dashboard.html">Dashboard dei risultati</a> · <a href="../progressi.html">Progressi</a>
     <h1>{html.escape(act.name)}</h1>
     <p class="sub"><span class="chip">{label}</span>{when} · {html.escape(week_label)}</p>
   </header>

@@ -3,36 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fidippide – AI running coach inside Claude Code</title>
-  <meta name="description" content="Fidippide is a team of AI running coaches (training, health, sleep, nutrition) inside Claude Code: data from Garmin Connect, gradual plans, health first and performance second.">
+  <title>Pheidippides – AI running coach inside Claude Code</title>
+  <meta name="description" content="Pheidippides is a team of AI running coaches (training, health, sleep, nutrition) inside Claude Code: data from Garmin Connect, gradual plans, health first and performance second.">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
   <header>
-    <img src="icon.png" alt="Fidippide, AI running coach logo: a young Greek runner with a laurel wreath and winged sandals">
+    <img src="icon.png" alt="Pheidippides, AI running coach logo: a young Greek runner with a laurel wreath and winged sandals">
     <div>
-      <h1>Fidippide</h1>
+      <h1>Pheidippides</h1>
       <p>The AI running coach inside Claude Code.</p>
     </div>
   </header>
 
-  <nav class="cta">
-    <a href="dashboard.html">Plan dashboard →</a>
-    <a href="progressi.html">Progress by session type →</a>
-    <a href="piano-p1.html">Period 1 plan, week by week →</a>
-  </nav>
-
-  <p>Fidippide is a team of AI coaches that follows your running with one clear goal: <strong>better health</strong>. Races come after, as a bonus. It runs in <a href="https://code.claude.com">Claude Code</a>, reads your data from Garmin Connect and from your notes after every session, writes your training plans and sends them to your watch.</p>
+  <p>Pheidippides is a team of AI coaches that follows your running with one clear goal: <strong>better health</strong>. Races come after, as a bonus. It runs in <a href="https://code.claude.com">Claude Code</a>, reads your data from Garmin Connect and from your notes after every session, writes your training plans and sends them to your watch.</p>
 
   <blockquote><strong>Health first, performance second.</strong> When health and performance clash, health always wins.</blockquote>
 
-  <h2>Live dashboards</h2>
-  <p>The author's own training, updated after every sync: the <a href="dashboard.html">plan dashboard</a> (volume, sessions, paces, endurance, power, training load, injury risk) the <a href="progressi.html">progress by session type</a> (long runs, Tempo, intervals) and the <a href="piano-p1.html">Period 1 plan, week by week</a> (every planned and completed session, with the athlete's notes and the coach's feedback). The pages are in Italian.</p>
-
-  <h2>Why Fidippide</h2>
+  <h2>Why Pheidippides</h2>
   <p>In 490 BC Pheidippides (Fidippide in Italian) ran from Marathon to Athens to announce the victory, and according to legend he died as soon as he arrived. It is the myth behind the marathon, and also a reminder: his coach does the opposite. It builds the base patiently, increases <em>one thing at a time</em> and stops before the body has to ask, because the goal is to keep running for years.</p>
+
+  <h2>Live dashboards</h2>
+  <p class="legend">The author's own training, updated after every sync. The pages are in Italian.</p>
+  <div class="dash-cards">
+    <a class="dash-card" href="piano-p1.html">
+      <span class="dash-icon" aria-hidden="true">🗓️</span>
+      <span class="dash-kicker">Training Plan (Period 1)</span>
+      <span class="dash-title">Week by week</span>
+      <span class="dash-text">Every planned and completed session, with the athlete's notes and the coach's feedback.</span>
+      <span class="dash-button">Open the plan →</span>
+    </a>
+    <a class="dash-card" href="dashboard.html">
+      <span class="dash-icon" aria-hidden="true">📊</span>
+      <span class="dash-kicker">Training Plan (Period 1)</span>
+      <span class="dash-title">Results dashboard</span>
+      <span class="dash-text">What the plan produced: races, volume, paces, aerobic endurance, training load, injury risk and the monthly runner profile.</span>
+      <span class="dash-button">Open the dashboard →</span>
+    </a>
+  </div>
 
   <h2>The coaches</h2>
   <div class="table-wrap">
@@ -68,8 +78,8 @@
   <p>This is a personal project. The coaches are AI tools, not doctors: estimates and metrics have margins of error, and symptoms such as persistent pain, palpitations, dizziness or chest discomfort should always be checked by a professional.</p>
 
   <footer>
-    Fidippide is an open source project. ·
-    <a href="https://github.com/sasadangelo/running-coach-ai">Source code</a>
+    Pheidippides is an open source project. ·
+    <a href="https://github.com/sasadangelo/pheidippides">Source code</a>
   </footer>
 </main>
 </body>

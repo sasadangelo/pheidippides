@@ -1,10 +1,10 @@
-# Fidippide 🏃 — Il coach di corsa AI, dentro Claude Code
+# Pheidippides 🏃 — Il coach di corsa AI, dentro Claude Code
 
 <p align="center">
-  <img src="docs/icon.png" alt="Fidippide, AI running coach: un giovane corridore greco con la corona d'alloro, i sandali alati e una cuffia con microfono" width="280">
+  <img src="docs/icon.png" alt="Pheidippides, AI running coach: un giovane corridore greco con la corona d'alloro, i sandali alati e una cuffia con microfono" width="280">
 </p>
 
-Fidippide è una squadra di coach AI (corsa, salute, sonno, nutrizione, ORL) che mi accompagna negli allenamenti di corsa con un obiettivo preciso: **migliorare la mia salute**. Le gare vengono dopo, come soddisfazioni in più.
+Pheidippides è una squadra di coach AI (corsa, salute, sonno, nutrizione, ORL) che mi accompagna negli allenamenti di corsa con un obiettivo preciso: **migliorare la mia salute**. Le gare vengono dopo, come soddisfazioni in più.
 
 Il progetto gira su [Claude Code](https://claude.com/claude-code). Ogni coach è un agente con il suo ruolo e i suoi dati; i dati arrivano da Garmin Connect, da diari in markdown e dalle mie note dopo ogni seduta.
 
@@ -21,13 +21,13 @@ Il progetto gira su [Claude Code](https://claude.com/claude-code). Ogni coach è
   <a href="#gli-strumenti">Gli strumenti</a> ·
   <a href="#come-si-usa">Come si usa</a> ·
   <a href="#la-teoria">La teoria</a> ·
-  <a href="https://sasadangelo.github.io/running-coach-ai/">Sito</a>
+  <a href="https://sasadangelo.github.io/pheidippides/">Sito</a>
 </p>
 
 > **Prima la salute, poi la prestazione.** Quando salute e prestazione sono in conflitto, vince sempre la salute.
 
-### Perché Fidippide
-Nel 490 a.C. Fidippide corse da Maratona ad Atene per annunciare la vittoria, e secondo la leggenda morì appena arrivato. È il mito da cui nasce la maratona, e anche un promemoria: questo coach fa l'opposto. Costruisce la base con calma, cresce **una cosa alla volta** e si ferma prima che il corpo lo chieda, perché l'obiettivo è correre a lungo, per anni.
+### Perché Pheidippides
+Nel 490 a.C. Fidippide (Pheidippides in inglese) corse da Maratona ad Atene per annunciare la vittoria, e secondo la leggenda morì appena arrivato. È il mito da cui nasce la maratona, e anche un promemoria: questo coach fa l'opposto. Costruisce la base con calma, cresce **una cosa alla volta** e si ferma prima che il corpo lo chieda, perché l'obiettivo è correre a lungo, per anni.
 
 ## Da dove partire
 
@@ -35,7 +35,7 @@ Nel 490 a.C. Fidippide corse da Maratona ad Atene per annunciare la vittoria, e 
 |---|---|
 | 🏃 **Il piano attuale** | [training-plan.md](training-plan.md): Roma 5K (8 novembre 2026) + Best Woman 10K (6 dicembre 2026), 14 settimane |
 | 🎯 **Gli obiettivi a lungo termine** | [season-plan.md](season-plan.md): dal 5K sotto 30' alla mezza maratona, con probabilità stimate e tetti realistici |
-| 📊 **La dashboard** | [dashboard](https://sasadangelo.github.io/running-coach-ai/dashboard.html) e [progressi per tipo di seduta](https://sasadangelo.github.io/running-coach-ai/progressi.html), pubblicati sul sito ([sorgenti in docs/](docs/)): volume, sedute, ritmi, resistenza aerobica, profilo mensile, carico di allenamento |
+| 📊 **La dashboard** | [Training Plan (Period 1) · Dashboard](https://sasadangelo.github.io/pheidippides/dashboard.html), con dentro i [progressi per tipo di seduta](https://sasadangelo.github.io/pheidippides/progressi.html), e il [piano settimana per settimana](https://sasadangelo.github.io/pheidippides/piano-p1.html), pubblicati sul sito ([sorgenti in docs/](docs/)): volume, sedute, ritmi, resistenza aerobica, profilo mensile, carico di allenamento |
 | 📚 **Teoria e appunti** | [teoria/](teoria/README.md): quello che imparo, usando me stesso come cavia (esperimento N=1) |
 
 ## I coach
@@ -74,7 +74,7 @@ Le metriche si dividono in **decisionali** (FC, decoupling, fascia plantare, son
 ## Struttura del progetto
 
 ```
-running-coach-ai/               # Fidippide
+pheidippides/                   # il progetto
 ├── AGENTS.md                   # il running coach (agente principale); CLAUDE.md lo importa
 ├── athlete-profile.md          # il profilo dell'atleta
 ├── season-plan.md              # obiettivi, gare e macrocicli della stagione
