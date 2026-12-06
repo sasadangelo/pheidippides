@@ -13,7 +13,9 @@ Le medie settimanali e mensili considerano solo i giorni alimentari registrati. 
 | 2026-09-19 | 1.425 kcal | 1.820 kcal | 78/100        | 46 g     | 158 g       | 52 g   | nessun dato         | 73/100          | Stima provvisoria |
 | 2026-12-02 | 1.830 kcal | 1.970 kcal | 93/100        | 103 g    | 156 g       | 86 g   | nessun dato         | 80/100          | Stima provvisoria (baseline) |
 | 2026-12-03 | 1.520 kcal | 1.970 kcal | 77/100        | 96 g     | 106 g       | 79 g   | 115 kcal            | 70/100          | Stima provvisoria (baseline) |
-| 2026-12-04 | ~720 kcal (parziale) | 1.970 kcal | n.d. | 28 g | 110 g | 15 g | nessun dato | n.d. | In corso, esclusa dalle medie |
+| 2026-12-04 | 1.320 kcal | 1.970 kcal | 67/100        | 77 g     | 172 g       | 32 g   | nessun dato         | 66/100          | Stima provvisoria (baseline) |
+| 2026-12-05 | 1.335 kcal | 1.970 kcal | 68/100        | 86 g     | 79 g        | 75 g   | nessun dato         | 64/100          | Stima provvisoria (baseline) |
+| 2026-12-06 | ~1.720 kcal (fino alla merenda) | 1.970 kcal | n.d. | 58 g | 268 g | 46 g | 875 kcal (gara 760 + riscaldamento 115) | n.d. | In corso, esclusa dalle medie |
 
 Qualita alimentare del 2026-09-13: parziale; acqua riferita ma non misurata, nessuna frutta o verdura, un calice di vino e soluzione salina senza etichetta nutrizionale.
 Qualita alimentare del 2026-09-14: parziale; una porzione di verdura a pranzo, nessuna frutta, idratazione non misurata; grassi molto sopra target per mousse di salmone e gelato Magnum Almond.
@@ -27,7 +29,19 @@ Qualita alimentare del 2026-09-19: parziale; frutta presente (banana), nessuna v
 Qualita alimentare del 2026-12-02: parziale; verdura a pranzo (funghi e carote) e a cena (insalata con un filo d'olio assunto), nessuna frutta, idratazione non misurata, nessun alcol; kebab senza salse (confermato); colazione leggera (solo cappuccino), carboidrati bassi e grassi alti (cena: carne del kebab, semi di zucca, olio); nessun allenamento Garmin. Giornata baseline: il deficit parte il 2026-12-07, il target 1.970 kcal è solo di riferimento.
 
 Qualita alimentare del 2026-12-03: parziale; colazione post-shakeout pane bauletto con miele e grana, pranzo in mensa (hamburger, spezzatino al sugo, pizza margherita), cena frittata di uova e zucchine + insalata, pane non riferito; verdura a cena, nessuna frutta riferita, nessun alcol, idratazione non misurata; carboidrati bassi (106 g su 245) e grassi sopra target; Garmin S14 Shakeout 115 kcal. Subscore: proteine 82, carboidrati 43, grassi 64.
-2026-12-04: in corso — caffè a colazione, pranzo pasta e lenticchie (~720 kcal, P 28 C 110 G 15); cena da aggiungere, obiettivo ~300 g di carboidrati pre-gara; giorno di riposo pre-gara (10K domenica 6/12), raffreddore leggero; non incluso nelle medie.
+Qualita alimentare del 2026-12-04: parziale; colazione solo caffè, pranzo pasta e lenticchie, cena petto di pollo con cremina di amido, piselli e 2-3 fettine di pane, nessuno spuntino riferito; legumi e piselli, nessuna frutta, nessun alcol, idratazione non misurata; calorie sotto target e carboidrati 172 g contro i ~300 g pensati per il pre-gara; giorno di riposo pre-gara, raffreddore leggero. Subscore: proteine 66, carboidrati 70, grassi 55.
+Qualita alimentare del 2026-12-05: parziale; colazione solo caffè (riferito, senza zucchero assunto), pranzo pasta al pesto con pancetta + prosciutto e grana (~60 g, "forse"), cena saltimbocca con prosciutto e sottiletta, spuntini non riferiti; nessuna frutta né verdura, nessun alcol, idratazione non misurata; vigilia di gara con carboidrati bassi (79 g su 245) e grassi sopra target; lavoro fisico pesante (inferriata). Subscore: proteine 74, carboidrati 32, grassi 71.
+2026-12-06: in corso — giorno di gara (Best Woman 10K). Colazione pre-gara pane tostato e miele (~195 kcal, sotto i 350-450 kcal di `breakfast-ideas.md`), ristoro pizzette e crostatina, pranzo pasta al sugo + pollo + piselli, 2 banane; ~1.720 kcal fino alla merenda, carboidrati 268 g, proteine 58 g (metà del target); cena da aggiungere; non incluso nelle medie.
+
+## Prova di diario completo (dal 2026-12-07)
+
+Concordata il 2026-12-06 con l'atleta. Il diario registra in media ~1.450-1.500 kcal, ma il calo di peso da settembre (~0.2-0.25 kg/settimana) corrisponde a un introito di ~1.900-2.000 kcal: probabile sottostima (condimenti, pane, formaggi a occhio, assaggi, giorni non registrati).
+
+- Durata: 2-3 settimane, dal 2026-12-07 (fino al 2026-12-20 o al 2026-12-27)
+- Diario completo ogni giorno, weekend compresi: olio e condimenti, pane, formaggi e salumi, assaggi, spuntini, bevande
+- Peso: 2-3 pesate a settimana al mattino a digiuno; si usa solo la media settimanale
+- Vita: misura a fine dicembre in `measurements.md`
+- Esito: se l'introito registrato sale verso ~1.900-2.000 kcal, la sottostima è confermata e i target restano; se resta basso con peso stabile, si ricalibrano le stime (TDEE) in `nutrition-profile.json`
 
 ## Sintesi settimanale
 
@@ -57,15 +71,15 @@ Qualita alimentare del 2026-12-03: parziale; colazione post-shakeout pane baulet
 
 ### 2026-11-30 - 2026-12-06 (settimana in corso, baseline)
 
-- Giorni registrati: **2 completi (2/12, 3/12) + 1 in corso (4/12)** su 5 giorni trascorsi; medie sui 2 giorni completi
-- Media calorie alimentari: **1.675 kcal/giorno** su target di **1.970 kcal/giorno** (riferimento, valido dal 2026-12-07)
-- Scostamento medio: **-295 kcal/giorno**
-- Media nutrition score: **75/100**
-- Proteine medie: **100 g/giorno** su target di 117 g
-- Carboidrati medi: **131 g/giorno** su target di 245 g
-- Grassi medi: **83 g/giorno** su target di 58 g
-- Calorie Garmin registrate: **115 kcal** (S14 Shakeout, 3/12)
-- Valutazione: **parziale**, 2 giorni completi; settimana baseline prima del deficit. Pattern: carboidrati circa la metà del target, grassi sopra, proteine vicine al target
+- Giorni registrati: **4 completi (2/12, 3/12, 4/12, 5/12) + 1 in corso (6/12)** su 7 giorni; medie sui 4 giorni completi
+- Media calorie alimentari: **1.500 kcal/giorno** su target di **1.970 kcal/giorno** (riferimento, valido dal 2026-12-07)
+- Scostamento medio: **-470 kcal/giorno**
+- Media nutrition score: **70/100**
+- Proteine medie: **91 g/giorno** su target di 117 g
+- Carboidrati medi: **128 g/giorno** su target di 245 g
+- Grassi medi: **68 g/giorno** su target di 58 g
+- Calorie Garmin registrate: **990 kcal** (S14 Shakeout 115, 3/12; Best Woman 10K 760 + riscaldamento 115, 6/12)
+- Valutazione: **parziale**, 4 giorni completi; settimana baseline prima del deficit. Pattern: calorie sotto target, carboidrati circa la metà del target anche nei giorni pre-gara, grassi sopra, proteine sotto
 
 ## Sintesi mensile
 
@@ -80,13 +94,13 @@ Qualita alimentare del 2026-12-03: parziale; colazione post-shakeout pane baulet
 - Calorie Garmin registrate nei giorni alimentari disponibili: **667 kcal** (2026-09-13 e 2026-09-18)
 - Valutazione: **non rappresentativa del mese**, perche il diario copre solo 5 giorni; pattern ricorrente di proteine nettamente sotto target
 
-### Dicembre 2026, mese in corso al 2026-12-04
+### Dicembre 2026, mese in corso al 2026-12-06
 
-- Giorni registrati: **2 completi + 1 in corso** su 4 giorni trascorsi; medie sui 2 giorni completi
-- Media calorie alimentari: **1.675 kcal/giorno** su target di **1.970 kcal/giorno** (riferimento, valido dal 2026-12-07)
-- Media nutrition score: **75/100**
-- Proteine medie: **100 g/giorno** su target di 117 g
-- Carboidrati medi: **131 g/giorno** su target di 245 g
-- Grassi medi: **83 g/giorno** su target di 58 g
-- Calorie Garmin registrate nei giorni alimentari disponibili: **115 kcal** (2026-12-03)
-- Valutazione: **parziale e non rappresentativa**, 2 giorni baseline
+- Giorni registrati: **4 completi + 1 in corso** su 6 giorni trascorsi; medie sui 4 giorni completi
+- Media calorie alimentari: **1.500 kcal/giorno** su target di **1.970 kcal/giorno** (riferimento, valido dal 2026-12-07)
+- Media nutrition score: **70/100**
+- Proteine medie: **91 g/giorno** su target di 117 g
+- Carboidrati medi: **128 g/giorno** su target di 245 g
+- Grassi medi: **68 g/giorno** su target di 58 g
+- Calorie Garmin registrate nei giorni alimentari disponibili: **990 kcal** (2026-12-03 e 2026-12-06)
+- Valutazione: **parziale e non rappresentativa**, 4 giorni baseline

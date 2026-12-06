@@ -154,7 +154,7 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 - **Martedì — Ripetute leggere**: 1km risc., 4 x 400m @ 5:20-5:40/km (rec. 3'), 1km def. — 3.60km, ~34min
 - **Giovedì — Shakeout**: 1.6km facili @ ~7:45/km, corsa breve e leggera
-- **Venerdì/Sabato**: riposo completo
+- **Venerdì/Sabato**: riposo completo. Sabato carboidrati a ogni pasto con condimenti leggeri (pasta al pomodoro, pane, frutta; pochi formaggi e salumi), la sera pasta o riso e carne o pesce come secondo; colazione di gara pane tostato e miele più una banana (~350-450 kcal) *(dalla Best Woman: vigilia con ~79 g di carboidrati e tanti grassi, colazione da ~200 kcal)*
 - **Domenica 14 febbraio, ore 8:45 — GARA: CorriFregene 10K**. Bersaglio dalla tabella dei cruise; strategia, controlli di FC e logistica si scrivono in questa settimana (Race)
 
 ### Settimana 25 — Recupero (15-21 febbraio) · Fase G
@@ -183,7 +183,7 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 - **Martedì — Ripetute leggere**: 1km risc., 2 x 1000m @ 5:45-6:05/km (rec. 2'30") + 2 x 200m @ 5:20-5:40/km (rec. 1'), 1km def. — 4.40km, ~36min
 - **Giovedì — Corsa facile**: 30' @ 7:35-8:13/km, FC ≤150, + 4 allunghi — ~4.2km, 33min *(al posto dello shakeout: con la gara di sabato c'è un giorno pieno in mezzo, e una 5K vuole gambe sciolte più che riposo; il venerdì riposo)*
-- **Sabato 13 marzo — GARA: Acea Water Fun Run 5K**. Sotto 30' con margine; partenza vicino all'inizio della griglia; si misura ai 5.00 km del Garmin. Strategia nella settimana di gara (Race)
+- **Sabato 13 marzo — GARA: Acea Water Fun Run 5K**. Sotto 30' con margine; partenza vicino all'inizio della griglia; si misura ai 5.00 km del Garmin. Strategia nella settimana di gara (Race). Venerdì carboidrati a ogni pasto con condimenti leggeri, la sera pasta o riso; colazione di gara pane tostato e miele più una banana (~350-450 kcal)
 
 ---
 

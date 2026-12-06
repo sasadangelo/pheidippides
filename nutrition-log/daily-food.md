@@ -2,18 +2,28 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-06 — in corso (parziale, nessuno score) ~715 kcal finora | P 14 g, C 111 g, G 24 g | giorno di gara, baseline prima del deficit dal 2026-12-07
+## 2026-12-06 — in corso (parziale, nessuno score) ~1.720 kcal fino alla merenda | P 58 g, C 268 g, G 46 g | giorno di gara, baseline prima del deficit dal 2026-12-07
 
-- Colazione pre-gara: non riferita
-- Dopo la gara: 4 pizzette rosse piccole (~35-40 g l'una, assunte) + 1 crostatina piccola (~50 g, assunta) — ~610 kcal (P 13 g, C 84 g, G 24 g)
-- Più tardi: 1 banana — ~105 kcal (P 1 g, C 27 g, G 0 g)
-- Note: pranzo e cena da aggiungere; proteine molto basse finora; frutta presente (banana), nessuna verdura finora; Garmin Best Woman 10K 760 kcal (contesto, non sommato al target)
+- Colazione pre-gara: 2 fette di pane bianco tostato (~50 g, assunto) + miele (~20 g, assunto) + caffè + acqua con sali (senza etichetta, non conteggiata) — ~195 kcal (P 5 g, C 42 g, G 2 g)
+- Dopo la gara (ristoro): 4 pizzette rosse piccole (~35-40 g l'una, assunte) + 1 crostatina piccola (~50 g, assunta) — ~610 kcal (P 13 g, C 84 g, G 24 g)
+- A casa: 1 banana — ~105 kcal (P 1 g, C 27 g, G 0 g)
+- Pranzo: pasta al sugo di pomodoro (~100 g secca, ~1 cucchiaio d'olio, assunti) + un pezzettino di petto di pollo (~60 g cotto, assunto) + piselli (~100 g cotti, un filo d'olio, assunti) — ~705 kcal (P 38 g, C 88 g, G 20 g)
+- Merenda: 1 banana — ~105 kcal (P 1 g, C 27 g, G 0 g)
+- Note: cena da aggiungere; carboidrati ottimi per il giorno di gara, proteine circa metà del target (117 g); frutta (2 banane) e verdura/legumi (piselli) presenti; nessun alcol; Garmin Best Woman 10K 760 kcal + riscaldamento 115 kcal (contesto, non sommati al target)
 
-## 2026-12-04 — in corso (parziale, nessuno score) ~720 kcal finora | P 28 g, C 110 g, G 15 g | baseline prima del deficit dal 2026-12-07; gara 10K domenica 6/12
+## 2026-12-05 — 1.335 kcal (target 1.970, baseline) | P 86 g, C 79 g, G 75 g | score 64/100 | vigilia di gara, baseline
+
+- Colazione: solo caffè (riferito), senza zucchero (assunto) — trascurabile
+- Pranzo: pasta al pesto (~100 g secca, ~2 cucchiai di pesto, assunti) con un po' di pancetta (~25 g, assunta) + 2-3 fette di prosciutto (~40 g, assunto) + grana (~60 g, riferito "forse") — ~960 kcal (P 49 g, C 72 g, G 53 g)
+- Cena: 1 saltimbocca e mezzo con prosciutto e sottiletta (~120 g di vitello crudo totali, ~20 g di prosciutto, ~30 g di sottiletta, un po' di farina e ~8 g di burro/olio, assunti); pane e contorno non riferiti — ~375 kcal (P 37 g, C 7 g, G 22 g)
+- Note: spuntini non riferiti (considerati assenti); carboidrati bassi per una vigilia di gara (79 g su 245) e grassi sopra (pesto, pancetta, grana, prosciutto, sottiletta); nessuna frutta né verdura riferita; nessun alcol; giorno di lavoro fisico pesante (inferriata); nessun allenamento Garmin
+
+## 2026-12-04 — 1.320 kcal (target 1.970, baseline) | P 77 g, C 172 g, G 32 g | score 66/100 | baseline prima del deficit dal 2026-12-07; gara 10K domenica 6/12
 
 - Colazione: solo caffè, senza zucchero (assunto) — trascurabile
 - Pranzo: pasta e lenticchie, un piatto + un po' di bis (~110 g pasta secca + ~60 g lenticchie secche/~170 g cotte, ~1 cucchiaio d'olio, assunti) — ~720 kcal (P 28 g, C 110 g, G 15 g)
-- Note: cena e spuntini da aggiungere; obiettivo pre-gara ~300 g di carboidrati oggi; giorno di riposo pre-gara, carboidrati a ogni pasto oggi e sabato; raffreddore leggero (solo naso); nessun allenamento Garmin
+- Cena: petto di pollo, 2 fettine (~160 g crude, assunte) con cremina di amido (~10 g di amido + ~8 g di olio o burro, assunti) + piselli (~100 g cotti, un filo d'olio, assunti) + 2-3 fettine di pane (~75 g, assunto) — ~600 kcal (P 49 g, C 62 g, G 17 g)
+- Note: nessuno spuntino riferito; legumi a pranzo e piselli a cena, nessuna frutta; nessun alcol; carboidrati 172 g contro i ~300 g pensati per il pre-gara; giorno di riposo pre-gara, raffreddore leggero (solo naso); nessun allenamento Garmin
 
 ## 2026-12-03 — 1.520 kcal (target 1.970, baseline) | P 96 g, C 106 g, G 79 g | score 70/100 | baseline prima del deficit dal 2026-12-07
 
