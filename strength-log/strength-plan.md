@@ -2,21 +2,87 @@
 
 Il lavoro complementare alla corsa, scritto e aggiornato dallo strength coach (`.claude/skills/strength-coach/`). Il running coach lo legge quando costruisce le settimane: mobilità e drills prima delle sedute di corsa fanno parte del riscaldamento. Test mensile: [strength-mobility.md](strength-mobility.md). Diario delle sedute: [sessions.md](sessions.md).
 
-Sezione spostata da `training-plan.md` il 2026-12-04.
+Sezione spostata da `training-plan.md` il 2026-12-04. Aggiornato per il P2 ([training-plan.md](../training-plan.md), S15-S28) il 2026-12-06.
 
-Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni facili) — quindi questo lavoro complementare va incastrato **intorno** alle sessioni, non aggiunto come giorni extra separati. Schema pensato apposta per non aggiungere altro carico di corsa e per non intaccare la qualità di ripetute/tempo.
+## P2 (7 dicembre 2026 - 14 marzo 2027): cosa cambia e cosa resta
 
-**Perché questo schema**:
-- **Drills solo prima delle Ripetute**: attivano il sistema neuromuscolare e la reattività — sprecati prima di Tempo/Lungo, che sono sforzi di potenza aerobica/resistenza, non di velocità.
-- **Niente forza dopo le Ripetute**: è la sessione più impegnativa dal punto di vista neuromuscolare, meglio lasciarle il recupero pieno piuttosto che aggiungere altro carico sulle gambe.
-- **Forza solo dopo il Lungo della domenica**: è l'unico momento disponibile in settimana, i muscoli sono già caldi e le Ripetute del martedì arrivano dopo due giorni pieni di recupero.
-- **Priorità alla fascia plantare**: il blocco parte dal calf raise sull'asciugamano (storico di fascite plantare) e ogni stretching include l'allungamento della fascia.
-  - **Stato al 13 novembre**: la fascia è tranquilla. Secondo l'atleta funzionano tre esercizi da non saltare mai: stretching delle dita (seduto), calf raise sull'asciugamano, stretching delle dita in ginocchio (dita piegate sotto, peso sopra). I balzi restano sospesi fino alla 10K del 6 dicembre: si valuta se reintrodurli dopo la gara.
-- **Stretching statico sempre dopo, mai prima**: statico a freddo prima di correre riduce la potenza muscolare; dinamico prima, statico dopo.
+**Resta uguale, e perché**
+- **Mobilità prima di ogni corsa**: è un riscaldamento dinamico, non un allenamento, e non dipende dalla fase del piano. Costa 5', ha funzionato per tutto il P1 e i test di mobilità sono a posto (ginocchio-muro 11/10 cm, Thomas ok). Cambiarla aggiungerebbe una variabile senza un motivo.
+- **Drills solo prima delle Ripetute**: stessa lista. Le ripetute del P2 restano di velocità (200-400 a ritmo R, 800, 1000 a ritmo 5K), quindi servono lì e non prima di Tempo, cruise e lungo.
+- **Stretching statico dopo**, con fascia plantare e polpaccio sempre presenti.
+- **Equilibrio su una gamba ogni giorno** (es. lavando i denti), 30" per lato, occhi aperti poi chiusi.
+- **Lo schema delle 2 sedute** era già scritto l'8/11 proprio per il P2: venerdì la seduta principale in casa, domenica quella leggera dopo il lungo.
+
+**Cambia**
+1. **La forza raddoppia**: da 1 a 2 sedute a settimana, e il lavoro pesante sulle gambe passa al venerdì, con i manubri.
+2. **Il calf raise pesante e lento è al centro** (leva 4 del piano stagionale) e il venerdì, in casa, torna **l'asciugamano arrotolato sotto le dita**: uno dei tre esercizi che secondo l'atleta funzionano per la fascia, al parco non si poteva fare.
+3. **Serie in più per lato debole, dal test del 25/11**: sinistro nello squat bulgaro (ginocchio che entra), destro nel side plank (62" contro 71"). Calf raise e bridge pari sui due lati: l'asimmetria di ottobre è sparita.
+4. **Le prime settimane servono a calibrare**: per ogni esercizio si cerca la variante da 8-12 ripetizioni pulite, a corpo libero o con poco carico. Il carico sale dal S18.
+5. **Il calendario segue il piano**: transizione, Natale e Capodanno, scarico, due taper, recupero (tabella sotto). Regola del running coach: **mai forza nelle 24 ore prima di Ripetute o Tempo/cruise, né il giorno prima di una gara**.
+6. **Inverno**: dopo il lungo, al parco solo i 5-8' che servono la sbarra (finché si è caldi); il resto e lo stretching **in casa, entro un'ora**. La mobilità prima di correre si fa in casa, poi si esce. Sudati al freddo nel parco per 20' non è una buona idea con le vie respiratorie che si ammalano spesso.
+7. **La pliometria leggera può tornare** nei drills del martedì, ma solo alle condizioni scritte sotto (non prima di S19).
+
+## Le sedute del P2
+
+Regole di progressione per tutte:
+- **Oltre 12 ripetizioni pulite → variante più difficile o più carico**, non più ripetizioni.
+- **Un solo esercizio progredisce per settimana**, e solo nelle settimane di carico (S18-S20, S22-S23, S26). Priorità: calf raise, poi squat bulgaro, poi stacco su una gamba, poi il resto. Nelle settimane di scarico, taper, recupero e nella specifica 5K (S21, S24, S25, S27, S28) i carichi si tengono, non si aggiunge nessun esercizio.
+- **Si progredisce solo se**: 3 serie pulite al massimo delle ripetizioni, primi passi del mattino puliti nei 2 giorni dopo, lungo della domenica senza gambe pesanti nei primi km. Se il lungo ne risente, il venerdì dopo si toglie una serie.
+- **Dolore**: un dolore acuto, che cresce durante l'esercizio o che è peggio il mattino dopo ferma quell'esercizio e va al controllo del dolore dell'health coach.
+
+### Seduta A: venerdì, in casa (~25'), la principale
+Subito dopo il Tempo se la corsa sta sotto i 40' (muscoli caldi); **la sera** quando c'è un cruise (S20, S22, S23, S26: corse di 47-54'). Se il Tempo è andato male o le gambe sono pesanti: la sera, a metà, o si salta. Pausa 60-90" tra le serie.
+
+| Esercizio | Serie x rip. | Partenza (calibrazione) | Progressione |
+|---|---|---|---|
+| Calf raise su una gamba sul gradino, asciugamano arrotolato sotto le dita, 3" su, 2" fermo, 3" giù | 3 x 8-12 per gamba | corpo libero | manubrio nella mano dello stesso lato (+2 kg alla volta), poi zaino con i pesi |
+| Squat bulgaro (piede dietro su sedia o divano), ginocchio sopra il secondo dito | 3 x 8-12 per gamba, **+1 serie sul sinistro** | corpo libero | un manubrio, poi due |
+| Stacco su una gamba con manubrio (mano opposta alla gamba d'appoggio) | 3 x 8-12 per gamba | manubrio leggero | più carico |
+| Piegamenti | 3 x 8-12 | mani sul tavolo o sul divano | mani più basse → pavimento → piedi rialzati |
+| Side plank | 2 x 40" per lato, **+1 serie sul destro** | 40" | +5-10" quando le serie sono facili, fino a 60"; poi con la gamba sollevata |
+
+### Seduta B: domenica dopo il lungo (~15'), la leggera
+**Al parco, subito, finché si è caldi (5-8')**:
+- Appeso alla sbarra alta (dead hang): 3 x 10" (punto di partenza dell'8/11) → +2-5" quando è facile, fino a 3 x 30". Insieme 2 x 5 scapular pull-up (braccia tese, si abbassano le spalle). Dai 30": trazioni negative (salto su, discesa in 3-5"); la trazione intera dopo 3 x 5 negative pulite.
+- Australian row alla sbarra bassa: 2 x 8-12. Ginocchia piegate → gambe tese → piedi sulla panchina.
+- Calf raise su una gamba sul gradino, con le scarpe: 2 x 12 per gamba, lento, a corpo libero (il carico è il venerdì).
+
+**A casa, entro un'ora**: glute bridge su una gamba 2 x 12 per lato, dead bug 2 x 8 per lato, equilibrio su una gamba 30" per lato a occhi chiusi, poi lo stretching del giorno del lungo.
+
+Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce la forza che gli serve.
+
+### Calendario del P2
+
+| Settimana | Corsa | Forza | Note |
+|---|---|---|---|
+| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10**: parte alta e core (piegamenti, rematore con manubrio, dead bug, side plank +1 dx, plank, glute bridge a due gambe) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
+| **S16** (14-20 dic), transizione | 3 facili (mar, ven, dom) | **Mer 16: test mensile** · **ven 18: seduta A di calibrazione** (2 serie, corpo libero, si cercano le varianti da 8-12) | Il calf raise (nel test e nella seduta) solo con i primi passi puliti da almeno 5 giorni; altrimenti si salta e si fa a gennaio. Niente la domenica: allunghi |
+| **S17** (21-27 dic), Natale | lun 21 Tempo, mer 23 facile, dom 27 sera lungo | **Lun 21: A dopo il Tempo** (corpo libero, 3 serie) · **mer 23: B ridotta** dopo la corsa (sbarra se va, poi casa) | 24-27 a Umbertide: solo equilibrio. Niente forza dopo il viaggio |
+| **S18** (28 dic-3 gen), Capodanno | mar 29 Ripetute, gio 31 Tempo ★, dom 3 lungo | **Gio 31: A dopo il Tempo** · **dom 3: B** | Prima progressione di carico (calf raise), se la calibrazione è pulita. Lun 28 e mer 30 niente (24 h prima di Ripetute e Tempo). Tornano i drills (mar 29) |
+| **S19-S20** (4-17 gen), carico | mar Ripetute, ven Tempo/cruise, dom lungo | **Ven A · dom B** (S20: A la sera, c'è il cruise) | Un esercizio progredisce a settimana. Prima finestra possibile per la pliometria |
+| **S21** (18-24 gen), scarico | mar Ripetute, ven facile, dom lungo 7 km | **Mer 20: test mensile** · **ven 22: A a metà** (2 serie, stessi carichi) · dom niente forza | Nessuna progressione, nessun esercizio nuovo |
+| **S22-S23** (25 gen-7 feb), sviluppo 10K | cruise il venerdì | **Ven A la sera · dom B** | S23: venerdì 5/2 il cruise decide il bersaglio di Fregene: se le gambe non sono fresche, A a metà |
+| **S24** (8-14 feb), taper + Fregene | mar ripetute leggere, gio shakeout, **dom 14 gara** | **Mer 10: mezza seduta** (core, parte alta, calf raise 2 x 10 a corpo libero; niente bulgaro e stacco) | Da giovedì niente forza |
+| **S25** (15-21 feb), recupero | 3 facili | **Mer 18: test mensile** (solo senza DOMS della gara; altrimenti sab 20) · **ven 20: A a metà** · dom 21: B | Nessuna progressione |
+| **S26** (22-28 feb), sviluppo 10K | cruise il venerdì | **Ven A la sera · dom B** | Si riparte dai carichi di S23 |
+| **S27** (1-7 mar), specifica 5K | mar 1000 a ritmo 5K, ven Tempo | **Ven A · dom B** | Carichi tenuti, nessuna progressione |
+| **S28** (8-14 mar), taper + Acea | mar ripetute leggere, gio shakeout, **sab 13 gara** | **Mer 10: solo core e parte alta (10')**, niente gambe | Test di uscita dal P2 nella settimana di recupero dopo l'Acea (mer 18/3) |
+
+**Test mensili del P2**: 16/12 (base del blocco: fine dicembre è tutto feste, senza un giorno libero lontano da Ripetute e Tempo), 20/1 (scarico), 18/2 (recupero dopo Fregene), 18/3 (dopo l'Acea). Stesse condizioni e stessa variante del calf raise (pavimento). Il 16/12 si ricontrolla anche l'equilibrio dx (19" il 25/11), con 2 tentativi per lato.
+
+### Pliometria leggera: quando torna
+- **Condizioni**: almeno 3 settimane di fila con i primi passi del mattino a 0/10 e nessun fastidio alla fascia dopo le sedute, e il calf raise pesante del venerdì tollerato senza reazioni il mattino dopo. Al più presto S19 (martedì 5/1), e solo in una settimana di carico (S19-S20, S22-S23, S26): mai in scarico, taper o recupero.
+- **Cosa**: alla fine dei drills del martedì, sull'erba, saltelli sul posto a due piedi a gambe quasi tese (pogo): **2 x 10 contatti**; la settimana dopo **2 x 20**, se il mattino dopo è pulito. In P2 ci si ferma lì: saltelli su una gamba e balzi (bounding) restano fuori fino al P3.
+- **Stop**: un fastidio alla fascia il mattino dopo → si torna al passo prima; la seconda volta → si sospende e si passa al controllo del dolore.
+
+### Orologio
+Ogni seduta di forza si carica come allenamento a parte (`SXX Strength A`, `SXX Strength B`; in S15 `S15 Strength Upper Core`), preparato dallo strength coach e caricato dal running coach con `platform-sync`. Il test mensile non va sull'orologio.
+
+---
 
 ### Checklist — Giorno Ripetute
 
-**Prima — mobilità (~5 min)**
+**Prima — mobilità (~5 min, d'inverno in casa prima di uscire)**
 - [ ] Leg swing avanti/indietro — 10 per gamba
 - [ ] Leg swing laterale — 10 per gamba
 - [ ] Cerchi con le anche — 10 per lato
@@ -24,15 +90,18 @@ Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni 
 - [ ] Affondo camminato con rotazione del busto — 8-10 passi
 - [ ] Caviglie: cerchi + flessione/estensione dinamica — 20 per lato
 
-**Prima — drills (~5-7 min)**
+**Prima — drills (~5-7 min, al parco dopo il km di riscaldamento)**
 - [ ] Skip A (ginocchia alte) — 2 x 20-30m
 - [ ] Skip B (calciata avanti-giù) — 2 x 20-30m
 - [ ] Calciata dietro (talloni ai glutei) — 2 x 20-30m
 - [ ] Doppio skip frontale e laterale — 2 x 20-30m
-- [ ] ~~Balzi/bounding leggeri~~ — *sospesi dall'11 ottobre: carico pliometrico sulla fascia plantare; da reintrodurre solo dopo qualche settimana senza segnali al piede sx*
 - [ ] Corsa laterale incrociata (carioca) — 2 x 20-30m
+- [ ] Pogo a due piedi — 2 x 10 → 2 x 20 contatti — *solo quando la pliometria è sbloccata (sezione sopra), al più presto dal 5/1*
+- [ ] ~~Balzi/bounding leggeri~~ — *sospesi dall'11 ottobre (carico pliometrico sulla fascia plantare); fuori per tutto il P2*
 
-**Dopo (solo stretching statico, ~8-10 min, 20-30 sec per lato)**
+Nel P2 i drills ripartono martedì 29/12 (S18): in S15-S17 non ci sono Ripetute. Nelle settimane di gara (S24, S28) una sola ripetizione per esercizio.
+
+**Dopo (solo stretching statico, ~8-10 min, 20-30 sec per lato; d'inverno in casa)**
 - [ ] Fascia plantare (seduto, dita del piede tirate verso lo stinco) — 30 sec per piede
 - [ ] Polpaccio — gastrocnemio a ginocchio teso + soleo a ginocchio leggermente piegato (tallone che scende dal gradino)
 - [ ] Femorali (ischiocrurali) (gamba tesa, piede sul muretto)
@@ -42,9 +111,9 @@ Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni 
 
 *Niente forza oggi — le gambe hanno già dato il massimo.*
 
-### Checklist — Giorno Tempo
+### Checklist — Giorno Tempo o cruise
 
-**Prima (solo mobilità, ~5 min)**
+**Prima (solo mobilità, ~5 min, d'inverno in casa)**
 - [ ] Leg swing avanti/indietro — 10 per gamba
 - [ ] Leg swing laterale — 10 per gamba
 - [ ] Cerchi con le anche — 10 per lato
@@ -52,7 +121,7 @@ Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni 
 - [ ] Affondo camminato con rotazione del busto — 8-10 passi
 - [ ] Caviglie: cerchi + flessione/estensione dinamica — 20 per lato
 
-**Dopo (solo stretching statico, ~8-10 min)**
+**Dopo (solo stretching statico, ~8-10 min)**, poi la **seduta A** (subito o la sera, vedi sopra)
 - [ ] Fascia plantare (seduto, dita del piede tirate verso lo stinco) — 30 sec per piede
 - [ ] Polpaccio — gastrocnemio a ginocchio teso + soleo a ginocchio piegato (tallone dal gradino) — 20-30 sec per lato
 - [ ] Femorali (ischiocrurali) (piede sul muretto) — 20-30 sec per lato
@@ -62,7 +131,7 @@ Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni 
 
 ### Checklist — Giorno Lungo
 
-**Prima (solo mobilità, ~5 min)**
+**Prima (solo mobilità, ~5 min, d'inverno in casa)**
 - [ ] Leg swing avanti/indietro — 10 per gamba
 - [ ] Leg swing laterale — 10 per gamba
 - [ ] Cerchi con le anche — 10 per lato
@@ -70,29 +139,34 @@ Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni 
 - [ ] Affondo camminato con rotazione del busto — 8-10 passi
 - [ ] Caviglie: cerchi + flessione/estensione dinamica — 20 per lato
 
-**Dopo (forza poi stretching, ~20-25 min totali)**
-- [ ] Calf raise su una gamba sul gradino (al parco, con le scarpe: avampiede sul bordo, tallone che scende sotto il gradino) — 3 x 8-12 per gamba, lento (3 sec su, 2 fermo, 3 giù), **+1 serie sul sinistro** *(priorità: protegge la fascia plantare; dall'8 novembre sostituisce la versione con l'asciugamano, che al parco non si può fare)*
-- [ ] Glute bridge — 2 x 15
-- [ ] Mezzo squat su una gamba — 2 x 6-8 per gamba, lento, **+1 serie sul sinistro**: bacino in bolla e ginocchio sopra il secondo dito del piede (al parco, senza specchio: ogni tanto un video col telefono), ci si ferma quando uno dei due cede *(sostituisce lo squat a corpo libero dal 1° novembre)*
-- [ ] Step-up su gradino — 2 x 8-10 per gamba
-- [ ] Side plank — 2 x 30 sec per lato, **+1 serie sul sinistro**
+**Dopo**: la **seduta B** (al parco la sbarra e il calf raise, a casa il resto), poi lo stretching:
 - [ ] Fascia plantare (seduto, dita del piede tirate verso lo stinco) — 30 sec per piede
+- [ ] Dita in ginocchio (dita piegate sotto, peso sopra) — 30 sec, con dolcezza
 - [ ] Polpaccio — gastrocnemio a ginocchio teso + soleo a ginocchio piegato (tallone dal gradino) — 20-30 sec per lato
 - [ ] Femorali (ischiocrurali) (piede sul muretto) — 20-30 sec per lato
 - [ ] Quadricipite — 20-30 sec per lato
 - [ ] Flessori dell'anca — 20-30 sec per lato
 - [ ] Piriforme/gluteo (figura a 4) — 20-30 sec per lato — *se lo stretching dell'anca col piede sul muretto non allunga già il gluteo*
 
-**Note per tutte e tre le checklist**:
-- Tutto a corpo libero, nessun attrezzo necessario.
-- **Progressione**: blocco di forza introdotto dalla Settimana 5 (4 ottobre), partendo da zero. Le prime due domeniche tienilo leggero (anche serie minime): l'indolenzimento non deve compromettere le Ripetute del martedì. Poi, se ti senti a tuo agio, aggiungi una serie o allunga il side plank di 10-15 sec.
-- **Stato forza (11 ottobre)**: eseguiti due blocchi con calf raise 2x12, glute bridge 2x15 (dimenticato l'11), squat 2x12, step-up 1x10 per gamba, side plank 2x20". Dal 18 ottobre: calf raise 3x12 per gamba (il volume previsto, priorità fascia plantare) e side plank 2x30", resto invariato. Passo successivo: step-up 2x10 e/o squat 3x12, se l'indolenzimento del lunedì resta di un giorno.
-- **Dopo il test del 24 ottobre** ([strength-log/strength-mobility.md](strength-mobility.md)): lato sinistro più debole in tutti i test (polpaccio, side plank, equilibrio; nello squat su gamba sx il bacino scende e il ginocchio entra). Da qui la serie in più sul sinistro e il mezzo squat su una gamba. **Equilibrio su una gamba ogni giorno**, fuori dal blocco (es. lavando i denti): 30" per lato, occhi aperti poi chiusi. Prossimo test: 21 novembre.
-- **Settimane di scarico e gara (S4, S8, S10, S11, S14)**: salta la forza o fai solo metà esercizi — il corpo deve arrivare fresco, non stanco. Mobilità e stretching restano sempre, costano poco e aiutano il recupero.
-- **Dopo la Best Woman 10K (dal 7 dicembre): forza 2 volte a settimana** (deciso l'8 novembre). Niente palestra: tutto in casa, calisthenics con progressioni più i manubri che l'atleta ha già (lo zaino resta un'alternativa). Regola di progressione: oltre 12-15 ripetizioni pulite si passa alla variante più difficile o si aggiunge peso, non si aggiungono ripetizioni.
-  - **Venerdì, in casa (~20-25 min), la seduta principale con carico**: subito dopo il Tempo del mattino se c'è tempo (muscoli già caldi), altrimenti la sera. Esercizi: squat bulgaro (piede dietro su sedia/divano) 3 x 8 per gamba, stacco su una gamba con manubrio 3 x 8 per gamba, calf raise su una gamba sul gradino 3 x 10-12 (+1 serie sul sinistro), glute bridge su una gamba 2 x 12, plank 2 x 40". Il venerdì diventa il giorno duro (Tempo + forza), così giovedì e sabato restano liberi; il martedì delle Ripetute è lontano. Se il Tempo è andato male o le gambe sono pesanti, la forza si fa la sera in versione ridotta o si salta.
-  - **Domenica dopo il Lungo, al parco, la seduta leggera**: calf raise, equilibrio, side plank, glute bridge. Niente step-up e niente mezzo squat: il lavoro pesante sulle gambe è passato al venerdì. Facoltativo, se va: parte alta alle strutture del parco (sbarra bassa per l'australian row, sbarra alta per le trazioni), 2 serie. Progressione dell'australian: ginocchia piegate → gambe tese → piedi rialzati sulla panchina. Trazioni (punto di partenza dell'8/11: appeso alla sbarra alta 10" x 3, a fatica): prima la tenuta da appeso, 3 x 10" → 3 x 30" (salendo di 2-5" quando le serie sono facili; se serve, punte dei piedi su un rialzo per scaricare un po' di peso), insieme alle scapular pull-up (da appeso, braccia tese, si abbassano le spalle). Dai 30" le trazioni negative (salto su, discesa lenta in 3-5"), la trazione intera solo dopo 3 x 5 negative pulite. Obiettivo realistico per il 2027: la prima trazione; il pistol squat resta l'obiettivo "da social" più utile per la corsa.
-  - **Le prime 2-3 settimane** carico basso (zaino quasi vuoto o corpo libero). Regola: se la domenica ti senti le gambe pesanti nei primi km del Lungo, il venerdì successivo togli una serie. Il carico si aumenta solo quando il Lungo non ne risente.
-  - **Mai il mercoledì sera** (prima del Tempo) **e mai dopo le Ripetute**.
+Le corse facili della transizione e degli scarichi usano la stessa mobilità prima e lo stesso stretching dopo.
 
 ---
+
+## Storico P1 (ottobre-dicembre 2026)
+
+Corri solo 3 giorni a settimana con 3 sessioni tutte di qualità (niente giorni facili): il lavoro complementare va incastrato intorno alle sessioni, non aggiunto come giorni extra.
+
+**Perché questo schema**:
+- **Drills solo prima delle Ripetute**: attivano il sistema neuromuscolare e la reattività — sprecati prima di Tempo/Lungo, che sono sforzi di potenza aerobica/resistenza, non di velocità.
+- **Niente forza dopo le Ripetute**: è la sessione più impegnativa dal punto di vista neuromuscolare.
+- **Stretching statico sempre dopo, mai prima**: statico a freddo prima di correre riduce la potenza muscolare; dinamico prima, statico dopo.
+- **Priorità alla fascia plantare**: il blocco partiva dal calf raise sull'asciugamano. Al 13 novembre la fascia era tranquilla; secondo l'atleta funzionano tre esercizi da non saltare mai: stretching delle dita (seduto), calf raise sull'asciugamano, stretching delle dita in ginocchio (dita piegate sotto, peso sopra).
+
+**La seduta della domenica dopo il Lungo (P1, al parco con le scarpe)**: calf raise su una gamba sul gradino 3 x 8-12 lento (3" su, 2" fermo, 3" giù; dall'8/11 al posto della versione con l'asciugamano), glute bridge 2 x 15, mezzo squat su una gamba 2 x 6-8 (dal 1° novembre al posto dello squat a corpo libero), step-up 2 x 8-10, side plank 2 x 30"; dopo il test del 24/10 una serie in più sul sinistro in calf raise, mezzo squat e side plank.
+
+- **Progressione**: blocco introdotto dalla Settimana 5 (4 ottobre), partendo da zero, le prime due domeniche leggere.
+- **Stato forza (11 ottobre)**: calf raise 2x12, glute bridge 2x15, squat 2x12, step-up 1x10 per gamba, side plank 2x20". Dal 18 ottobre: calf raise 3x12 per gamba e side plank 2x30".
+- **Dopo il test del 24 ottobre**: lato sinistro più debole in tutti i test; da qui la serie in più sul sinistro e il mezzo squat su una gamba, e l'equilibrio su una gamba ogni giorno.
+- **Settimane di scarico e gara (S4, S8, S10, S11, S14)**: forza saltata o a metà; mobilità e stretching sempre.
+- **Dopo il test del 25 novembre**: asimmetrie di forza sparite; serie in più solo nello squat su una gamba (sx) e nel side plank (dx). Polpacci a 20 per lato, il punto da far crescere.
+- **8 novembre**: deciso il passaggio a 2 sedute a settimana dal 7/12, in casa (calisthenics e manubri, niente palestra), con la seduta pesante il venerdì e quella leggera la domenica: è lo schema del P2 qui sopra.

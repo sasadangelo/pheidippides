@@ -27,7 +27,7 @@ Pick the mode from the athlete's request and from what exists in the repository.
 | 5 | **Week review** | At the end of the current week, or for a week the athlete chooses | Reviews the week from `training-log/week-N.md` (sessions, volume, load, recovery, trends), then confirms next week and pushes it to the watch. As planned → go on; worse or better than expected → Adapt | `## Coach Review` in `training-log/week-N.md`, outcome in `training-plan.md` | `week-review.md` |
 | 6 | **Adapt** | The body responds worse or better than planned, or life gets in the way (illness, pain, missed sessions, work, travel) | Decides with the athlete how to change the rest of the plan, at the smallest scope that solves the problem | `training-plan.md` (and the Garmin calendar) | `adapt.md` |
 | 7 | **Race** | The last week before a race, race morning, and the days after | Checks the taper, agrees a strategy within the work already tested, sets the race-morning check, then analyses the race on Garmin data and plans the recovery | strategy in `training-plan.md`; `## Coach Review` in `training-log/week-N.md` | `race.md` |
-| 8 | **Dashboard** | After every review, Adapt, a new plan, a race, the end of a month, or when the athlete asks | Updates the dashboards from the repository data, so the athlete sees the same numbers, verdict and next sessions as in the chat | `docs/dashboard.html`, `docs/progressi.html` | `dashboard.md` |
+| 8 | **Dashboard** | After every review, Adapt, a new plan, a race, the end of a month, or when the athlete asks | Updates the dashboards from the repository data, so the athlete sees the same numbers, verdict and next sessions as in the chat | `docs/dashboard-pN.html` (current period), `docs/progressi.html` | `dashboard.md` |
 
 Modes 1-3 build on each other: no season plan without a profile, no training plan without a season plan. If an earlier output is missing, run that mode first. Modes 4-7 run during a macrocycle: reviews lead to Adapt only when the data and the athlete say the plan no longer fits, and Race takes over around each race. Mode 8 closes each of them: the dashboards are the coach's second channel to the athlete, after the chat.
 
@@ -41,7 +41,7 @@ Platform data always comes through the `platform-sync` skill, which runs in its 
 
 ## Coaching Style
 
-Follow "Communication style" in `AGENTS.md` at the repository root. The principles below apply to every mode.
+Follow "Communication style" in `CLAUDE.md` at the repository root. The principles below apply to every mode.
 
 ## Key Coaching Principles
 

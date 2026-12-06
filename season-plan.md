@@ -1,6 +1,6 @@
 # Piano stagionale 2026-2027
 
-**Concordato:** 11 ottobre 2026 (obiettivi), 25 ottobre 2026 (macrocicli) · **Rivisto:** 28 novembre 2026 (bozza P2) · **Età:** 52 anni · **Da rivedere:** dopo ogni gara obiettivo
+**Concordato:** 11 ottobre 2026 (obiettivi), 25 ottobre 2026 (macrocicli) · **Rivisto:** 6 dicembre 2026 (dopo la Best Woman: Fregene obiettivo, Miguel saltata) · **Età:** 52 anni · **Da rivedere:** dopo ogni gara obiettivo
 
 Collegati: [profilo](athlete-profile.md) · [piano in corso](training-plan.md) · teoria: [16 Periodizzazione](teoria/16-periodizzazione.md)
 
@@ -13,9 +13,10 @@ Collegati: [profilo](athlete-profile.md) · [piano in corso](training-plan.md) �
 | Quando | Obiettivo | Probabilità stimata | Stato |
 |---|---|---|---|
 | 8 novembre 2026 | Roma 5K tutta di corsa, al meglio (senza puntare al tempo) | ~95% | ✅ 5.17 km in 32:28 (GPS) |
-| 6 dicembre 2026 | Best Woman 10K, corsa tutta o quasi (almeno 8-9 km continui) | ~70% tutta di corsa | ⏳ |
-| 13 marzo 2027 | **5K sotto 30'** (Acea Water Fun Run) | ~80% (12 settimane di preparazione; la partenza affollata può costare qualche secondo) | ⏳ |
-| 2 maggio 2027 | **10K sotto 1h** (Corri a Tor Vergata) | ~80-85% (7 settimane dopo la 5K) | ⏳ |
+| 6 dicembre 2026 | Best Woman 10K, corsa tutta o quasi (almeno 8-9 km continui) | ~70% tutta di corsa | ✅ 10.04 km in 1:02:24 (GPS), 6:13/km, tutta in soglia, VDOT 30.9 |
+| 14 febbraio 2027 | **10K il più vicino possibile a 1h, sotto 1h se i cruise intervals di gennaio lo dicono** (CorriFregene) | ~35% sotto 1h (oggi vale ~1:02; servono VDOT 32.3 e soglia ~6:00 in 8 settimane, con Natale); ~70% sotto 1:01 | ⏳ |
+| 13 marzo 2027 | **5K sotto 30' con margine** (Acea Water Fun Run): ci si arriva preparati per ~29:15-29:30, così riesce anche in una giornata normale | ~90-95% (la Best Woman vale già un 5K in ~29:50) | ⏳ |
+| 2 maggio 2027 | **10K sotto 1h** (Corri a Tor Vergata), la rete di sicurezza se a Fregene non riesce | ~85% (7 settimane dopo la 5K; si rivede dopo Fregene) | ⏳ |
 | dicembre 2027 | **10K sotto 55'** (Best Woman, la 10K preferita) | ~70-75% (un autunno intero dedicato, senza una mezza prima) | ⏳ |
 | fine febbraio 2028 | **Prima mezza maratona** (RomaOstia) | ~90%+ | ⏳ |
 
@@ -68,10 +69,10 @@ Collegati: [profilo](athlete-profile.md) · [piano in corso](training-plan.md) �
 | Data | Gara | Tipo |
 |---|---|---|
 | 8 novembre 2026 | Roma 5K | 🎯 tutta di corsa ✅ |
-| 6 dicembre 2026 | Best Woman 10K (Fiumicino) | 🎯 tutta di corsa |
-| 17 gennaio 2027 | Corsa di Miguel 10K (Roma) | 🏃 facile, al posto del lungo |
-| 14 febbraio 2027 | CorriFregene 10K (ore 8:45, piatta) | 🏃 facile, al posto del lungo |
-| sabato 13 marzo 2027 | Acea Water Fun Run 5K (Roma, non competitiva, weekend della maratona) | 🎯 **sotto 30'**. Il percorso 2026 misurava 4.87 km sul Garmin: conta il tempo ai 5.00 km del Garmin (su 4.87 km l'equivalente è ~29:13) |
+| 6 dicembre 2026 | Best Woman 10K (Fiumicino) | 🎯 tutta di corsa ✅ 1:02:24 (GPS) |
+| ~~17 gennaio 2027~~ | ~~Corsa di Miguel 10K (Roma)~~ | **saltata** (6/12): in gara l'atleta si fa trascinare e diventerebbe una gara vera, a 4 settimane da Fregene. Al suo posto il lungo del piano |
+| 14 febbraio 2027 | CorriFregene 10K (ore 8:45, piatta) | 🎯 **il più vicino possibile a 1h: il bersaglio si decide a fine gennaio dai cruise intervals**, senza test a parte (deciso il 6/12) |
+| sabato 13 marzo 2027 | Acea Water Fun Run 5K (Roma, non competitiva, weekend della maratona) | 🎯 **sotto 30' con margine**, 4 settimane dopo Fregene (lo schema del P1 al contrario: lì 5K → 10K in 4 settimane, ed è andata bene). Il percorso 2026 misurava 4.87 km sul Garmin: conta il tempo ai 5.00 km del Garmin (su 4.87 km l'equivalente è ~29:13) |
 | 11 aprile 2027 | Roma Appia Run 7.5K (non competitiva) | 🏃 facile, al posto del lungo: 2-3 km di riscaldamento prima per arrivare a ~10 km; attenzione al basolato |
 | 2 maggio 2027 | Corri a Tor Vergata 10K (ore 9, nazionale) | 🎯 **sotto 1h** |
 | 9 maggio 2027 | Race for the Cure Roma (10 km) | 🏃 la gara di tradizione: corsa facile, per esserci, una settimana dopo Tor Vergata; se le gambe sono stanche, anche con tratti camminati |
@@ -91,17 +92,16 @@ Collegati: [profilo](athlete-profile.md) · [piano in corso](training-plan.md) �
 ```
  2026          2027                                                                    2028
  set  ott  nov  dic  gen  feb  mar  apr  mag  giu  lug  ago  set  ott  nov  dic  gen  feb  mar
- ├────── P1 ─────┤T├───── P2 ────┤r├─ P3 ─┤T├─── P4 ───┤├──────── P5 ────────┤T├─── P6 ───┤
+ ├────── P1 ─────┤├────── P2 ─────┤r├─ P3 ─┤T├─── P4 ───┤├──────── P5 ────────┤T├─── P6 ───┤
   autunno 2026     5K sotto 30'    10K<1h base estiva  Best Woman sotto 55'    prima mezza
-          5K🎯 10K🎯 10K🏃 10K🏃 5K🎯 7.5K🏃 10K🎯🏃 5K🏃            10K🏃  🏃   10K🎯        HM🎯
+          5K🎯 10K🎯    ✗  10K🎯 5K🎯 7.5K🏃 10K🎯🏃 5K🏃            10K🏃  🏃   10K🎯        HM🎯
  T = transizione · r = settimana di recupero · 🎯 gara obiettivo · 🏃 gara allenante · HM = RomaOstia
 ```
 
 | # | Macrociclo | Periodo | Settimane | Gara 🎯 | Gare 🏃 | Volume di picco | Giorni di corsa |
 |---|---|---|---|---|---|---|---|
 | **P1** | Autunno 2026: 5K e 10K tutte di corsa | 2 set - 6 dic 2026 | 14 | 2 | 0 | ~20 km | 3 |
-| — | Transizione | 7-20 dic 2026 | 2 | | | | |
-| **P2** | Inverno: 5K sotto 30' (Acea, 13/3) | 21 dic 2026 - 13 mar 2027 | 12 | 1 | 2 | ~25 km | 3 |
+| **P2** | Inverno: 10K a Fregene (14/2) e 5K sotto 30' (Acea, 13/3), transizione compresa | 7 dic 2026 - 13 mar 2027 | 14 (2 di transizione) | 2 | 0 | ~24 km | 3 |
 | — | Recupero dopo la 5K | 14-20 mar 2027 | 1 | | | | |
 | **P3** | Primavera: 10K sotto 1h (Tor Vergata, 2/5) | 21 mar - 2 mag 2027 | 6 | 1 | 1 | ~28-30 km | 3 → 4 |
 | — | Transizione | 3-16 mag 2027 | 2 | | 1 (Race for the Cure) | | |
@@ -110,21 +110,20 @@ Collegati: [profilo](athlete-profile.md) · [piano in corso](training-plan.md) �
 | — | Transizione di fine stagione | 6-26 dic 2027 | 3 | | | | |
 | **P6** | Inverno: prima mezza maratona (RomaOstia) | 27 dic 2027 - fine feb 2028 | ~9 | 1 | 0 | ~38 km | 4 |
 
-**Totale 2027:** 4 macrocicli più l'inizio di P6 (47 settimane, con 2 transizioni e 1 settimana di recupero), **3 gare obiettivo** e **7 gare allenanti**: circa una gara al mese escluso luglio-agosto, una su tre corsa al massimo, gli obiettivi ad almeno 6-8 settimane di distanza (Acea → Tor Vergata 7 settimane, Best Woman → RomaOstia 12).
+**Totale 2027:** 4 macrocicli più l'inizio di P6 (47 settimane, con 2 transizioni e 1 settimana di recupero), **4 gare obiettivo** e **5 gare allenanti** (dal 6/12: Fregene obiettivo, Miguel saltata): circa una gara al mese escluso luglio-agosto, una su tre corsa al massimo, gli obiettivi ad almeno 6-8 settimane di distanza (Acea → Tor Vergata 7 settimane, Best Woman → RomaOstia 12), con un'eccezione voluta: Fregene → Acea 4 settimane, come Roma 5K → Best Woman nel P1.
 
-### P1 · Autunno 2026 (in corso, ultima settimana)
+### P1 · Autunno 2026 ✅ completato
 - **14 settimane**, mesocicli 3+1, 3+1, 1+1, 3+1 (vedi [training-plan.md](training-plan.md)).
-- **Gare:** Roma 5K (8/11) 🎯 ✅ e Best Woman 10K (6/12) 🎯, entrambe "tutta di corsa", senza puntare al tempo.
+- **Gare:** Roma 5K (8/11) 🎯 ✅ 32:28 e Best Woman 10K (6/12) 🎯 ✅ 1:02:24, entrambe tutte di corsa. Alla Best Woman la strategia prudente non è stata seguita: 10 km in soglia in controllo, soglia nuova 6:13/km, VDOT 30.9.
 - **Esce con:** il primo VDOT vero da gara, lungo da 8.5 km, Tempo continuo da 3500 m, forza a corpo libero da 2 mesi.
 
-### Transizione · 7-20 dicembre 2026
-Prima settimana quasi libera (camminate, 1-2 corse brevi se se ne ha voglia), seconda solo lento. Si scrive P2 con il VDOT della 10K e si archivia P1 in `history/2026/`.
-
-### P2 · Inverno: 5K sotto 30'
-- **12 settimane:** 3+1 (base e forza), 3+1 (soglia e ripetute), 2 specifiche + 1 di avvicinamento + 1 di taper (nella bozza del 28/11 gli scarichi si spostano alle sett. 3 e 7, vedi sotto).
-- **Gare:** Corsa di Miguel 10K (17/1) e CorriFregene 10K (14/2) 🏃 **facili, al posto del lungo**; **Acea Water Fun Run 5K (sabato 13/3)** 🎯 **sotto 30'** (6:00/km, VDOT ~30.8).
+### P2 · Inverno: 10K a Fregene e 5K sotto 30' (piano in [training-plan.md](training-plan.md), concordato il 6/12)
+- **Si apre con la transizione** (S15-S16, 7-20 dicembre), deciso il 6/12: prima settimana quasi libera (camminate, una corsa facile, la forza), seconda solo corse facili. Le settimane continuano la numerazione del P1: P2 = S15-S28. Il P1 è archiviato in [history/2026/training-plan-p1.md](history/2026/training-plan-p1.md).
+- **14 settimane:** 2 di transizione, 1 di ripresa, 3+1 (carico e scarico), 2 di sviluppo 10K, taper e Fregene; poi 1 di recupero, 1 di sviluppo 10K, 1 specifica 5K (l'unica: la distanza principale resta la 10K), taper e Acea.
+- **Gare (riviste il 6/12):** **CorriFregene 10K (14/2)** 🎯 il più vicino possibile a 1h; il **sotto 1h** (6:00/km, VDOT 32.3) si tenta solo se i cruise intervals di fine gennaio lo dicono; **Acea Water Fun Run 5K (sabato 13/3)** 🎯 **sotto 30' con margine** (VDOT 30.85; preparazione per ~29:15-29:30). La Corsa di Miguel (17/1) si salta: l'atleta in gara si fa trascinare.
+- **Struttura (6/12):** S15-S16 transizione, S17 ripresa (Natale: lun 21, mer 23, dom 27 sera), S18-S20 carico, **S21 scarico**, S22-S23 sviluppo 10K, S24 taper e Fregene; S25 recupero, S26 sviluppo 10K, S27 specifica 5K, S28 taper e Acea. Si riparte dal livello di fine P1 (3x400 + 3x800, Tempo 3000 m, lungo 8.5 km): Tempo a 3500 m, poi cruise intervals fino a 3x2000; ripetute fino a 4x800; lungo a 10 km prima di Fregene e 10.5 dopo. La bozza del 28/11 qui sotto resta solo come traccia.
 - **Volume:** 20 → ~25 km su 3 giorni; lungo fino a 10-11 km. **Forza 2 volte a settimana** dal 7/12.
-- **Test di prontezza:** Tempo continuo da 3000-3500 m a 6:00/km o meglio, chiuso con margine.
+- **Nessun test di prontezza a parte** (deciso il 6/12): il 3x3 km a 6:00 era il test di P3 e qui avrebbe alzato insieme volume in soglia (3 → 9 km) e passo. Il bersaglio di Fregene lo dicono i cruise intervals di S22-S23 (passo alla FC di soglia ~165); quello dell'Acea lo dà Fregene.
 - **Esce con:** il VDOT della 5K, il volume di ~25 km, il lungo da 10 km.
 - **Le quattro leve** (decise il 22/11/2026, in ordine di priorità; la condizione di base è non fermarsi):
   1. **Sonno:** a letto alle 22:30 tutte le sere, weekend compresi, allarme alle 22:00 per staccare dagli schermi. È il limite più grande, e aiuta anche il peso. Misura: notti sopra le 7h su 30 (ottobre 11).
@@ -242,3 +241,4 @@ Dal 2016 al 2026: 22 stop di 3+ settimane, ~42% del tempo fermo (dettagli in [hi
 - **2026-11-22:** le quattro leve di P2, le tracce del Tempo per P2 e P3, la regola della gradualità.
 - **2026-11-28:** bozza di P2 (scarichi alle sett. 3 e 7, progressioni di lungo, Tempo e ripetute).
 - **2026-11-29:** obiettivi e periodizzazione riuniti in questo piano stagionale.
+- **2026-12-06 (dopo la Best Woman, 1:02:24, VDOT 30.9):** la 10K vale già un 5K in ~29:50, quindi l'Acea resta sotto 30' ma con margine (l'atleta lo vuole sicuro). La CorriFregene (14/2) diventa gara obiettivo: il più vicino possibile a 1h, sotto 1h (~35%) solo se i cruise intervals di fine gennaio lo dicono, senza test a parte; Tor Vergata resta la rete di sicurezza per il sotto 1h. La Corsa di Miguel si salta: in gara l'atleta si fa trascinare, e una 10K a tutta a 4 settimane da Fregene costerebbe una settimana.

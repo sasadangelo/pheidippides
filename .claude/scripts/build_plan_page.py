@@ -1,4 +1,8 @@
-"""Build docs/piano-p1.html: the current plan week by week, with what was done.
+"""Build docs/piano-pN.html: each training period's plan week by week, with what was done.
+
+Periods (PERIODS below): P1 from history/2026/training-plan-p1.md (closed, archived), P2 from
+training-plan.md (current). Plan weeks are numbered continuously across periods (P1 S1-S14,
+P2 S15-S28).
 
 For every plan week (titles and planned km from training-plan.md) it shows the
 activities actually run with the athlete's notes (from training-log/week-N.md),
@@ -6,7 +10,7 @@ the coach's session reviews and the concise weekly review (both from the
 ``## Coach Review`` section of the week file). Plan week SX lives in
 training-log/week-(X+1).md (the sync numbering starts one week earlier).
 
-Every activity also gets a detail page in docs/piano-p1/ (all fields, laps, the
+Every activity also gets a detail page in docs/piano-pN/ (all fields, laps, the
 planned session, the athlete's note and the full coach review), linked from its
 card. The page shows the intensity distribution (easy vs quality, by time and
 km): a lap counts as quality when it belongs to a race, or to an intervals or
@@ -15,11 +19,13 @@ Tempo band); warm-up, recoveries
 (walked or jogged), cool-down, long and easy runs, shakeouts and strides are easy.
 
 Usage:
-    python .claude/scripts/build_plan_page.py
+    python .claude/scripts/build_plan_page.py             # every period
+    python .claude/scripts/build_plan_page.py --period 2  # one period
 """
 
 from __future__ import annotations
 
+import argparse
 import html
 import re
 import sys
@@ -29,11 +35,39 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 LOG_DIR = ROOT / "training-log"
-PLAN = ROOT / "training-plan.md"
 TEMPLATE = Path(__file__).with_name("progress_template.html")
+ZONES = ROOT / ".claude" / "training-zones.yaml"
+
+
+@dataclass
+class Period:
+    """One training period (macrocycle) and its page."""
+
+    number: int
+    plan: Path
+    threshold_sec: int | None  # frozen threshold for a closed period; None = current one from the zones file
+    sub: str
+    races: str
+    race_dates: str
+    pre_week: bool = False  # P1 only: the free runs of August before the plan (S0)
+
+
+PERIODS = {
+    # P1's threshold anchor (6:18/km, Rome 5K) is frozen so the closed plan's easy/quality split doesn't
+    # change when the threshold moves (6:13 from the Best Woman 10K, the P2 anchor in the zones file).
+    1: Period(1, ROOT / "history" / "2026" / "training-plan-p1.md", 378,
+              "Autunno 2026 · 14 settimane: 10 verso la Roma 5K, 4 verso la Best Woman 10K.",
+              "Roma 5K · Best Woman 10K", "8 novembre · 6 dicembre", pre_week=True),
+    2: Period(2, ROOT / "training-plan.md", None,
+              "Inverno 2026-2027 · 14 settimane: 2 di transizione, 8 verso la CorriFregene 10K, 4 verso l'Acea 5K.",
+              "CorriFregene 10K · Acea 5K", "14 febbraio · sabato 13 marzo"),
+}
+
+# Set by configure() for the period being built.
+PERIOD = PERIODS[1]
+PLAN = PERIOD.plan
 OUTPUT = ROOT / "docs" / "piano-p1.html"
 DETAIL_DIR = ROOT / "docs" / "piano-p1"
-ZONES = ROOT / ".claude" / "training-zones.yaml"
 sys.path.insert(0, str(Path(__file__).parent))
 from build_progress import classify as classify_progress  # noqa: E402
 
@@ -76,7 +110,7 @@ class Activity:
 
     @property
     def href(self) -> str:
-        return f"piano-p1/{self.slug}.html"
+        return f"piano-p{PERIOD.number}/{self.slug}.html"
 
 
 @dataclass
@@ -103,6 +137,8 @@ def inline(text: str) -> str:
     def link(match: re.Match[str]) -> str:
         label, target = match.group(1), match.group(2)
         if not target.startswith("http"):
+            while target.startswith("../"):  # the archived plan links back to the repository root
+                target = target[3:]
             target = REPO_URL + target
         return f'<a href="{target}">{label}</a>'
 
@@ -192,11 +228,24 @@ def clock(secs: float) -> str:
 
 
 def threshold_pace() -> int:
+    """The period's threshold (sec/km): frozen for a closed period, else from the zones file."""
+    if PERIOD.threshold_sec:
+        return PERIOD.threshold_sec
     match = re.search(r"threshold_sec_per_km:\s*(\d+)", ZONES.read_text()) if ZONES.exists() else None
     return int(match.group(1)) if match else 375
 
 
-QUALITY_PACE = threshold_pace() + 20  # slow edge of the Tempo band: faster laps in intervals/Tempo are quality
+def configure(number: int) -> None:
+    """Point the module at one period's plan, threshold and output files."""
+    global PERIOD, PLAN, OUTPUT, DETAIL_DIR, QUALITY_PACE
+    PERIOD = PERIODS[number]
+    PLAN = PERIOD.plan
+    OUTPUT = ROOT / "docs" / f"piano-p{number}.html"
+    DETAIL_DIR = ROOT / "docs" / f"piano-p{number}"
+    QUALITY_PACE = threshold_pace() + 20
+
+
+QUALITY_PACE = PERIODS[1].threshold_sec + 20  # slow edge of the Tempo band: faster laps in intervals/Tempo are quality
 
 
 def lap_quality(kind: str, lap: dict[str, str]) -> bool:
@@ -371,7 +420,7 @@ def planned_km(week: Week) -> float | None:
 def week_kind(week: Week, phase: str) -> str:
     if any(classify(a.name) == "race" for a in week.activities) or "Gara" in week.title:
         return "race"
-    if re.search(r"Scarico|Recupero", phase + week.title):
+    if re.search(r"Scarico|Recupero|Transizione|Taper", phase + week.title):
         return "light"
     return "load"
 
@@ -519,7 +568,9 @@ def build() -> str:
     for week in weeks:
         parse_log(week)
     pre = Week(0, "Ripresa prima del piano (24-30 agosto)", "Nessun piano: uscite libere di ripresa prima dell'inizio del 31 agosto.", True)
-    parse_log(pre)
+    if PERIOD.pre_week:
+        parse_log(pre)
+    first = min((w.number for w in weeks), default=1)
     current = next((w.number for w in weeks if not w.done), None)
     template = TEMPLATE.read_text()
     css = template[template.index("<style>") + 7 : template.index("</style>")]
@@ -530,40 +581,44 @@ def build() -> str:
     plan_split = sum((week_split(w) for w in weeks), Split())
     tiles = [
         ("Settimane", f"{done_weeks} / {len(weeks)}", "chiuse sul totale del piano"),
-        ("Km corsi", f"{total_km:.0f}", "S1 → oggi, riscaldamenti inclusi"),
+        ("Km corsi", f"{total_km:.0f}", f"S{first} → oggi, riscaldamenti inclusi"),
         ("Sedute con RPE", str(sessions), "votate a fine corsa"),
-        ("Lento / qualità", plan_split.ratio(), f"per tempo, S1 → oggi · per km {plan_split.ratio(True)}"),
-        ("Gare", "Roma 5K · Best Woman 10K", "8 novembre · 6 dicembre"),
+        ("Lento / qualità", plan_split.ratio() if plan_split.total_s else "—", f"per tempo, S{first} → oggi · per km {plan_split.ratio(True)}" if plan_split.total_s else "nessuna seduta ancora"),
+        ("Gare", PERIOD.races, PERIOD.race_dates),
     ]
     tiles_html = "".join(f'<div class="tile"><div class="k">{k}</div><div class="v">{v}</div><div class="d">{d}</div></div>' for k, v, d in tiles)
-    tiles_html = tiles_html.replace('<div class="v">Roma 5K · Best Woman 10K</div>', '<div class="v" style="font-size:18px">Roma 5K · Best Woman 10K</div>')
+    tiles_html = tiles_html.replace(f'<div class="v">{PERIOD.races}</div>', f'<div class="v" style="font-size:18px">{PERIOD.races}</div>')
     chips = "".join(
         f'<a href="#s{w.number}" class="{"done" if w.done else "now" if w.number == current else ""}">S{w.number}</a>' for w in weeks
-    ) + '<a href="#s0">S0</a>'
-    ordered = sorted(weeks, key=lambda w: w.number, reverse=True)
+    ) + ('<a href="#s0">S0</a>' if PERIOD.pre_week else "")
+    # Weeks up to the current one, newest first; then the weeks still to come, in order.
+    upto = [w for w in weeks if current is None or w.number <= current]
+    ordered = sorted(upto, key=lambda w: w.number, reverse=True) + sorted(
+        (w for w in weeks if current is not None and w.number > current), key=lambda w: w.number)
     body = "\n".join(render_week(w, phases.get(w.number, ""), w.number == current) for w in ordered)
-    body += "\n" + render_week(pre, "", False)
+    if PERIOD.pre_week:
+        body += "\n" + render_week(pre, "", False)
     return f"""<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Training Plan (Period 1)</title>
+<title>Training Plan (Period {PERIOD.number})</title>
 <link rel="icon" href="icon.png">
 <style>{css}</style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <a href="index.html">← Pheidippides</a> · <a href="dashboard.html">Dashboard dei risultati</a> · <a href="progressi.html">Progressi</a>
-    <h1>Training Plan (Period 1)</h1>
-    <p class="sub">Autunno 2026 · 14 settimane: 10 verso la Roma 5K, 4 verso la Best Woman 10K. Per ogni settimana le sedute fatte, le note dell'atleta e il commento del coach.</p>
+    <a href="index.html">← Pheidippides</a> · <a href="dashboard-p{PERIOD.number}.html">Dashboard dei risultati</a> · <a href="progressi.html">Progressi</a>
+    <h1>Training Plan (Period {PERIOD.number})</h1>
+    <p class="sub">{PERIOD.sub} Per ogni settimana le sedute fatte, le note dell'atleta e il commento del coach.</p>
     <nav class="weeks">{chips}</nav>
   </header>
   <div class="tiles">{tiles_html}</div>
   {render_chart(weeks, phases, current)}
 {body}
-  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da training-plan.md e training-log/week-*.md · <a href="dashboard.html">← Dashboard dei risultati</a></p>
+  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da {PLAN.relative_to(ROOT)} e training-log/week-*.md · <a href="dashboard-p{PERIOD.number}.html">← Dashboard dei risultati</a></p>
 </div>
 </body>
 </html>
@@ -681,14 +736,14 @@ def render_detail(act: Activity, week: Week, phase: str, prev: Activity | None, 
 <body>
 <div class="wrap">
   <header>
-    <a href="../piano-p1.html#s{week.number}">← Training Plan (Period 1), settimana S{week.number}</a> · <a href="../dashboard.html">Dashboard dei risultati</a> · <a href="../progressi.html">Progressi</a>
+    <a href="../piano-p{PERIOD.number}.html#s{week.number}">← Training Plan (Period {PERIOD.number}), settimana S{week.number}</a> · <a href="../dashboard-p{PERIOD.number}.html">Dashboard dei risultati</a> · <a href="../progressi.html">Progressi</a>
     <h1>{html.escape(act.name)}</h1>
     <p class="sub"><span class="chip">{label}</span>{when} · {html.escape(week_label)}</p>
   </header>
   <div class="tiles">{tiles_html}</div>
   {"".join(blocks)}
   {nav}
-  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da training-log/week-{week.number + 1}.md e training-plan.md</p>
+  <p class="foot" style="margin-top:28px">Generato il {date.today().isoformat()} · dati da training-log/week-{week.number + 1}.md e {PLAN.relative_to(ROOT)}</p>
 </div>
 </body>
 </html>
@@ -696,15 +751,17 @@ def render_detail(act: Activity, week: Week, phase: str, prev: Activity | None, 
 
 
 def build_details() -> int:
-    """Write one page per activity in docs/piano-p1/; return how many."""
+    """Write one page per activity in docs/piano-pN/; return how many."""
     _, phases, weeks = parse_plan()
     pre = Week(0, "", "", True)
-    for week in [pre, *weeks]:
+    if PERIOD.pre_week:
+        weeks = [pre, *weeks]
+    for week in weeks:
         parse_log(week)
     template = TEMPLATE.read_text()
     css = template[template.index("<style>") + 7 : template.index("</style>")]
     css = css[: css.index("#tip")] + PAGE_CSS
-    pairs = [(a, w) for w in sorted([pre, *weeks], key=lambda w: w.number) for a in w.activities]
+    pairs = [(a, w) for w in sorted(weeks, key=lambda w: w.number) for a in w.activities]
     DETAIL_DIR.mkdir(parents=True, exist_ok=True)
     for old in DETAIL_DIR.glob("*.html"):
         old.unlink()
@@ -717,6 +774,16 @@ def build_details() -> int:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--period", type=int, choices=sorted(PERIODS), help="build one period (default: all)")
+    args = parser.parse_args()
+    for number in [args.period] if args.period else sorted(PERIODS):
+        configure(number)
+        build_period()
+
+
+def build_period() -> None:
+    print(f"Period {PERIOD.number}:")
     OUTPUT.write_text(build())
     print(f"Wrote {OUTPUT}")
     print(f"Wrote {build_details()} session pages in {DETAIL_DIR}")
@@ -728,7 +795,8 @@ def main() -> None:
         total += split
         if split.total_s:
             print(f"  S{week.number}: easy/quality {split.ratio()} by time, {split.ratio(True)} by km")
-    print(f"  S1 -> today: {total.ratio()} by time ({clock(total.easy_s)} / {clock(total.qual_s)}), {total.ratio(True)} by km")
+    first = min((w.number for w in weeks), default=1)
+    print(f"  S{first} -> today: {total.ratio()} by time ({clock(total.easy_s)} / {clock(total.qual_s)}), {total.ratio(True)} by km")
 
 
 if __name__ == "__main__":

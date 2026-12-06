@@ -38,8 +38,9 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 
 ## Obiettivi (dettagli in season-plan.md)
 - Priorità: prima la salute, poi la prestazione
-- Prossimo: Best Woman 10K 2026-12-06, tutta o quasi di corsa
-- Poi: 5K sotto 30' (2027-03-13) · 10K sotto 1h (2027-05-02) · 10K sotto 55' (dic 2027) · prima mezza (feb 2028)
+- Fatto: Roma 5K 32:28 (2026-11-08) · Best Woman 10K 1:02:24, VDOT 30.9 (2026-12-06)
+- Prossimo: CorriFregene 10K 2027-02-14, il più vicino possibile a 1h (bersaglio dai cruise intervals di fine gennaio)
+- Poi: 5K sotto 30' con margine (Acea, 2027-03-13) · 10K sotto 1h (Tor Vergata, 2027-05-02) · 10K sotto 55' (dic 2027) · prima mezza (feb 2028)
 - Successo: stare all'aperto; stare in salute; un'ora per scaricare e dimenticare i problemi; divertirsi a fare il coach di sé stesso; giocare con i numeri; vedere qualche progresso e togliersi qualche soddisfazione competitiva
 
 ## Disponibilità e vita
@@ -75,6 +76,8 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
+- 2026-12-06: ritmi P2 da VDOT 31 e soglia 6:13 (Best Woman): Tempo continuo 6:05-6:25, cruise 5:55-6:15, I invariato 5:35-5:55, R allineate a Daniels con una fascia unica 5:20-5:40 per 200 e 400 (prima i 200 a 5:10-5:30), facile e lungo invariati, FC di soglia 165
+- 2026-12-06: dopo la Best Woman (VDOT 30.9): CorriFregene 14/2 gara obiettivo (il più vicino possibile a 1h; bersaglio dai cruise intervals di fine gennaio, nessun test a parte); Acea 5K sotto 30' con margine; Corsa di Miguel saltata (in gara si fa trascinare)
 - 2026-12-02: limiti di seduta alla Daniels in training-rules: minimo 30' per ogni corsa; M max 110' o 29 km; Tempo continuo ~20' (+ qualche minuto per chiudere i km), oltre si va a Cruise Intervals; recuperi: Interval corsetta pari alla ripetuta o poco meno, Repetition corsetta sulla stessa distanza; le % sul volume settimanale valgono per chi corre 5-7 volte
 - 2026-12-02: soglia come intervallo 6:15-6:22/km, centro 6:18 (Roma 5K), fino alla 10K; fascia Tempo invariata 6:10-6:30
 - 2026-12-02: oltre i 20' di Tempo continuo si va a cruise intervals; il CS li misura leggendo ogni frazione senza i primi 2' e diluendo il lavoro con i recuperi ([coaching-log/week-15](coaching-log/week-15-coaching-notes.md))

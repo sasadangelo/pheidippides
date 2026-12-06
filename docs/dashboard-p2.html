@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Training Plan (Period 2) · Dashboard</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f4f3ef;
+  --surface-1: #fcfcfb;
+  --border: #e2e1dc;
+  --grid: #ebeae6;
+  --axis: #a3a29c;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #77766f;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --neutral: #b9b8b1;
+  --ref: #77766f;
+  --good: #0ca30c; --warning: #fab219; --critical: #d03b3b;
+  --good-text: #006300;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #111110;
+    --surface-1: #1a1a19;
+    --border: #2e2e2b;
+    --grid: #2a2a28;
+    --axis: #5d5c56;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #96958d;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+    --neutral: #55544f;
+    --ref: #96958d;
+    --good-text: #3fbf3f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #111110;
+  --surface-1: #1a1a19;
+  --border: #2e2e2b;
+  --grid: #2a2a28;
+  --axis: #5d5c56;
+  --text-primary: #f0efec;
+  --text-secondary: #c3c2b7;
+  --text-muted: #96958d;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --neutral: #55544f;
+  --ref: #96958d;
+  --good-text: #3fbf3f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+header { margin-bottom: 20px; }
+header a { color: var(--text-secondary); font-size: 13px; }
+h1 { font-size: 26px; margin: 6px 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--text-secondary); margin: 0; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 0; font-size: 13px; }
+nav.toc a { color: var(--text-secondary); text-decoration: none; border-bottom: 1px solid var(--border); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0 28px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.tile .k { font-size: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.04em; }
+.tile .v { font-size: 28px; font-weight: 650; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.tile .d { font-size: 12.5px; color: var(--text-secondary); }
+.tile .tag { display: inline-block; font-size: 11px; color: var(--text-muted); margin-left: 4px; }
+section { margin-top: 36px; }
+h2 { font-size: 19px; margin: 0 0 4px; }
+.lead { color: var(--text-secondary); margin: 0 0 14px; max-width: 75ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 14px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px 10px; min-width: 0; }
+.card h3 { font-size: 14px; margin: 0; }
+.card .hint { font-size: 12.5px; color: var(--text-secondary); margin: 2px 0 8px; }
+.card .read { font-size: 13px; color: var(--text-primary); border-top: 1px solid var(--grid); margin-top: 6px; padding-top: 8px; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px; border: 1px solid var(--border); color: var(--text-secondary); margin-left: 6px; vertical-align: 1px; }
+.badge.decide { color: var(--good-text); border-color: currentColor; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--text-secondary); margin: 0 0 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.legend i.dot { border-radius: 50%; }
+.legend i.hollow { background: transparent !important; border: 2px solid var(--text-secondary); border-radius: 50%; }
+.legend i.line { height: 0; width: 16px; border-top: 2px dashed var(--ref); border-radius: 0; }
+.chart { width: 100%; position: relative; }
+.chart svg { display: block; overflow: visible; }
+.chart text { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tw { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child, th.l, td.l { text-align: left; }
+th { color: var(--text-secondary); font-weight: 600; font-size: 12px; }
+details { margin-top: 8px; }
+summary { cursor: pointer; color: var(--text-secondary); font-size: 13px; }
+.foot { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; }
+#tip {
+  position: fixed; pointer-events: none; z-index: 10; max-width: 260px;
+  background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px;
+  font-size: 12.5px; line-height: 1.45; box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+#tip b { font-weight: 650; }
+#tip .m { color: var(--text-secondary); }
+
+a { color: var(--s1); }
+.hl { font-weight: 650; color: var(--text-primary); }
+.ok, .ok-h { color: var(--good-text); } .ok-h, .warn-h { font-weight: 650; }
+.warn, .warn-h, .part { color: var(--s2); }
+.ko { color: var(--critical); font-weight: 700; }
+.todo, .mut { color: var(--text-muted); }
+.alert { border-left: 3px solid var(--warning); background: var(--surface-1); padding: 8px 12px; border-radius: 6px; margin: 8px 0; font-size: 13px; }
+.bar { display: inline-block; width: 90px; height: 7px; background: var(--grid); border-radius: 4px; vertical-align: 1px; margin-left: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; border-radius: 4px; background: var(--s1); }
+.bar i.dim { opacity: .45; } .bar i.b2 { background: var(--s5); } .bar i.b3 { background: var(--s3); }
+.coach p { margin: 0 0 12px; max-width: 80ch; } .coach .hl, .coach .warn-h, .coach .ok-h { display: inline-block; margin-bottom: 2px; }
+.next ul { margin: 6px 0 0; padding-left: 20px; } .next li { margin: 4px 0; color: var(--text-secondary); }
+.kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 6px 18px; font-size: 13.5px; }
+.kv div span:first-child { color: var(--text-secondary); }
+td.l:not(:first-child) { white-space: normal; min-width: 160px; }
+.radar { max-width: 760px; margin: 0 auto; }
+header .nav-links { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 6px; }
+.irs { display: grid; gap: 7px; margin-top: 6px; }
+.ir { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text-muted); font-size: 12px; }
+.ir .bl { width: 30px; }
+.ib { position: relative; flex: 1; height: 9px; border-radius: 99px; background: var(--s2); }
+.ib i { position: absolute; inset: 0 auto 0 0; border-radius: 99px 0 0 99px; background: var(--s3); }
+.ib em { position: absolute; left: 80%; top: -3px; bottom: -3px; border-left: 2px dashed var(--text-primary); }
+.ir .iv { width: 44px; text-align: right; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+.ir:hover .bl { color: var(--s1); }
+.sedute-links a { color: inherit; text-decoration: underline dotted; }
+
+.btnbar { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 4px; }
+.btn { display: inline-block; padding: 9px 16px; border-radius: 10px; border: 1.5px solid var(--s1); color: var(--s1); background: var(--surface-1); font-weight: 600; font-size: 14px; text-decoration: none; }
+.btn:hover { background: var(--s1); color: var(--surface-1); }
+.btn.primary { background: var(--s1); color: #fff; }
+.btn.primary:hover { filter: brightness(1.1); }
+details.more { margin-top: 6px; border-top: 1px solid var(--grid); padding-top: 6px; }
+details.more > summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--s1); list-style: none; padding: 2px 0; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "▸ "; }
+details.more[open] > summary::before { content: "▾ "; }
+details.more .read { border-top: 0; margin-top: 4px; padding-top: 0; }
+details.more.how { border-top: 0; margin: -8px 0 14px; padding-top: 0; }
+details.more.how .lead { margin: 4px 0 0; font-size: 13.5px; }
+.coach details.more { margin-top: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="nav-links"><a href="index.html">← Pheidippides</a></div>
+    <h1>Training Plan (Period 2) · Dashboard</h1>
+    <p class="sub">CorriFregene 10K (14 feb) + Acea 5K (13 mar) · S15, transizione · aggiornato al 6 dicembre 2026</p>
+    <div class="btnbar"><a class="btn primary" href="progressi.html">📈 Progressi per tipo di seduta →</a><a class="btn" href="piano-p2.html">🗓️ Settimana per settimana →</a></div>
+    <nav class="toc"><a href="#piano">Piano</a><a href="#volume">Volume</a><a href="#ritmi">Ritmi</a><a href="#coach">Commento</a><a href="#prossime">Prossime sedute</a></nav>
+  </header>
+
+  <div class="tiles"><div class="tile"><div class="k">CorriFregene 10K</div><div class="v">~1h</div><div class="d">14/2 · sotto 1h se i cruise lo dicono</div></div><div class="tile"><div class="k">Acea 5K</div><div class="v">&lt;30'</div><div class="d">13/3 · con margine</div></div><div class="tile"><div class="k">Settimana</div><div class="v">S15</div><div class="d">1 di 14 · transizione</div></div><div class="tile"><div class="k">Soglia di partenza</div><div class="v">6:13</div><div class="d">/km · FC ~165 · VDOT 30.9</div></div><div class="tile"><div class="k">Si riparte da</div><div class="v">8.5 km</div><div class="d">lungo · Tempo 3000 m · 3x400+3x800</div></div></div>
+
+  <section id="piano">
+    <h2>Piano <span class="badge decide">concordato il 6/12</span></h2>
+    <p class="lead">14 settimane per la 10K, la distanza principale: transizione, carico verso Fregene, poi recupero, una sola settimana specifica 5K e l'Acea.</p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">Si riparte dal livello di fine P1 (3x400 + 3x800, Tempo 3000 m, lungo 8.5 km), con una sola novità a settimana. Il Tempo sale a 3500 m, poi diventa cruise intervals (2x2500 → 3x2000); le ripetute arrivano a 4x800; il lungo a 10 km prima di Fregene e 10.5 dopo. Il bersaglio di Fregene si decide dal passo dei cruise di S22-S23 alla FC ~165: 6:03 o meglio → sotto 1h; 6:04-6:08 → ~1:00:30-1:01; più lento → ~1:01-1:02. La Corsa di Miguel (17/1) si salta. Il P1 è nel <a href="dashboard-p1.html">Training Plan (Period 1)</a>.</p></details>
+    <div class="grid2" style="grid-template-columns:1fr">
+      <div class="card">
+        <h3>Fasi <span class="badge">0 su 10 completate</span></h3>
+        <details class="more"><summary>Vedi le fasi</summary><div class="tw"><table><thead><tr><th class="l">Fase</th><th class="l">Settimane</th><th class="l">Stato</th><th class="l">Note</th></tr></thead><tbody><tr><td class="l">A — Transizione</td><td class="l">S15-S16</td><td class="l">● in corso</td><td class="l">recupero dopo la Best Woman</td></tr><tr><td class="l">B — Ripresa</td><td class="l">S17</td><td class="l">—</td><td class="l">Natale: lun 21, mer 23, dom 27 sera</td></tr><tr><td class="l">C — Carico</td><td class="l">S18-S20</td><td class="l">—</td><td class="l">Tempo 3500 m, lungo 9 km, primi cruise 2x2500</td></tr><tr><td class="l">D — Scarico</td><td class="l">S21</td><td class="l">—</td><td class="l">volume -25%</td></tr><tr><td class="l">E — Sviluppo 10K</td><td class="l">S22-S23</td><td class="l">—</td><td class="l">lungo 10 km, cruise 3x2000: decidono il bersaglio</td></tr><tr><td class="l">F — Taper Gara 1</td><td class="l">S24</td><td class="l">—</td><td class="l">dom 14/2 CorriFregene 10K</td></tr><tr><td class="l">G — Recupero</td><td class="l">S25</td><td class="l">—</td><td class="l">solo facile</td></tr><tr><td class="l">H — Sviluppo 10K</td><td class="l">S26</td><td class="l">—</td><td class="l">lungo 10.5 km</td></tr><tr><td class="l">I — Specifica 5K</td><td class="l">S27</td><td class="l">—</td><td class="l">1000 m a ritmo 5K, l'unica settimana</td></tr><tr><td class="l">J — Taper Gara 2</td><td class="l">S28</td><td class="l">—</td><td class="l">sab 13/3 Acea 5K</td></tr></tbody></table></div></details>
+      </div>
+    </div>
+    <p class="alert">⚠ Fascia plantare sx, sotto l'arco: ~1/10 dopo la 10K, semaforo verde (<a href="https://github.com/sasadangelo/pheidippides/blob/main/health-log/pain-log.md">registro dei dolori</a>). Decidono i primi passi del 7/12.</p>
+  </section>
+
+  <section id="volume">
+    <h2>Volume settimanale</h2>
+    <p class="lead">Contorno tratteggiato = km pianificati (gare incluse); le barre piene arrivano con le settimane corse.</p>
+    <div class="card"><div class="chart"><svg viewBox="0 0 900 300" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Volume settimanale pianificato del P2">
+<line x1="60" y1="250.0" x2="880" y2="250.0" style="stroke:var(--grid)" stroke-width="1"/><text x="54" y="254.0" text-anchor="end" style="fill:var(--text-muted)" font-size="11">0</text>
+<line x1="60" y1="212.5" x2="880" y2="212.5" style="stroke:var(--grid)" stroke-width="0.5" stroke-dasharray="3,3"/><text x="54" y="216.5" text-anchor="end" style="fill:var(--text-muted)" font-size="11">5</text>
+<line x1="60" y1="175.0" x2="880" y2="175.0" style="stroke:var(--grid)" stroke-width="0.5" stroke-dasharray="3,3"/><text x="54" y="179.0" text-anchor="end" style="fill:var(--text-muted)" font-size="11">10</text>
+<line x1="60" y1="137.5" x2="880" y2="137.5" style="stroke:var(--grid)" stroke-width="0.5" stroke-dasharray="3,3"/><text x="54" y="141.5" text-anchor="end" style="fill:var(--text-muted)" font-size="11">15</text>
+<line x1="60" y1="100.0" x2="880" y2="100.0" style="stroke:var(--grid)" stroke-width="0.5" stroke-dasharray="3,3"/><text x="54" y="104.0" text-anchor="end" style="fill:var(--text-muted)" font-size="11">20</text>
+<line x1="60" y1="62.5" x2="880" y2="62.5" style="stroke:var(--grid)" stroke-width="0.5" stroke-dasharray="3,3"/><text x="54" y="66.5" text-anchor="end" style="fill:var(--text-muted)" font-size="11">25</text>
+<rect x="81.0" y="220.0" width="35.9" height="30.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S15 (7-13 dic) · piano ~4 km · transizione</title></rect>
+<text x="98.9" y="214.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">4</text>
+<text x="98.9" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S15</text>
+<text x="98.9" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">transizione</text>
+<rect x="138.8" y="145.0" width="35.9" height="105.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S16 (14-20 dic) · piano ~14 km · transizione</title></rect>
+<text x="156.8" y="139.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">14</text>
+<text x="156.8" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S16</text>
+<text x="156.8" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">transizione</text>
+<rect x="196.7" y="122.5" width="35.9" height="127.5" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S17 (21-27 dic) · piano ~17 km · ripresa</title></rect>
+<text x="214.6" y="116.5" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">17</text>
+<text x="214.6" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S17</text>
+<text x="214.6" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">ripresa</text>
+<rect x="254.6" y="100.0" width="35.9" height="150.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S18 (28 dic-3 gen) · piano ~20 km</title></rect>
+<text x="272.5" y="94.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">20</text>
+<text x="272.5" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S18</text>
+<rect x="312.4" y="100.0" width="35.9" height="150.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S19 (4-10 gen) · piano ~20 km</title></rect>
+<text x="330.4" y="94.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">20</text>
+<text x="330.4" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S19</text>
+<rect x="370.3" y="85.0" width="35.9" height="165.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S20 (11-17 gen) · piano ~22 km</title></rect>
+<text x="388.2" y="79.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">22</text>
+<text x="388.2" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S20</text>
+<rect x="428.1" y="122.5" width="35.9" height="127.5" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S21 (18-24 gen) · piano ~17 km · scarico</title></rect>
+<text x="446.1" y="116.5" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">17</text>
+<text x="446.1" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S21</text>
+<text x="446.1" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">scarico</text>
+<rect x="486.0" y="85.0" width="35.9" height="165.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S22 (25-31 gen) · piano ~22 km</title></rect>
+<text x="503.9" y="79.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">22</text>
+<text x="503.9" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S22</text>
+<rect x="543.8" y="70.0" width="35.9" height="180.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S23 (1-7 feb) · piano ~24 km · picco</title></rect>
+<text x="561.8" y="64.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">24</text>
+<text x="561.8" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S23</text>
+<text x="561.8" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">picco</text>
+<rect x="601.7" y="122.5" width="35.9" height="127.5" rx="3" style="fill:var(--s2);stroke:var(--s2)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S24 (8-14 feb) · piano ~17 km · 🏁10K</title></rect>
+<text x="619.6" y="116.5" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">17</text>
+<text x="619.6" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S24</text>
+<text x="619.6" y="280" text-anchor="middle" style="fill:var(--s2)" font-size="10">🏁10K</text>
+<rect x="659.6" y="122.5" width="35.9" height="127.5" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S25 (15-21 feb) · piano ~17 km · recupero</title></rect>
+<text x="677.5" y="116.5" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">17</text>
+<text x="677.5" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S25</text>
+<text x="677.5" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">recupero</text>
+<rect x="717.4" y="70.0" width="35.9" height="180.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S26 (22-28 feb) · piano ~24 km · picco</title></rect>
+<text x="735.4" y="64.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">24</text>
+<text x="735.4" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S26</text>
+<text x="735.4" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">picco</text>
+<rect x="775.3" y="100.0" width="35.9" height="150.0" rx="3" style="fill:var(--s1);stroke:var(--s1)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S27 (1-7 mar) · piano ~20 km · spec. 5K</title></rect>
+<text x="793.2" y="94.0" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">20</text>
+<text x="793.2" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S27</text>
+<text x="793.2" y="280" text-anchor="middle" style="fill:var(--text-muted)" font-size="10">spec. 5K</text>
+<rect x="833.1" y="122.5" width="35.9" height="127.5" rx="3" style="fill:var(--s2);stroke:var(--s2)" fill-opacity="0.10" stroke-dasharray="4,3" stroke-width="1.5"><title>S28 (8-14 mar) · piano ~17 km · 🏁5K</title></rect>
+<text x="851.1" y="116.5" text-anchor="middle" style="fill:var(--text-secondary)" font-size="11">17</text>
+<text x="851.1" y="266" text-anchor="middle" style="fill:var(--text-muted)" font-size="11">S28</text>
+<text x="851.1" y="280" text-anchor="middle" style="fill:var(--s2)" font-size="10">🏁5K</text>
+</svg></div></div>
+  </section>
+
+  <section id="ritmi">
+    <h2>Ritmi <span class="badge decide">decisione</span></h2>
+    <p class="lead">Dalla Best Woman (VDOT 31): si sposta solo il Tempo, di 5"/km; le ripetute R hanno una fascia unica.</p>
+    <div class="card"><details class="more"><summary>Vedi le fasce</summary><div class="tw"><table><thead><tr><th class="l">Seduta</th><th class="l">Fascia</th><th class="l">Note</th></tr></thead><tbody><tr><td class="l">Ripetute 200 e 400 (R)</td><td class="l"><b>5:20-5:40/km</b></td><td class="l">fascia unica come in Daniels</td></tr><tr><td class="l">Ripetute 800 (I)</td><td class="l"><b>5:35-5:55/km</b></td><td class="l">recupero 4' → 3'30" → 3'</td></tr><tr><td class="l">Ripetute 1000 a ritmo 5K</td><td class="l"><b>5:45-6:05/km</b></td><td class="l">solo S27-S28</td></tr><tr><td class="l">Tempo continuo</td><td class="l"><b>6:05-6:25/km</b></td><td class="l">soglia 6:13, FC ~165</td></tr><tr><td class="l">Cruise intervals</td><td class="l"><b>5:55-6:15/km</b></td><td class="l">jog 1'-1'30"</td></tr><tr><td class="l">Corsa facile</td><td class="l"><b>7:35-8:13/km</b></td><td class="l">FC ≤150, decide la FC</td></tr><tr><td class="l">Lungo</td><td class="l"><b>7:15-7:40/km</b></td><td class="l">FC ~148-150, tetto 155</td></tr></tbody></table></div></details></div>
+  </section>
+
+  <section id="coach">
+    <h2>Commento del coach</h2>
+    <div class="card coach" style="padding-top:16px">
+      <p><span class="ok-h">6/12 · Si parte:</span><br>
+      il P1 si chiude con la Best Woman in <span class="hl">1:02:24</span> e la soglia a 6:13/km. Il P2 riparte da lì, una cosa alla volta, e punta alla CorriFregene il più vicino possibile all'ora. Prima però due settimane per assorbire la gara.</p>
+      <p><span class="warn-h">Da tenere d'occhio:</span><br>
+      la fascia plantare ai primi passi del mattino: decide lei quando torna la corsa.</p>
+    </div>
+  </section>
+
+  <section id="prossime">
+    <h2>Prossime sedute — S15, transizione (7-13 dicembre)</h2>
+    <div class="card next">
+      <ul>
+        <li><span class="hl">Lunedì 7</span> — Riposo. Primi passi: com'è la fascia sotto l'arco? Prova del pollice sul mesopiede.</li>
+        <li>Martedì 8 o mercoledì 9 — Corsa facile 30', FC ≤150, passi corti; se la fascia non è a posto, solo camminata.</li>
+        <li>Mercoledì 9 o giovedì 10 — Forza (strength coach): parte alta e core.</li>
+        <li>Domenica 13 — Corsa facile 30', facoltativa: decidi tu.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot" style="margin-top:28px">Generato il 2026-12-06 · dati da training-plan.md e training-log/week-*.md · <a href="dashboard-p1.html">Training Plan (Period 1) · Dashboard</a></p>
+</div>
+</body>
+</html>

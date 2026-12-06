@@ -19,6 +19,8 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[2]
 LOG_DIR = ROOT / "training-log"
 PLAN = ROOT / "training-plan.md"
+# Plan weeks are numbered continuously across plans (P1 S1-S14, P2 S15-S28), so all of them are read.
+PLANS = [ROOT / "history" / "2026" / "training-plan-p1.md", PLAN]
 TEMPLATE = Path(__file__).with_name("progress_template.html")
 OUTPUT = ROOT / "docs" / "progressi.html"  # published with the site (GitHub Pages)
 
@@ -238,25 +240,26 @@ def weekly(activities: list[dict[str, Any]]) -> list[dict[str, Any]]:
 # 800 m 5:35-5:55 (mid 5:45).
 # They override the band written in the plan for each week (e.g. 400 m at 5:10-5:30 in S7-S8).
 FIXED_REP_TARGETS = {
-    "200": [5 * 60 + 10, 5 * 60 + 30],
+    # P2 (2026-12-06): one Repetition band for 200 and 400, as in Daniels (P1 had 200s at 5:10-5:30).
+    "200": [5 * 60 + 20, 5 * 60 + 40],
     "400": [5 * 60 + 20, 5 * 60 + 40],
     "800": [5 * 60 + 35, 5 * 60 + 55],
 }
 
-# Current continuous Tempo band (decided 2026-11-22), applied to every Tempo session like the rep bands.
-TEMPO_BAND = [6 * 60 + 15, 6 * 60 + 35]
+# Current continuous Tempo band (P2, 2026-12-06: threshold 6:13 from the Best Woman 10K),
+# applied to every Tempo session like the rep bands.
+TEMPO_BAND = [6 * 60 + 5, 6 * 60 + 25]
 
 WEEK_RE = re.compile(r"^###.*Settimana (\d+)")
 REP_TARGET_RE = re.compile(r"\d+\s*x\s*(\d+)m\s*@\s*(\d+):(\d{2})-(\d+):(\d{2})/km")
 
 
 def plan_rep_targets() -> dict[int, dict[str, list[int]]]:
-    """Planned pace band (sec/km) per rep distance, per plan week, from training-plan.md."""
+    """Planned pace band (sec/km) per rep distance, per plan week, from the plans (P1 archived and current)."""
     targets: dict[int, dict[str, list[int]]] = {}
     week = None
-    if not PLAN.exists():
-        return targets
-    for line in PLAN.read_text(encoding="utf-8").splitlines():
+    lines = [l for plan in PLANS if plan.exists() for l in plan.read_text(encoding="utf-8").splitlines()]
+    for line in lines:
         m = WEEK_RE.match(line)
         if m:
             week = int(m.group(1))
