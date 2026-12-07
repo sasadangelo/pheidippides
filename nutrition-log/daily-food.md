@@ -2,14 +2,20 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-06 — in corso (parziale, nessuno score) ~1.720 kcal fino alla merenda | P 58 g, C 268 g, G 46 g | giorno di gara, baseline prima del deficit dal 2026-12-07
+## 2026-12-07 — in corso (parziale, nessuno score) ~230 kcal fino alla colazione | P 10 g, C 48 g, G 1 g | primo giorno del deficit (target 1.970) e della prova di diario completo; riposo (S15, transizione)
+
+- Colazione: caffè, senza zucchero (assunto) + yogurt ai frutti di bosco 200 g (126 kcal da etichetta, riferito) + 1 banana (~120 g, media assunta) — ~230 kcal (P 10 g, C 48 g, G 1 g)
+- Note: giornata in corso; frutta presente (banana, frutti di bosco nello yogurt); nessun allenamento Garmin previsto (riposo)
+
+## 2026-12-06 — 2.610 kcal (target 1.970, baseline) | P 93 g, C 346 g, G 95 g | score 63/100 | giorno di gara (Best Woman 10K), baseline prima del deficit dal 2026-12-07
 
 - Colazione pre-gara: 2 fette di pane bianco tostato (~50 g, assunto) + miele (~20 g, assunto) + caffè + acqua con sali (senza etichetta, non conteggiata) — ~195 kcal (P 5 g, C 42 g, G 2 g)
 - Dopo la gara (ristoro): 4 pizzette rosse piccole (~35-40 g l'una, assunte) + 1 crostatina piccola (~50 g, assunta) — ~610 kcal (P 13 g, C 84 g, G 24 g)
 - A casa: 1 banana — ~105 kcal (P 1 g, C 27 g, G 0 g)
 - Pranzo: pasta al sugo di pomodoro (~100 g secca, ~1 cucchiaio d'olio, assunti) + un pezzettino di petto di pollo (~60 g cotto, assunto) + piselli (~100 g cotti, un filo d'olio, assunti) — ~705 kcal (P 38 g, C 88 g, G 20 g)
 - Merenda: 1 banana — ~105 kcal (P 1 g, C 27 g, G 0 g)
-- Note: cena da aggiungere; carboidrati ottimi per il giorno di gara, proteine circa metà del target (117 g); frutta (2 banane) e verdura/legumi (piselli) presenti; nessun alcol; Garmin Best Woman 10K 760 kcal + riscaldamento 115 kcal (contesto, non sommati al target)
+- Cena: 3 toast con pancetta e sottiletta (6 fette di pan bauletto ~150 g, ~60 g di pancetta, 3 sottilette ~60 g, senza grassi in cottura, assunti) + una manciata di semi di zucca (~20 g, come il 2/12) — ~890 kcal (P 35 g, C 78 g, G 49 g)
+- Note: score indicativo (giorno di gara, target del deficit solo di riferimento); carboidrati alti come serve dopo una 10K, grassi sopra (pancetta, sottiletta, ristoro), proteine sotto (93 g su 117); frutta (2 banane) e verdura/legumi (piselli) presenti, cena senza verdura; nessun alcol; Garmin Best Woman 10K 760 kcal + riscaldamento 115 kcal (contesto, non sommati al target)
 
 ## 2026-12-05 — 1.335 kcal (target 1.970, baseline) | P 86 g, C 79 g, G 75 g | score 64/100 | vigilia di gara, baseline
 

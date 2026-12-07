@@ -39,7 +39,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 ## Obiettivi (dettagli in season-plan.md)
 - Priorità: prima la salute, poi la prestazione
 - Fatto: Roma 5K 32:28 (2026-11-08) · Best Woman 10K 1:02:24, VDOT 30.9 (2026-12-06)
-- Prossimo: CorriFregene 10K 2027-02-14, il più vicino possibile a 1h (bersaglio dai cruise intervals di fine gennaio)
+- Prossimo: CorriFregene 10K 2027-02-14, il più vicino possibile a 1h (bersaglio dal test dei 7' del 9/2, +5%; controllo dai cruise di fine gennaio)
 - Poi: 5K sotto 30' con margine (Acea, 2027-03-13) · 10K sotto 1h (Tor Vergata, 2027-05-02) · 10K sotto 55' (dic 2027) · prima mezza (feb 2028)
 - Successo: stare all'aperto; stare in salute; un'ora per scaricare e dimenticare i problemi; divertirsi a fare il coach di sé stesso; giocare con i numeri; vedere qualche progresso e togliersi qualche soddisfazione competitiva
 
@@ -76,6 +76,7 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
+- 2026-12-07: torna il test dei 7' del 2017 (Pizzolato): prova generale mar 19/1 (S21, al posto delle ripetute), test vero mar 9/2 (S24, al posto dei 4x400); ritmo gara = passo del test + 5%; strategia km 1-2 a +10", km 3-8 a ritmo gara (controllo FC al km 5), km 9-10 a caccia; i cruise di S23 fanno da controllo; shakeout del giovedì invariato
 - 2026-12-06: ritmi P2 da VDOT 31 e soglia 6:13 (Best Woman): Tempo continuo 6:05-6:25, cruise 5:55-6:15, I invariato 5:35-5:55, R allineate a Daniels con una fascia unica 5:20-5:40 per 200 e 400 (prima i 200 a 5:10-5:30), facile e lungo invariati, FC di soglia 165
 - 2026-12-06: dopo la Best Woman (VDOT 30.9): CorriFregene 14/2 gara obiettivo (il più vicino possibile a 1h; bersaglio dai cruise intervals di fine gennaio, nessun test a parte); Acea 5K sotto 30' con margine; Corsa di Miguel saltata (in gara si fa trascinare)
 - 2026-12-02: limiti di seduta alla Daniels in training-rules: minimo 30' per ogni corsa; M max 110' o 29 km; Tempo continuo ~20' (+ qualche minuto per chiudere i km), oltre si va a Cruise Intervals; recuperi: Interval corsetta pari alla ripetuta o poco meno, Repetition corsetta sulla stessa distanza; le % sul volume settimanale valgono per chi corre 5-7 volte

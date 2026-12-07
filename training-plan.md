@@ -4,7 +4,7 @@
 ## Obiettivi
 
 - **Gara 1**: CorriFregene 10K — **14 febbraio 2027** (domenica, ore 8:45, piatta)
-  - Obiettivo: **il più vicino possibile a 1h**. Il **sotto 1h** (6:00/km, VDOT 32.3) si tenta solo se i cruise intervals di S22-S23 lo dicono (tabella sotto). Nessun test a parte. Valgono distanza GPS e tempo dell'orologio
+  - Obiettivo: **il più vicino possibile a 1h**. Il **sotto 1h** (6:00/km, VDOT 32.3) si tenta solo se il **test dei 7'** del martedì di gara lo dice, con il controllo dei cruise di S23 (tabelle sotto). Valgono distanza GPS e tempo dell'orologio
 - **Gara 2**: Acea Water Fun Run 5K — **sabato 13 marzo 2027** (non competitiva, weekend della Maratona di Roma)
   - Obiettivo: **sotto 30' con margine** (la Best Woman vale già un 5K in ~29:50; ci si arriva preparati per ~29:15-29:30). Conta il tempo ai 5.00 km del Garmin (nel 2026 il percorso misurava 4.87 km)
 - **La distanza principale resta la 10K**: ci si allena per quella, con **una sola settimana specifica per la 5K** (S27)
@@ -36,6 +36,7 @@ Dalla Best Woman 10K (VDOT 31; soglia dal passo medio Garmin di una gara di ~60'
 | **Corsa facile / recupero** | **7:35-8:13/km** | FC ≤150: se sale si rallenta, decide la FC non il passo |
 | **Lungo** | **7:15-7:40/km** | Governato dalla FC: intorno a 148-150, tetto 155 |
 | **Allunghi** | rilassati, ~80 m | 4-6 alla fine di una corsa facile, solo se la fascia è tranquilla al mattino |
+| **Test 7'** (S21, S24) | **a tutta, regolare** | Nessuna finestra di passo: il primo minuto controllato, l'ultimo a tutta. Il passo medio dà il ritmo gara (+5%) |
 | **Riscaldamento/Defaticamento** | ~8:00/km | |
 
 **FC di riferimento** (6 dicembre: FC max 185, riposo 55 (media 7 giorni), metodo Karvonen; FC di soglia ~165, alla Best Woman 167 dal polso):
@@ -48,15 +49,31 @@ Dalla Best Woman 10K (VDOT 31; soglia dal passo medio Garmin di una gara di ~60'
 | Z4 (85-93% HRR) | 166-176 | Sopra soglia: fine delle frazioni di soglia, ripetute 800 |
 | Z5 (93-100% HRR) | 176-185 | Ripetute brevi, volate |
 
-**Il bersaglio di Fregene** si decide dopo il cruise 3x2000 di S23 (venerdì 5/2), dal passo medio delle frazioni con la FC intorno a 165 (non oltre 168 in media):
+**Il bersaglio di Fregene** viene dal **test dei 7'** (lo strumento dell'atleta nel 2017, deciso il 7/12), con il controllo dei cruise di S23.
 
-| Passo medio dei cruise a FC ~165 | Fregene |
+- **Il test**: 2 km di riscaldamento con 4 allunghi, poi **7' a tutta** sulla ciclabile dal Ponte 2 Giugno lungo il Lungomare della Salute (3-4 km senza attraversamenti; il riscaldamento parte in Villa e ne esce in tempo per arrivare al ponte alla fine), il più regolari possibile (il primo minuto controllato, l'ultimo a tutta), poi defaticamento. Sull'orologio il riscaldamento resta di 2 km: l'atleta esce dalla Villa in tempo per chiuderli sul ponte (si prova nei Tempo e nei cruise sullo stesso tragitto); se serve, un breve stop prima del via. Stesso tratto e stesso verso in S21 e S24; il vento si annota. Il passo medio è la velocità di riferimento (≈ vVO2max, Pizzolato). **Prova generale martedì 19/1 (S21)**, perché in settimana di gara non si fa niente di nuovo e dosare 7' a tutta si impara; **test vero martedì 9/2 (S24)**, cinque giorni prima della gara come nel 2017. Solo con la fascia plantare tranquilla ai primi passi e i segnali del mattino in ordine; altrimenti le ripetute del piano.
+- **Ritmo gara = passo del test + 5%** (la regola dell'atleta dal 2017: test a 5:16 → 5:32). Al Trofeo S. Ippolito (1/10/2017) i km 1-2 sono andati a 5:29 e 5:24 invece che 10" sopra, e la gara è calata fino a 5:49 al km 9 (media 5:37, +6.5%): il +5% vale se si rispetta la partenza. **Il test del 2017 era sullo sterrato della Villa**, più lento della strada: su asfalto il test esce più veloce e il +5% potrebbe dare un ritmo gara troppo ottimista. Il rapporto su strada si verifica con la prova di S21 contro la soglia dei cruise di S20 e S22 (alla Best Woman ritmo gara = soglia); se esce più del 5%, vale quello.
+
+| Test 7' | Ritmo gara (+5%) | Km 1-2 (+10") | Fregene |
+|---|---|---|---|
+| 5:35/km | 5:52 | 6:02 | ~58:50 |
+| 5:40/km | 5:57 | 6:07 | ~59:40 |
+| 5:45/km | 6:02 | 6:12 | ~1:00:30 |
+| 5:50/km | 6:08 | 6:18 | ~1:01:20 (≈ Best Woman) |
+
+La prova di S21 dice dove si è a metà strada, non decide il bersaglio.
+
+**Il controllo dei cruise** (3x2000 di S23, venerdì 5/2): il passo medio delle frazioni con la FC intorno a 165 (non oltre 168 in media) dice dove sta la soglia.
+
+| Passo medio dei cruise a FC ~165 | Cosa dice |
 |---|---|
-| 6:03/km o meglio | si parte per il **sotto 1h** (6:00/km) |
-| 6:04-6:08/km | bersaglio **~1:00:30-1:01** |
+| 6:03/km o meglio | il **sotto 1h** è alla portata |
+| 6:04-6:08/km | **~1:00:30-1:01** |
 | più lento di 6:08/km | **~1:01-1:02**, migliorarsi rispetto alla Best Woman |
 
-La strategia di gara (partenza, parziali, controlli di FC) si scrive nella settimana di gara, come per la Best Woman.
+Se test e cruise dicono la stessa cosa, si parte convinti. Se il test dice molto di più, i km 3-8 vanno al ritmo dei cruise e la riserva si spende nella caccia finale.
+
+**Strategia** (la stessa del 2017, ritoccata con la Best Woman): **km 1-2 a ritmo gara +10"**, con la finestra dell'orologio su quel passo, perché in griglia ci si fa trascinare (nel km 1 si guarda il passo, non la FC al polso, che al freddo legge bassa); **km 3-8 a ritmo gara**, con un controllo al km 5 (FC sopra 168 → qualche secondo in meno); **km 9-10 a caccia** di chi sta davanti. Si rifinisce nella settimana di gara (Race), con la logistica.
 
 **Criterio di regolarità** (ripetute, Tempo e cruise): le frazioni entro 2-3" l'una dall'altra, l'ultima veloce come la prima. Regolari → la seduta successiva nella metà veloce della fascia; calo di 3-4" nelle ultime → nella metà lenta.
 
@@ -69,9 +86,9 @@ La strategia di gara (partenza, parziali, controlli di FC) si scrive nella setti
 | 1 | S15-S16, 7-20 dic | **A** — Transizione | recupero dopo la Best Woman: prima settimana quasi libera, seconda solo corse facili. Forza da S15 |
 | 1 | S17, 21-27 dic | **B** — Ripresa | si riparte dal livello di fine P1; una sola seduta di qualità (Natale a Umbertide) |
 | 2 (3+1) | S18-S20, 28 dic-17 gen | **C** — Carico | Tempo a 3500 m, lungo a 9 km, primi cruise (2x2500) |
-| 2 (3+1) | S21, 18-24 gen | **D** — Scarico | volume -25%: ripetute più corte, corsa facile al posto del Tempo, lungo 7 km |
-| 3 | S22-S23, 25 gen-7 feb | **E** — Sviluppo 10K | lungo a 10 km, cruise 3x2000: dicono il bersaglio di Fregene |
-| 3 | S24, 8-14 feb | **F** — Taper Gara 1 | arrivare freschi. **Domenica 14 feb: CorriFregene 10K.** |
+| 2 (3+1) | S21, 18-24 gen | **D** — Scarico | volume -25%: prova del test dei 7' al posto delle ripetute, corsa facile al posto del Tempo, lungo 7 km |
+| 3 | S22-S23, 25 gen-7 feb | **E** — Sviluppo 10K | lungo a 10 km, cruise 3x2000: il controllo del bersaglio |
+| 3 | S24, 8-14 feb | **F** — Taper Gara 1 | test dei 7' il martedì (il bersaglio), poi arrivare freschi. **Domenica 14 feb: CorriFregene 10K.** |
 | 4 | S25, 15-21 feb | **G** — Recupero | solo corse facili e lungo facile: dopo una gara non cresce niente |
 | 4 | S26, 22-28 feb | **H** — Sviluppo 10K | cruise di nuovo, lungo oltre i 10 km (10.5) |
 | 4 | S27, 1-7 mar | **I** — Specifica 5K | l'unica settimana specifica: 1000 m a ritmo 5K |
@@ -131,7 +148,7 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 ### Settimana 21 — Scarico (18-24 gennaio) · Fase D
 **Volume totale**: ~17 km
 
-- **Martedì — Ripetute**: 1km risc., 4 x 400m @ 5:20-5:40/km (rec. 3') + 2 x 800m @ 5:35-5:55/km (rec. 4'), 1km def. — 5.20km, ~50min
+- **Martedì 19 — Test 7' (prova generale)**: 2km risc. con 4 allunghi, 7' a tutta (regolare: primo minuto controllato, l'ultimo a tutta), 1.5km def. — ~4.80km, ~39min *(si impara a dosarlo; con la fascia non tranquilla al mattino: 4 x 400m @ 5:20-5:40/km (rec. 3') + 2 x 800m @ 5:35-5:55/km (rec. 4'))*
 - **Venerdì — Corsa facile**: 30' @ 7:35-8:13/km, FC ≤150, + 6 allunghi — ~4.8km, 36min
 - **Domenica — Lungo**: 7km continui @ 7:15-7:40/km — 7.00km, ~52min
 
@@ -146,16 +163,17 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 **Volume totale**: ~24 km
 
 - **Martedì — Ripetute**: 1km risc., 2 x 400m @ 5:20-5:40/km (rec. 3') + 4 x 800m @ 5:35-5:55/km (rec. 3'), 1km def. — 6.00km, ~54min
-- **Venerdì — Cruise intervals**: 1km risc., 3 x 2000m @ 5:55-6:15/km (rec. 1' jog), 1km def. — 8.20km, ~54min ★ *(6 km in soglia: dal passo medio a FC ~165 si decide il bersaglio di Fregene)*
+- **Venerdì — Cruise intervals**: 1km risc., 3 x 2000m @ 5:55-6:15/km (rec. 1' jog), 1km def. — 8.20km, ~54min ★ *(6 km in soglia: il passo medio a FC ~165 è il controllo del bersaglio del test)*
 - **Domenica — Lungo**: 10km continui @ 7:15-7:40/km — 10.00km, ~74min
 
 ### Settimana 24 — Gara 1 (8-14 febbraio) · Fase F
-**Volume totale**: ~17 km (gara, riscaldamento e defaticamento inclusi; ~5 km senza gara)
+**Volume totale**: ~18 km (gara, riscaldamento e defaticamento inclusi; ~6 km senza gara)
 
-- **Martedì — Ripetute leggere**: 1km risc., 4 x 400m @ 5:20-5:40/km (rec. 3'), 1km def. — 3.60km, ~34min
-- **Giovedì — Shakeout**: 1.6km facili @ ~7:45/km, corsa breve e leggera
+- **Martedì 9 — Test 7'**: 2km risc. con 4 allunghi, 7' a tutta come in S21, 1.5km def. — ~4.80km, ~39min *(il bersaglio di Fregene: passo del test + 5%. Come nel 2017, cinque giorni prima della gara. Con la fascia non tranquilla: 4 x 400m @ 5:20-5:40/km (rec. 3') e il bersaglio dai cruise)*
+- **Mercoledì**: riposo
+- **Giovedì — Shakeout**: 1.6km facili @ ~7:45/km, corsa breve e leggera *(resta anche con il test: tre giorni senza corsa prima della gara)*
 - **Venerdì/Sabato**: riposo completo. Sabato carboidrati a ogni pasto con condimenti leggeri (pasta al pomodoro, pane, frutta; pochi formaggi e salumi), la sera pasta o riso e carne o pesce come secondo; colazione di gara pane tostato e miele più una banana (~350-450 kcal) *(dalla Best Woman: vigilia con ~79 g di carboidrati e tanti grassi, colazione da ~200 kcal)*
-- **Domenica 14 febbraio, ore 8:45 — GARA: CorriFregene 10K**. Bersaglio dalla tabella dei cruise; strategia, controlli di FC e logistica si scrivono in questa settimana (Race)
+- **Domenica 14 febbraio, ore 8:45 — GARA: CorriFregene 10K**. Bersaglio dal test dei 7' (+5%), controllato con i cruise; km 1-2 a +10", km 3-8 a ritmo gara, km 9-10 a caccia. Strategia e logistica si rifiniscono in questa settimana (Race)
 
 ### Settimana 25 — Recupero (15-21 febbraio) · Fase G
 **Volume totale**: ~17 km
