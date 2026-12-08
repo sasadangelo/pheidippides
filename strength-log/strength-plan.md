@@ -4,6 +4,8 @@ Il lavoro complementare alla corsa, scritto e aggiornato dallo strength coach (`
 
 Sezione spostata da `training-plan.md` il 2026-12-04. Aggiornato per il P2 ([training-plan.md](../training-plan.md), S15-S28) il 2026-12-06.
 
+**Attrezzatura di casa (2026-12-08)**: **un solo manubrio regolabile**, kit da 10 kg in tutto; tappetino, zaino, sedia e divano, un gradino. Ogni esercizio con carico è a un braccio o a una gamba alla volta; oltre i 10 kg il carico in più va nello zaino (bottiglie d'acqua, libri), da solo o insieme al manubrio.
+
 ## P2 (7 dicembre 2026 - 14 marzo 2027): cosa cambia e cosa resta
 
 **Resta uguale, e perché**
@@ -14,7 +16,7 @@ Sezione spostata da `training-plan.md` il 2026-12-04. Aggiornato per il P2 ([tra
 - **Lo schema delle 2 sedute** era già scritto l'8/11 proprio per il P2: venerdì la seduta principale in casa, domenica quella leggera dopo il lungo.
 
 **Cambia**
-1. **La forza raddoppia**: da 1 a 2 sedute a settimana, e il lavoro pesante sulle gambe passa al venerdì, con i manubri.
+1. **La forza raddoppia**: da 1 a 2 sedute a settimana, e il lavoro pesante sulle gambe passa al venerdì, con il manubrio (uno solo, kit da 10 kg: tutti gli esercizi con carico sono a un braccio o a una gamba).
 2. **Il calf raise pesante e lento è al centro** (leva 4 del piano stagionale) e il venerdì, in casa, torna **l'asciugamano arrotolato sotto le dita**: uno dei tre esercizi che secondo l'atleta funzionano per la fascia, al parco non si poteva fare.
 3. **Serie in più per lato debole, dal test del 25/11**: sinistro nello squat bulgaro (ginocchio che entra), destro nel side plank (62" contro 71"). Calf raise e bridge pari sui due lati: l'asimmetria di ottobre è sparita.
 4. **Le prime settimane servono a calibrare**: per ogni esercizio si cerca la variante da 8-12 ripetizioni pulite, a corpo libero o con poco carico. Il carico sale dal S18.
@@ -36,8 +38,8 @@ Subito dopo il Tempo se la corsa sta sotto i 40' (muscoli caldi); **la sera** qu
 | Esercizio | Serie x rip. | Partenza (calibrazione) | Progressione |
 |---|---|---|---|
 | Calf raise su una gamba sul gradino, asciugamano arrotolato sotto le dita, 3" su, 2" fermo, 3" giù | 3 x 8-12 per gamba | corpo libero | manubrio nella mano dello stesso lato (+2 kg alla volta), poi zaino con i pesi |
-| Squat bulgaro (piede dietro su sedia o divano), ginocchio sopra il secondo dito | 3 x 8-12 per gamba, **+1 serie sul sinistro** | corpo libero | un manubrio, poi due |
-| Stacco su una gamba con manubrio (mano opposta alla gamba d'appoggio) | 3 x 8-12 per gamba | manubrio leggero | più carico |
+| Squat bulgaro (piede dietro su sedia o divano), ginocchio sopra il secondo dito | 3 x 8-12 per gamba, **+1 serie sul sinistro** | corpo libero | manubrio nella mano opposta alla gamba avanti, poi più carico fino a 10 kg; oltre, zaino con i pesi sulle spalle (+ manubrio) |
+| Stacco su una gamba con manubrio (mano opposta alla gamba d'appoggio) | 3 x 8-12 per gamba | manubrio leggero | più carico fino a 10 kg; oltre, tempo più lento in discesa (3") o zaino |
 | Piegamenti | 3 x 8-12 | mani sul tavolo o sul divano | mani più basse → pavimento → piedi rialzati |
 | Side plank | 2 x 40" per lato, **+1 serie sul destro** | 40" | +5-10" quando le serie sono facili, fino a 60"; poi con la gamba sollevata |
 
@@ -55,7 +57,7 @@ Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce
 
 | Settimana | Corsa | Forza | Note |
 |---|---|---|---|
-| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10**: parte alta e core (piegamenti, rematore con manubrio, dead bug, side plank +1 dx, plank, glute bridge a due gambe) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
+| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10**: parte alta e core (piegamenti, rematore a un braccio con il manubrio, 3 x 8-12 per braccio, mano e ginocchio dello stesso lato appoggiati su sedia o divano, schiena piatta, gomito verso il fianco; dead bug, side plank +1 dx, plank, glute bridge a due gambe) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
 | **S16** (14-20 dic), transizione | 3 facili (mar, ven, dom) | **Mer 16: test mensile** · **ven 18: seduta A di calibrazione** (2 serie, corpo libero, si cercano le varianti da 8-12) | Il calf raise (nel test e nella seduta) solo con i primi passi puliti da almeno 5 giorni; altrimenti si salta e si fa a gennaio. Niente la domenica: allunghi |
 | **S17** (21-27 dic), Natale | lun 21 Tempo, mer 23 facile, dom 27 sera lungo | **Lun 21: A dopo il Tempo** (corpo libero, 3 serie) · **mer 23: B ridotta** dopo la corsa (sbarra se va, poi casa) | 24-27 a Umbertide: solo equilibrio. Niente forza dopo il viaggio |
 | **S18** (28 dic-3 gen), Capodanno | mar 29 Ripetute, gio 31 Tempo ★, dom 3 lungo | **Gio 31: A dopo il Tempo** · **dom 3: B** | Prima progressione di carico (calf raise), se la calibrazione è pulita. Lun 28 e mer 30 niente (24 h prima di Ripetute e Tempo). Tornano i drills (mar 29) |

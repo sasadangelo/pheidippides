@@ -60,7 +60,7 @@ aggiornato: 2026-12-07 · creato con l'onboarding (`.claude/skills/running-coach
 
 ## Forza
 - Dal 2026-12-07: calisthenics 2 volte a settimana, senza palestra
-- Casa: manubri regolabili (peso massimo per mano da verificare), tappetino, zaino; niente sbarra per trazioni. Mini band non ancora presa
+- Casa: **un solo manubrio** regolabile, kit da 10 kg in tutto (2026-12-08): esercizi con carico a un braccio o a una gamba, oltre i 10 kg si carica lo zaino; tappetino, zaino; niente sbarra per trazioni. Mini band non ancora presa
 - Parco: sbarra alta e bassa, panchine, gradini, prato; con le scarpe da corsa
 - Test di partenza 2026-11-08: dead hang 10" × 3, 0 trazioni. Test mensile in strength-log/strength-mobility.md
 - Obiettivi 2027: pistol squat con entrambe le gambe, prima trazione
