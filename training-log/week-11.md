@@ -30,7 +30,7 @@
 **RPE**: 3/10
 **sRPE**: 98
 **Sensazione**: Forte (75/100)
-**CS**: 19.0 (Soglia iniziale)
+**CS**: 29.7 (~20' in soglia)
 **Run time**: 0:32:28
 **Walk time**: 0:00:05
 **Elevation**: 30 m

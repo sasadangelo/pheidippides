@@ -1,14 +1,14 @@
 # Profilo atleta
-aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach/references/onboarding.md`)
+aggiornato: 2026-12-07 · creato con l'onboarding (`.claude/skills/running-coach/references/onboarding.md`)
 
 ## Dati personali
 - Nome: Salvatore D'Angelo
-- Nato: 1974-03-05 · Sesso: M · Altezza: 176 cm · Peso: 76.5 kg (2026-11-27)
+- Nato: 1974-03-05 · Sesso: M · Altezza: 176 cm · Peso: 76.2 kg (2026-12-07)
 - Lavoro: informatico, sedentario e stressante; picco in autunno (fine ottobre-novembre)
 
 ## Misure corporee
-- Peso 76.5 kg (2026-11-27) · Vita 91 cm (2026-11-26) · Peso obiettivo 73 kg
-- Da settembre: 79.2 → 76.5 kg, vita 94 → 91 cm
+- Peso 76.2 kg (2026-12-07) · Vita 92 cm (2026-12-07; il 91 del 26/11 probabile errore di misura) · Peso obiettivo 73 kg
+- Da settembre: 79.2 → 76.2 kg, vita 94 → 92 cm
 - Peso inserito a mano su Garmin, 1-2 volte a settimana, al mattino appena alzato, dopo il bagno e prima di colazione. Le pesate fino al 2026-11-27 erano dopo la corsa (più basse di 0.5-1.5 kg)
 - Vita 1 volta al mese · Storico: Garmin (peso), nutrition-log/measurements.md (vita)
 
@@ -76,10 +76,11 @@ aggiornato: 2026-11-27 · creato con l'onboarding (`.claude/skills/running-coach
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
+- 2026-12-08: Capacity Score rivisto ([coaching-log/week-16](coaching-log/week-16-coaching-notes.md)): misura per quanto si tiene la propria soglia, non la prestazione; C penalizza solo il passo più lento della fascia; ogni seduta con la fascia in vigore quel giorno; livelli solo di durata ("45-60' in soglia")
+- 2026-12-07: lunghi del P2 rivisti: fino a 10 km non sono una ★ (Best Woman); oltre i 10 passi di 500 m (tempo in piedi, fascia plantare). S19 9, S20 10, S21 8, S22 10.5 ★, S23 10.5, S26 11 ★, S27 10; picchi ~25 km
 - 2026-12-07: torna il test dei 7' del 2017 (Pizzolato): prova generale mar 19/1 (S21, al posto delle ripetute), test vero mar 9/2 (S24, al posto dei 4x400); ritmo gara = passo del test + 5%; strategia km 1-2 a +10", km 3-8 a ritmo gara (controllo FC al km 5), km 9-10 a caccia; i cruise di S23 fanno da controllo; shakeout del giovedì invariato
 - 2026-12-06: ritmi P2 da VDOT 31 e soglia 6:13 (Best Woman): Tempo continuo 6:05-6:25, cruise 5:55-6:15, I invariato 5:35-5:55, R allineate a Daniels con una fascia unica 5:20-5:40 per 200 e 400 (prima i 200 a 5:10-5:30), facile e lungo invariati, FC di soglia 165
 - 2026-12-06: dopo la Best Woman (VDOT 30.9): CorriFregene 14/2 gara obiettivo (il più vicino possibile a 1h; bersaglio dai cruise intervals di fine gennaio, nessun test a parte); Acea 5K sotto 30' con margine; Corsa di Miguel saltata (in gara si fa trascinare)
 - 2026-12-02: limiti di seduta alla Daniels in training-rules: minimo 30' per ogni corsa; M max 110' o 29 km; Tempo continuo ~20' (+ qualche minuto per chiudere i km), oltre si va a Cruise Intervals; recuperi: Interval corsetta pari alla ripetuta o poco meno, Repetition corsetta sulla stessa distanza; le % sul volume settimanale valgono per chi corre 5-7 volte
 - 2026-12-02: soglia come intervallo 6:15-6:22/km, centro 6:18 (Roma 5K), fino alla 10K; fascia Tempo invariata 6:10-6:30
 - 2026-12-02: oltre i 20' di Tempo continuo si va a cruise intervals; il CS li misura leggendo ogni frazione senza i primi 2' e diluendo il lavoro con i recuperi ([coaching-log/week-15](coaching-log/week-15-coaching-notes.md))
-- 2026-11-27: profilo creato con l'onboarding; peso al mattino a digiuno da ora in poi

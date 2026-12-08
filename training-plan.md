@@ -85,12 +85,12 @@ Se test e cruise dicono la stessa cosa, si parte convinti. Se il test dice molto
 |---|---|---|---|
 | 1 | S15-S16, 7-20 dic | **A** — Transizione | recupero dopo la Best Woman: prima settimana quasi libera, seconda solo corse facili. Forza da S15 |
 | 1 | S17, 21-27 dic | **B** — Ripresa | si riparte dal livello di fine P1; una sola seduta di qualità (Natale a Umbertide) |
-| 2 (3+1) | S18-S20, 28 dic-17 gen | **C** — Carico | Tempo a 3500 m, lungo a 9 km, primi cruise (2x2500) |
-| 2 (3+1) | S21, 18-24 gen | **D** — Scarico | volume -25%: prova del test dei 7' al posto delle ripetute, corsa facile al posto del Tempo, lungo 7 km |
-| 3 | S22-S23, 25 gen-7 feb | **E** — Sviluppo 10K | lungo a 10 km, cruise 3x2000: il controllo del bersaglio |
+| 2 (3+1) | S18-S20, 28 dic-17 gen | **C** — Carico | Tempo a 3500 m, lungo a 10 km, primi cruise (2x2500) |
+| 2 (3+1) | S21, 18-24 gen | **D** — Scarico | volume -25%: prova del test dei 7' al posto delle ripetute, corsa facile al posto del Tempo, lungo 8 km |
+| 3 | S22-S23, 25 gen-7 feb | **E** — Sviluppo 10K | lungo a 10.5 km, cruise 3x2000: il controllo del bersaglio |
 | 3 | S24, 8-14 feb | **F** — Taper Gara 1 | test dei 7' il martedì (il bersaglio), poi arrivare freschi. **Domenica 14 feb: CorriFregene 10K.** |
 | 4 | S25, 15-21 feb | **G** — Recupero | solo corse facili e lungo facile: dopo una gara non cresce niente |
-| 4 | S26, 22-28 feb | **H** — Sviluppo 10K | cruise di nuovo, lungo oltre i 10 km (10.5) |
+| 4 | S26, 22-28 feb | **H** — Sviluppo 10K | cruise di nuovo, lungo a 11 km |
 | 4 | S27, 1-7 mar | **I** — Specifica 5K | l'unica settimana specifica: 1000 m a ritmo 5K |
 | 4 | S28, 8-14 mar | **J** — Taper Gara 2 | arrivare freschi. **Sabato 13 mar: Acea Water Fun Run 5K.** |
 
@@ -136,35 +136,35 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 - **Martedì — Ripetute**: 1km risc., 3 x 400m @ 5:20-5:40/km (rec. 3') + 3 x 800m @ 5:35-5:55/km (rec. 3'30"), 1km def. — 5.60km, ~52min *(cambia solo il recupero degli 800)*
 - **Venerdì — Tempo**: 1km risc., 3500m continui @ 6:05-6:25/km, 1km def. — 5.50km, ~38min
-- **Domenica — Lungo**: 9km continui @ 7:15-7:40/km, FC ~148-150 — 9.00km, ~67min ★
+- **Domenica — Lungo**: 9km continui @ 7:15-7:40/km, FC ~148-150 — 9.00km, ~67min *(fino a 10 km non è una ★: i 10 km sono già stati corsi alla Best Woman. Oltre i 10 si cresce di 500 m alla volta per il tempo in piedi, che pesa su fascia plantare e tendini, e perché in allenamento, senza gara intorno, è più difficile)*
 
 ### Settimana 20 (11-17 gennaio) · Fase C
-**Volume totale**: ~22 km
+**Volume totale**: ~23 km
 
 - **Martedì — Ripetute**: 1km risc., 2 x 400m @ 5:20-5:40/km (rec. 3') + 4 x 800m @ 5:35-5:55/km (rec. 4'), 1km def. — 6.00km, ~57min *(un 800 in più, con il recupero pieno)*
 - **Venerdì — Cruise intervals**: 1km risc., 2 x 2500m @ 5:55-6:15/km (rec. 1'30" jog), 1km def. — 7.20km, ~48min ★ *(5 km in soglia, i primi cruise)*
-- **Domenica — Lungo**: 9km continui @ 7:15-7:40/km — 9.00km, ~67min *(nel weekend della Corsa di Miguel, da solo)*
+- **Domenica — Lungo**: 10km continui @ 7:15-7:40/km, FC ~148-150 — 10.00km, ~74min *(nel weekend della Corsa di Miguel, da solo; +1 km per scelta dell'atleta: i 10 km li ha già corsi. La ★ della settimana sono i primi cruise)*
 
 ### Settimana 21 — Scarico (18-24 gennaio) · Fase D
-**Volume totale**: ~17 km
+**Volume totale**: ~18 km
 
 - **Martedì 19 — Test 7' (prova generale)**: 2km risc. con 4 allunghi, 7' a tutta (regolare: primo minuto controllato, l'ultimo a tutta), 1.5km def. — ~4.80km, ~39min *(si impara a dosarlo; con la fascia non tranquilla al mattino: 4 x 400m @ 5:20-5:40/km (rec. 3') + 2 x 800m @ 5:35-5:55/km (rec. 4'))*
 - **Venerdì — Corsa facile**: 30' @ 7:35-8:13/km, FC ≤150, + 6 allunghi — ~4.8km, 36min
-- **Domenica — Lungo**: 7km continui @ 7:15-7:40/km — 7.00km, ~52min
+- **Domenica — Lungo**: 8km continui @ 7:15-7:40/km — 8.00km, ~59min
 
 ### Settimana 22 (25-31 gennaio) · Fase E
-**Volume totale**: ~22 km
+**Volume totale**: ~23 km
 
 - **Martedì — Ripetute**: 1km risc., 4 x 800m @ 5:35-5:55/km (rec. 3'30"), 1km def. — 5.20km, ~45min
 - **Venerdì — Cruise intervals**: 1km risc., 2 x 2500m @ 5:55-6:15/km (rec. 1' jog), 1km def. — 7.10km, ~47min *(cambia solo il recupero)*
-- **Domenica — Lungo**: 10km continui @ 7:15-7:40/km, FC ~148-150 — 10.00km, ~74min ★ *(la distanza di gara)*
+- **Domenica — Lungo**: 10.5km continui @ 7:15-7:40/km, FC ~148-150 — 10.50km, ~78min ★ *(oltre la distanza di gara per la prima volta)*
 
 ### Settimana 23 (1-7 febbraio) · Fase E
-**Volume totale**: ~24 km
+**Volume totale**: ~25 km
 
 - **Martedì — Ripetute**: 1km risc., 2 x 400m @ 5:20-5:40/km (rec. 3') + 4 x 800m @ 5:35-5:55/km (rec. 3'), 1km def. — 6.00km, ~54min
 - **Venerdì — Cruise intervals**: 1km risc., 3 x 2000m @ 5:55-6:15/km (rec. 1' jog), 1km def. — 8.20km, ~54min ★ *(6 km in soglia: il passo medio a FC ~165 è il controllo del bersaglio del test)*
-- **Domenica — Lungo**: 10km continui @ 7:15-7:40/km — 10.00km, ~74min
+- **Domenica — Lungo**: 10.5km continui @ 7:15-7:40/km — 10.50km, ~78min *(non cresce: la ★ della settimana è il cruise 3x2000)*
 
 ### Settimana 24 — Gara 1 (8-14 febbraio) · Fase F
 **Volume totale**: ~18 km (gara, riscaldamento e defaticamento inclusi; ~6 km senza gara)
@@ -187,14 +187,14 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 - **Martedì — Ripetute**: 1km risc., 4 x 800m @ 5:35-5:55/km (rec. 3'), 1km def. — 5.20km, ~43min
 - **Venerdì — Cruise intervals**: 1km risc., 3 x 2000m @ 5:55-6:15/km (rec. 1' jog), 1km def. — 8.20km, ~54min *(il livello di S23; la fascia si rivede con il VDOT di Fregene)*
-- **Domenica — Lungo**: 10.5km continui @ 7:15-7:40/km — 10.50km, ~78min ★ *(oltre la distanza di gara per la prima volta)*
+- **Domenica — Lungo**: 11km continui @ 7:15-7:40/km, FC ~148-150 — 11.00km, ~81min ★ *(il più lungo del P2)*
 
 ### Settimana 27 — Specifica 5K (1-7 marzo) · Fase I
-**Volume totale**: ~20 km
+**Volume totale**: ~21 km
 
 - **Martedì — Ripetute**: 1km risc., 2 x 400m @ 5:20-5:40/km (rec. 3') + 3 x 1000m @ 5:45-6:05/km (rec. 2'30"), 1km def. — 5.80km, ~49min *(il ritmo dell'Acea)*
 - **Venerdì — Tempo**: 1km risc., 3000m continui @ 6:05-6:25/km, 1km def. — 5.00km, ~35min
-- **Domenica — Lungo**: 9km continui @ 7:15-7:40/km — 9.00km, ~67min
+- **Domenica — Lungo**: 10km continui @ 7:15-7:40/km — 10.00km, ~74min *(non cresce: sei giorni prima dell'Acea, una distanza già corsa e un km in meno di S26 avviano il taper; per una 5K il lungo non aggiunge niente)*
 
 ### Settimana 28 — Gara 2 (8-14 marzo) · Fase J
 **Volume totale**: ~17 km (gara, riscaldamento e defaticamento inclusi; ~9 km senza gara)

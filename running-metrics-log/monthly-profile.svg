@@ -39,7 +39,7 @@
 <circle cx="275.8" cy="237.8" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · MCS: 76 (indice 100)</title></circle>
 <polygon points="300.0,66.8 324.2,237.8 335.7,262.0 327.2,289.2 300.0,297.6 274.5,287.5 192.2,262.0 261.5,223.5" style="fill:var(--s2, #eb6834);stroke:var(--s2, #eb6834)" fill-opacity="0.12" stroke-width="2"/>
 <circle cx="300.0" cy="66.8" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · ES: 13.6 (indice 194)</title></circle>
-<circle cx="324.2" cy="237.8" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · CS: 19.0 (indice 100)</title></circle>
+<circle cx="324.2" cy="237.8" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · CS: 29.7 (indice 100)</title></circle>
 <circle cx="335.7" cy="262.0" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · Soglia: 6:19/km (indice 101)</title></circle>
 <circle cx="327.2" cy="289.2" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · VO2max: 41.1 (indice 102)</title></circle>
 <circle cx="300.0" cy="297.6" r="4" style="fill:var(--s2, #eb6834);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Novembre 2026 · EF: 0.923 (indice 101)</title></circle>
@@ -52,8 +52,8 @@
 <circle cx="274.5" cy="287.5" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · M: n/d, ultimo valore noto di novembre (indice 101)</title></circle>
 <circle cx="192.2" cy="262.0" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · FS: n/d, ultimo valore noto di novembre (indice 143)</title></circle>
 <circle cx="261.5" cy="223.5" r="3.5" style="fill:var(--surface-1, #fcfcfb);stroke:var(--s1, #2a78d6)" stroke-width="2"><title>Dicembre 2026 (in corso) · MCS: n/d, ultimo valore noto di novembre (indice 112)</title></circle>
-<circle cx="445.0" cy="117.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · CS: 64.3 (indice 338)</title></circle>
-<text x="453.0" y="135.0" text-anchor="start" style="fill:var(--s1, #2a78d6)" font-size="11" font-weight="600">338 ↗</text>
+<circle cx="445.0" cy="117.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · CS: 96.9 (indice 326)</title></circle>
+<text x="453.0" y="135.0" text-anchor="start" style="fill:var(--s1, #2a78d6)" font-size="11" font-weight="600">326 ↗</text>
 <circle cx="338.5" cy="262.0" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · Soglia: 6:13/km (indice 103)</title></circle>
 <circle cx="326.9" cy="288.9" r="4" style="fill:var(--s1, #2a78d6);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Dicembre 2026 (in corso) · VO2max: 41.0 (indice 102)</title></circle>
 <rect x="20" y="544" width="14" height="10" style="fill:var(--s3, #1baf7a)" rx="2"/>

@@ -27,12 +27,16 @@ most effective minutes is scored. Short reps with long recoveries (the old
   intervals work * work / (work + recovery), so recoveries dilute the work and
   4x5' with 1' counts less than 20' continuous (an N=1 convention, agreed with
   the athlete on 2026-12-02, not a physiological law).
-- C (pace control) = share of the analysed seconds whose 30s-smoothed pace sits
-  inside the Tempo band (threshold pace -8"/+12", from training-zones.yaml):
-  starting too fast and fading, or slowing out of the band, both lower it. A
-  Tempo slower than the band is not a Tempo, so it scores close to 0: this is
-  what keeps the minutes honest, since speed/HR barely changes when pace and HR
-  drop together.
+- C (pace control) = share of the analysed seconds whose 30s-smoothed pace is
+  not slower than the Tempo band (threshold pace +12"): in the band or faster
+  counts. A Tempo slower than the band is not a Tempo, so it scores close to 0:
+  this is what keeps the minutes honest, since speed/HR barely changes when pace
+  and HR drop together. Faster than the band is not penalised (agreed with the
+  athlete on 2026-12-08): the CS measures how long the threshold is held, and
+  nobody holds much more than threshold for 20'+, so the duration itself is the
+  filter; a Tempo run too fast is a matter for the session review.
+- The band is the one in force on the session's date (pace.threshold_history in
+  training-zones.yaml), so a logged CS never changes when the threshold moves.
 - M_drift = 1.0 if the pace:HR decoupling is <= 5%, else
   max(0.5, 1 - (dec - 5) / 100). Continuous: first half vs second half of the
   analysed block. Cruise intervals: analysed part of the first rep vs the last.
@@ -48,6 +52,7 @@ import argparse
 import os
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -85,20 +90,35 @@ def threshold_pace(config: Path = TRAINING_ZONES_CONFIG) -> int:
     return int(match.group(1)) if match else 375
 
 
-# The Tempo band follows the threshold: 6:10-6:30/km at 6:18. Work slower than the band is not
-# a Tempo (agreed with the athlete on 2026-12-02): it lowers C, so a slow "Tempo" scores ~0.
-TEMPO_BAND_SEC_KM = tuple(threshold_pace() + off for off in TEMPO_BAND_OFFSETS)
+def threshold_history(config: Path = TRAINING_ZONES_CONFIG) -> list[tuple[date, int]]:
+    """pace.threshold_history from training-zones.yaml: (from date, threshold sec/km), oldest first."""
+    text = config.read_text() if config.exists() else ""
+    rows = re.findall(r"-\s*from:\s*(\d{4}-\d{2}-\d{2})\s*\n\s*sec_per_km:\s*(\d+)", text)
+    return sorted((date.fromisoformat(d), int(sec)) for d, sec in rows)
+
+
+def threshold_on(day: date, config: Path = TRAINING_ZONES_CONFIG) -> int:
+    """Threshold pace in force on a day: the last history row on or before it, else the current value."""
+    in_force = [sec for start, sec in threshold_history(config) if start <= day]
+    return in_force[-1] if in_force else threshold_pace(config)
+
+
+def tempo_band(threshold_sec: int) -> tuple[int, int]:
+    """Tempo band (fast, slow) in sec/km around a threshold pace: 6:10-6:30/km at 6:18."""
+    return tuple(threshold_sec + off for off in TEMPO_BAND_OFFSETS)
 
 # (upper bound, name, typical continuous threshold block, description). The bounds
 # assume roughly 1.6-2 CS per minute at threshold: a more efficient runner moves
 # up with fewer minutes.
+# Levels speak only of duration at the athlete's own threshold, never of performance against
+# other runners (agreed with the athlete on 2026-12-08).
 LEVELS = [
-    (35, "Soglia iniziale", "20-22 min", "Primo blocco continuo a soglia: lo sforzo regge, ma e al limite della durata."),
-    (45, "Soglia in crescita", "22-28 min", "Il blocco si allunga senza crollare di passo; la FC resta governabile."),
-    (60, "Soglia consolidata", "28-35 min", "Mezz'ora a soglia in controllo: la base del Tempo classico da 10K."),
-    (75, "Soglia avanzata", "35-45 min", "Blocchi lunghi con deriva contenuta: capacita aerobica da 10K forte o mezza."),
-    (100, "Soglia esperta", "45-60 min", "Quasi un'ora vicino alla soglia: livello da mezza maratona competitiva."),
-    (float("inf"), "Elite", "> 60 min", "Oltre l'ora a soglia con FC stabile: ritmo gara da mezza di alto livello."),
+    (35, "~20' in soglia", "20-22 min", "Il primo blocco continuo alla propria soglia: regge, ma e al limite della durata."),
+    (45, "22-28' in soglia", "22-28 min", "Il blocco si allunga senza perdere passo; la FC resta governabile."),
+    (60, "28-35' in soglia", "28-35 min", "Mezz'ora alla propria soglia in controllo."),
+    (75, "35-45' in soglia", "35-45 min", "Blocchi lunghi alla propria soglia, con deriva contenuta."),
+    (100, "45-60' in soglia", "45-60 min", "Quasi un'ora alla propria soglia: la durata di una gara da un'ora."),
+    (float("inf"), "Oltre 60' in soglia", "> 60 min", "Oltre un'ora alla propria soglia con la FC stabile."),
 ]
 
 
@@ -178,7 +198,7 @@ def effective_minutes(series: list[tuple[float, float, float]], sequence: list[t
     return work, recovery, work * work / (work + recovery)
 
 
-def score_block(series: list[tuple[float, float, float]]) -> dict | None:
+def score_block(series: list[tuple[float, float, float]], threshold_sec: int) -> dict | None:
     """CS components for the best threshold work (continuous block or cruise intervals), or None if there is none.
 
     When the best work is shorter than MIN_BLOCK_MINUTES the result has "cs": None.
@@ -210,16 +230,20 @@ def score_block(series: list[tuple[float, float, float]]) -> dict | None:
     ef2 = avg(second, 2) / avg(second, 1)
     decoupling_pct = (ef1 - ef2) / ef1 * 100
 
-    fast_band, slow_band = (1000 / sec for sec in TEMPO_BAND_SEC_KM)
-    in_band = sum(1 for i in analysed if slow_band <= smoothed[i] <= fast_band) / len(analysed)
+    slow_band = 1000 / tempo_band(threshold_sec)[1]
+    in_band = sum(1 for i in analysed if smoothed[i] >= slow_band) / len(analysed)
 
     m_drift = decoupling_multiplier(decoupling_pct)
     base = speed / hr * effective * 100
     return {
         **base_info, "speed": speed, "hr": hr,
         "decoupling_pct": decoupling_pct, "m_drift": m_drift, "c": in_band,
-        "base": base, "cs": base * in_band * m_drift,
+        "base": base, "cs": base * in_band * m_drift, "threshold_sec": threshold_sec,
     }
+
+
+def band_str(threshold_sec: int) -> str:
+    return "-".join(pace_str(1000 / sec).removesuffix("/km") for sec in tempo_band(threshold_sec))
 
 
 def work_str(r: dict) -> str:
@@ -229,7 +253,7 @@ def work_str(r: dict) -> str:
 
 
 def write_log(path: Path, results: list[dict]) -> None:
-    headers = ["Data", "Attivita", "Fonte", "Lavoro", "Minuti efficaci", "Passo blocco", "FC blocco", "C (in fascia)",
+    headers = ["Data", "Attivita", "Fonte", "Lavoro", "Minuti efficaci", "Passo blocco", "FC blocco", "Fascia", "C (non piu lento)",
                "Decoupling", "M_drift", "Base", "CS", "Livello"]
     rows = [[
         r["date"].isoformat(),
@@ -239,6 +263,7 @@ def write_log(path: Path, results: list[dict]) -> None:
         f"{r['block_minutes']:.1f} min",
         pace_str(r["speed"]),
         f"{r['hr']:.0f} bpm",
+        band_str(r["threshold_sec"]),
         f"{r['c'] * 100:.0f}%",
         f"{r['decoupling_pct']:.1f}%",
         f"{r['m_drift']:.2f}",
@@ -247,17 +272,19 @@ def write_log(path: Path, results: list[dict]) -> None:
         level(r["cs"]),
     ] for r in results]
 
-    band = "-".join(pace_str(1000 / sec).removesuffix("/km") for sec in TEMPO_BAND_SEC_KM)
+    band = band_str(threshold_pace())
     lines = [
         "# Capacity Score Log",
         "",
         "Score di capacita aerobica dei Tempo run, continui o a frazioni (cruise intervals), e delle gare: `CS = (velocita m/s / FC) x minuti efficaci x 100 x C x M_drift`.",
         "",
+        "- **Cosa misura**: per quanto tempo l'atleta tiene la propria soglia, non la prestazione. Una gara da un'ora e un'ora in soglia: un CS appena piu basso in una gara piu veloce vuol dire qualche minuto in meno in soglia, non una gara peggiore (la prestazione la dicono tempo ed efficienza).",
         "- **Gare**: stessa formula, fonte \"Gara\". Adrenalina di gara e FC spesso dal polso: un CS di gara si confronta solo con altre gare, non con il trend dei Tempo (deciso con l'atleta il 6/12/2026).",
         f"- **Lavoro**: i tratti sotto {pace_str(1000 / BLOCK_PACE_LIMIT_SEC_KM)}; riscaldamento, recuperi e defaticamento esclusi. Un blocco continuo, oppure frazioni di almeno {MIN_REP_SECONDS // 60} minuti con recuperi di al massimo {MAX_RECOVERY_SECONDS // 60} minuti. Serve almeno {MIN_BLOCK_MINUTES} minuti di lavoro.",
         "- **Minuti efficaci**: continuo, la durata del blocco; a frazioni, lavoro x lavoro / (lavoro + recupero): i recuperi diluiscono il lavoro (convenzione N=1 del 2/12/2026).",
         f"- **Passo e FC**: medie di ogni blocco senza i suoi primi {LAG_SECONDS // 60} minuti, in cui la FC sta ancora salendo (dopo il riscaldamento o dopo il recupero): continuo e frazioni si leggono entrambi a regime.",
-        f"- **C (controllo del passo)**: quota del lavoro analizzato corsa nella fascia Tempo {band}/km, cioe soglia -8\"/+12\" (passo medio su {SMOOTHING_SECONDS}s). Un Tempo piu lento della fascia non e un Tempo: C crolla e il CS con lui.",
+        f"- **C (controllo del passo)**: quota del lavoro analizzato corsa non piu lenta della fascia Tempo, cioe soglia +12\" (passo medio su {SMOOTHING_SECONDS}s); in fascia o piu veloce conta tutto (deciso con l'atleta l'8/12/2026). Un Tempo piu lento della fascia non e un Tempo: C crolla e il CS con lui. Piu veloce non si penalizza: oltre la soglia non si regge per 20' e piu, quindi fa da filtro la durata; un Tempo troppo veloce si discute nella review.",
+        f"- **Fascia del giorno**: ogni seduta si legge con la soglia in vigore quel giorno (`pace.threshold_history` in `.claude/training-zones.yaml`; oggi {band}/km), cosi un CS scritto non cambia quando la soglia si aggiorna.",
         "- **M_drift (deriva)**: decoupling passo:FC tra prima e seconda meta del blocco continuo, o tra la prima e l'ultima frazione; 1.0 se <= 5%, altrimenti 1 - (decoupling - 5)/100.",
         "- **Da guardare oltre al CS**: la FC del blocco a parita di passo. Se scende nelle settimane, la capacita aerobica sta migliorando.",
         "",
@@ -265,7 +292,7 @@ def write_log(path: Path, results: list[dict]) -> None:
         "",
         *markdown_table(["Livello", "CS", "Minuti a soglia", "Capacita aerobica"], level_rows()),
         "",
-        "Le durate indicative valgono per circa 1.6-2 punti di CS al minuto: chi e piu efficiente, cioe piu veloce a parita di FC, sale di livello con meno minuti.",
+        "I livelli parlano solo di durata alla propria soglia, mai di prestazione rispetto ad altri. Le durate indicative valgono per circa 1.6-2 punti di CS al minuto: chi e piu efficiente, cioe piu veloce a parita di FC, sale di livello con meno minuti.",
         "",
         "## Tempo run e gare",
         "",
@@ -305,7 +332,7 @@ def main() -> int:
     scored = []
     for run in tempos:
         activity = find_activity(client, run["date"].isoformat(), run["name"])
-        block = score_block(extract_series(client, activity["activityId"]))
+        block = score_block(extract_series(client, activity["activityId"]), threshold_on(run["date"]))
         if block is None or block["cs"] is None:
             minutes = 0 if block is None else block["block_minutes"]
             print(f"{run['date']} {run['name']}: lavoro a soglia {minutes:.1f} min efficaci - nessun CS")

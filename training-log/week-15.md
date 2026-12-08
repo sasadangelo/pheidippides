@@ -30,7 +30,7 @@
 **RPE**: 4/10
 **sRPE**: 250
 **Sensazione**: Forte (75/100)
-**CS**: 64.3 (Soglia avanzata)
+**CS**: 96.9 (45-60' in soglia)
 **Run time**: 1:02:24
 **Walk time**: 0:00:02
 **Elevation**: 5 m

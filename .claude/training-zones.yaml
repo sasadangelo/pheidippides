@@ -3,7 +3,7 @@ method: karvonen
 
 heart_rate:
   max: 185
-  resting_average: 55.0
+  resting_average: 55.5
   # Lactate-threshold HR (Friel): last-20-min average of the 2026 races (~165) and 10K races of 10 years ago, age-corrected.
   # Used by calculate_threshold.py; re-check at each race.
   threshold: 165
@@ -17,6 +17,18 @@ pace:
   # threshold for the whole race, Friel HR 167 wrist) gives 6:13/km directly (training-rules 2b),
   # the +5"/km step of the gradual-progression rule. VDOT 30.9. Tempo band 6:05-6:25.
   threshold_sec_per_km: 373  # 6:13/km
+  # Threshold in force from each date (the plan's Tempo band = threshold -8"/+12"). The Capacity
+  # Score reads every session against the band in force that day, so a logged CS never changes
+  # when the threshold is updated (agreed with the athlete on 2026-12-08). Add a row at every change.
+  threshold_history:
+    - from: 2026-08-24
+      sec_per_km: 364  # 6:04/km, Garmin's estimate
+    - from: 2026-10-18
+      sec_per_km: 375  # 6:15/km, median of the Tempo estimates
+    - from: 2026-12-02
+      sec_per_km: 378  # 6:18/km, range 6:15-6:22 (Rome 5K, Tempo 3000 m)
+    - from: 2026-12-07
+      sec_per_km: 373  # 6:13/km, Best Woman 10K (the race itself ran with the 6:18 band)
 
 power:
   # Garmin wrist running power (Forerunner 255): not comparable with Stryd or other brands.
