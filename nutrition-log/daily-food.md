@@ -2,10 +2,18 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-07 — in corso (parziale, nessuno score) ~230 kcal fino alla colazione | P 10 g, C 48 g, G 1 g | primo giorno del deficit (target 1.970) e della prova di diario completo; riposo (S15, transizione)
+## 2026-12-08 — in corso (parziale, nessuno score) ~1.865 kcal fino al pranzo | P 88 g, C 178 g, G 89 g | secondo giorno del deficit (target 1.970); S15 Easy Run
+
+- Colazione (dopo la corsa): 2 fette di pan bauletto tostato (~50 g, assunto come il 3/12) con miele (~20 g, assunto) + 1 banana (~120 g, assunta) + grana 30 g (riferito); caffè non riferito — ~430 kcal (P 16 g, C 68 g, G 11 g)
+- Pranzo: lasagna al forno (ragù di carne, mozzarella, salame), un piatto e mezzo pieno (riferito; ~450 g totali, assunti) + 2 salsicce (~150 g crude totali, assunte) con patate al forno (~150 g, ~1 cucchiaino d'olio, assunti) + 1 arancia (~150 g) — ~1.435 kcal (P 72 g, C 110 g, G 78 g)
+- Note: giornata in corso, cena da aggiungere (festivo: di solito niente cena o molto leggera, vedi Abitudini in `nutrition-summary.md`); frutta (banana, arancia), nessuna verdura finora; grassi già sopra target dopo pranzo (89 g su 58: lasagna con salame e mozzarella, salsicce); nessun alcol riferito; Garmin S15 Easy Run 262 kcal (contesto, non sommate al target)
+
+## 2026-12-07 — 1.585 kcal (target 1.970) | P 112 g, C 134 g, G 67 g | score 79/100 | primo giorno del deficit e della prova di diario completo; riposo (S15, transizione)
 
 - Colazione: caffè, senza zucchero (assunto) + yogurt ai frutti di bosco 200 g (126 kcal da etichetta, riferito) + 1 banana (~120 g, media assunta) — ~230 kcal (P 10 g, C 48 g, G 1 g)
-- Note: giornata in corso; frutta presente (banana, frutti di bosco nello yogurt); nessun allenamento Garmin previsto (riposo)
+- Pranzo: pasta e piselli, 1/3 di una pentola per 3 (riferito: 240 g pasta mista secca, 250 g piselli, 120 g speck, mezza cipolla; ~20 g d'olio nella pentola, assunto) → ~80 g pasta, ~83 g piselli, ~40 g speck a testa + 1 fettina di vitello piccola (~100 g cruda, ~1 cucchiaino d'olio, assunti) + 1 arancia (~150 g) — ~750 kcal (P 48 g, C 83 g, G 24 g)
+- Cena: 1 fettina di carne (tipo non riferito, ~120 g cruda magra, ~1 cucchiaino d'olio, assunti) + 1 mozzarella 125 g (riferita) + una manciata di semi di zucca (~20 g, come il 2/12); pane e contorno non riferiti (considerati assenti) — ~600 kcal (P 54 g, C 3 g, G 42 g)
+- Note: spuntini non riferiti (considerati assenti); proteine quasi a target (la migliore giornata finora), carboidrati bassi (cena quasi senza), grassi un po' sopra (speck, mozzarella, semi); frutta (banana, arancia, frutti di bosco), legumi a pranzo, nessuna verdura a cena; nessun alcol; nessun allenamento Garmin (riposo)
 
 ## 2026-12-06 — 2.610 kcal (target 1.970, baseline) | P 93 g, C 346 g, G 95 g | score 63/100 | giorno di gara (Best Woman 10K), baseline prima del deficit dal 2026-12-07
 
