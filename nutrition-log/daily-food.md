@@ -2,11 +2,18 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-08 — in corso (parziale, nessuno score) ~1.865 kcal fino al pranzo | P 88 g, C 178 g, G 89 g | secondo giorno del deficit (target 1.970); S15 Easy Run
+## 2026-12-09 — in corso (parziale, nessuno score) ~1.265 kcal fino alla festa in ufficio | P 33 g, C 161 g, G 55 g | terzo giorno del deficit (target 1.970); riposo (S15, transizione)
+
+- Colazione: 1 cappuccino (latte intero ~150 ml) + 1 caffè, senza zucchero (assunto) — ~90 kcal (P 5 g, C 7 g, G 5 g)
+- Festa in ufficio al posto del pranzo (confermato: non ha pranzato; tarda mattinata, assunta): 2 pizzette da buffet (~35-40 g l'una, assunte) + 1 tramezzino (nome non ricordato, ripieno standard assunto: pane in cassetta, maionese, prosciutto cotto o tonno, ~100 g) + 4 mini cornetti mignon (3 alla ricotta, 1 alla crema, ~40 g l'uno, assunti) + 1 confezione di Golia Bianca (stick ~46 g, con zucchero, assunta) + 1 caffè — ~1.175 kcal (P 28 g, C 154 g, G 50 g)
+- Note: giornata in corso; la festa ha sostituito il pranzo (confermato); cena da aggiungere (indicazione: proteine magre, verdura, una porzione di carboidrati, condimenti leggeri, ~600-700 kcal); grassi già quasi al target (55 g su 58), proteine basse (33 g su 117); nessuna frutta né verdura finora; nessun alcol riferito; nessun allenamento Garmin
+
+## 2026-12-08 — 2.205 kcal (target 1.970) | P 113 g, C 225 g, G 94 g | score 82/100 | secondo giorno del deficit; festivo (Immacolata); S15 Easy Run
 
 - Colazione (dopo la corsa): 2 fette di pan bauletto tostato (~50 g, assunto come il 3/12) con miele (~20 g, assunto) + 1 banana (~120 g, assunta) + grana 30 g (riferito); caffè non riferito — ~430 kcal (P 16 g, C 68 g, G 11 g)
 - Pranzo: lasagna al forno (ragù di carne, mozzarella, salame), un piatto e mezzo pieno (riferito; ~450 g totali, assunti) + 2 salsicce (~150 g crude totali, assunte) con patate al forno (~150 g, ~1 cucchiaino d'olio, assunti) + 1 arancia (~150 g) — ~1.435 kcal (P 72 g, C 110 g, G 78 g)
-- Note: giornata in corso, cena da aggiungere (festivo: di solito niente cena o molto leggera, vedi Abitudini in `nutrition-summary.md`); frutta (banana, arancia), nessuna verdura finora; grassi già sopra target dopo pranzo (89 g su 58: lasagna con salame e mozzarella, salsicce); nessun alcol riferito; Garmin S15 Easy Run 262 kcal (contesto, non sommate al target)
+- Cena: 2 toast di pane bianco (4 fette di pan bauletto, ~100 g, assunte come il 13/09) con bresaola 50 g (riferita); niente grana né rucola — ~340 kcal (P 25 g, C 47 g, G 5 g)
+- Note: festivo, pranzo abbondante e cena leggera come da abitudine; frutta (banana, arancia), nessuna verdura; grassi sopra target (lasagna con salame e mozzarella, salsicce); proteine e carboidrati vicini al target; nessun alcol riferito; Garmin S15 Easy Run 262 kcal (contesto, non sommate al target)
 
 ## 2026-12-07 — 1.585 kcal (target 1.970) | P 112 g, C 134 g, G 67 g | score 79/100 | primo giorno del deficit e della prova di diario completo; riposo (S15, transizione)
 

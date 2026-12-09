@@ -22,7 +22,7 @@ aggiornato: 2026-12-07 · creato con l'onboarding (`.claude/skills/running-coach
 ## Attrezzatura
 | Scarpa | Uso | Dal | km | Pensione a |
 |---|---|---|---|---|
-| Brooks Glycerin 23 | tutto, gare comprese | 2026-06 | 212 (2026-11-27) | 800 |
+| Brooks Glycerin 23 | tutto, gare comprese | 2026-06-02 | 296 di corsa, 72 corse (2026-12-08) | 800 |
 - Ritirate: Glycerin 20 (992 km), 18 (1366), 14 (1787). Scarpa assegnata a mano a ogni corsa
 - Luoghi: ripetute al Parco Villa Guglielmi; Tempo e lungo con riscaldamento al parco, poi Lungomare della Salute; forza della domenica al parco
 
