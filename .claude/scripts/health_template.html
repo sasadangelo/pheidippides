@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salute · Recupero, sonno e dolori</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="index.html">← Pheidippides</a> · <a href="dashboard-p2.html">Training Plan (Period 2) · Dashboard</a> · <a href="nutrizione.html">Nutrizione</a>
+    <h1>Salute · Recupero, sonno e dolori</h1>
+    <p class="sub" id="subtitle"></p>
+    <div class="btnbar"><a class="btn" href="nutrizione.html">🥗 Nutrizione e peso →</a><a class="btn" href="dashboard-p2.html">📊 Dashboard della corsa →</a></div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section id="commento">
+    <h2>Commento del coach della salute</h2>
+    <div class="coach" id="notes"></div>
+  </section>
+
+  <section id="dolori">
+    <h2>Dolori e fastidi</h2>
+    <p class="lead">Il semaforo dell'ultimo controllo per ogni zona. Gli episodi chiusi ("0, risolto") restano nello storico.</p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">🟢 si corre come da piano, con i controlli concordati; 🟡 si riduce (volume prima dell'intensità) e si ricontrolla; 🔴 stop e, se persiste, visita. La scala 0-10 è quella riferita dall'atleta; "n.r." vuol dire non riferito. Le regole sono in <code>.claude/skills/health-coach/references/pain.md</code>.</p></details>
+    <div class="card">
+      <div class="tw"><table id="t-pain"></table></div>
+      <details class="more"><summary>Tutti i controlli, con le decisioni</summary><div class="tw"><table id="t-pain-all"></table></div></details>
+    </div>
+  </section>
+
+  <section id="recupero">
+    <h2>Recupero</h2>
+    <p class="lead" id="l-recovery"></p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">La fascia colorata è il range accettabile dei 7 giorni precedenti (media ± 1 deviazione standard). Conta solo il lato sfavorevole (FC sopra, HRV sotto): un valore fuori fascia per un giorno è rumore, per 3 o più giorni è un messaggio. FC a riposo più alta e HRV più bassa del solito insieme dicono "recupero incompleto". Le linee tratteggiate verticali sono le gare. Sono segnali di recupero, non valori medici.</p></details>
+    <div class="grid2">
+      <div class="card">
+        <h3>FC a riposo</h3>
+        <p class="hint">bpm, ogni notte · più bassa = meglio</p>
+        <div class="chart" id="c-rhr"></div>
+        <details class="more"><summary>Approfondisci</summary><p class="read" id="r-rhr"></p></details>
+      </div>
+      <div class="card">
+        <h3>HRV notturna (RMSSD)</h3>
+        <p class="hint">ms, ogni notte · più alta = meglio</p>
+        <div class="chart" id="c-hrv"></div>
+        <details class="more"><summary>Approfondisci</summary><p class="read" id="r-hrv"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="sonno">
+    <h2>Sonno</h2>
+    <p class="lead" id="l-sleep"></p>
+    <div class="card">
+      <h3>Ore dormite</h3>
+      <p class="hint">ultime 60 notti; il punteggio Garmin e le fasi nel tooltip</p>
+      <div class="chart" id="c-sleep"></div>
+      <details class="more"><summary>Tabella delle ultime 14 notti</summary><div class="tw"><table id="t-sleep"></table></div></details>
+    </div>
+  </section>
+
+  <p class="foot" id="foot"></p>
+</div>
+<div id="tip" hidden></div>
+<script>
+const DATA = /*__DATA__*/null;
+/*__HELPERS__*/
+
+const DAYS = 120;  // window of the charts
+const cutoff = (() => { const d = new Date(); d.setDate(d.getDate() - DAYS); return d.toISOString().slice(0, 10); })();
+const rec = DATA.recovery.filter(r => r.d >= cutoff);
+const sleep = DATA.sleep.slice(-60);  // bars stay readable on a phone
+const hm = m => m == null ? "–" : Math.floor(m / 60) + "h " + String(m % 60).padStart(2, "0");
+const lastN = (arr, key, n) => arr.filter(r => r[key] != null).slice(-n).map(r => r[key]);
+const sleepOf = d => DATA.sleep.find(s => s.d === d);
+const recOf = d => DATA.recovery.find(r => r.d === d);
+// unfavourable side only: resting HR above its range, HRV below its range
+const badRhr = r => r.rhr != null && r.rhrBand && r.rhr > r.rhrBand[1];
+const badHrv = r => r.hrv != null && r.hrvBand && r.hrv < r.hrvBand[0];
+const longestRun = (arr, f) => { let best = 0, cur = 0; for (const r of arr) { cur = f(r) ? cur + 1 : 0; best = Math.max(best, cur); } return best; };
+
+function recTip(r) {
+  const s = sleepOf(r.d);
+  return `<b>${fmtDay(r.d)}</b><br>FC a riposo ${r.rhr ?? "–"} bpm <span class="m">(fascia ${r.rhrBand ? r.rhrBand.join("-") : "–"})</span>` +
+    `<br>HRV ${r.hrv ?? "–"} ms <span class="m">(fascia ${r.hrvBand ? r.hrvBand.join("-") : "–"})</span>` +
+    (s ? `<br>Sonno ${hm(s.total)} · punteggio ${s.score ?? "–"}` : "");
+}
+
+function render() {
+  const last = DATA.recovery[DATA.recovery.length - 1];
+  setText("subtitle", `Ultimi ${DAYS} giorni · aggiornato al ${fmtDay(last.d)}`);
+  const rhr7 = mean(lastN(DATA.recovery, "rhr", 7)), hrv7 = mean(lastN(DATA.recovery, "hrv", 7));
+  const lastRhr = DATA.recovery.filter(r => r.rhr != null).slice(-1)[0], lastHrv = DATA.recovery.filter(r => r.hrv != null).slice(-1)[0];
+  const sl7 = DATA.sleep.filter(s => s.total != null).slice(-7);
+  // open episodes: latest check of each site, not closed
+  const sites = {};
+  for (const p of DATA.pain) sites[p.site] = p;
+  const open = Object.values(sites).filter(p => !p.closed);
+  document.getElementById("tiles").innerHTML = [
+    { k: "FC a riposo", v: lastRhr.rhr + " bpm", d: `${fmtDay(lastRhr.d)} · media 7 gg ${fmtNum(rhr7)}` },
+    { k: "HRV", v: lastHrv.hrv + " ms", d: `${fmtDay(lastHrv.d)} · media 7 gg ${fmtNum(hrv7)}` },
+    { k: "Sonno", v: hm(Math.round(mean(sl7.map(s => s.total)))), d: `media 7 notti · punteggio ${fmtNum(mean(sl7.filter(s => s.score != null).map(s => s.score)), 0)}` },
+    { k: "Dolori aperti", v: String(open.length), d: open.map(p => p.light.split(" ")[0]).join(" ") || "nessuno" },
+  ].map(t => `<div class="tile"><div class="k">${t.k}</div><div class="v">${t.v}</div><div class="d">${t.d}</div></div>`).join("");
+
+  renderNotes("notes", DATA.notes);
+
+  // pain
+  table("t-pain", [{ t: "Zona", l: 1 }, { t: "Ultimo controllo" }, { t: "0-10" }, { t: "Semaforo", l: 1 }, { t: "Stato", l: 1 }],
+    Object.values(sites).sort((a, b) => a.closed - b.closed || b.d.localeCompare(a.d)).map(p => [p.site, fmtDay(p.d), p.score.split(" ")[0], p.light, p.closed ? "chiuso" : "aperto"]));
+  const t = document.getElementById("t-pain-all");
+  t.innerHTML = "<thead><tr><th class='l'>Data</th><th class='l'>Zona</th><th>0-10</th><th class='l'>Semaforo</th><th class='l'>Decisione</th></tr></thead><tbody>" +
+    DATA.pain.slice().reverse().map(p => `<tr><td class="l">${fmtDay(p.d)}</td><td class="l">${p.site}</td><td>${p.score}</td><td class="l">${p.light}</td><td class="wrap">${p.decision}</td></tr>`).join("") + "</tbody>";
+
+  // recovery
+  const markers = raceMarkers();
+  timeLine(document.getElementById("c-rhr"), { color: "--s1", markers,
+    points: rec.map(r => ({ d: r.d, y: r.rhr, lo: r.rhrBand && r.rhrBand[0], hi: r.rhrBand && r.rhrBand[1], tip: recTip(r) })) });
+  timeLine(document.getElementById("c-hrv"), { color: "--s1", markers,
+    points: rec.map(r => ({ d: r.d, y: r.hrv, lo: r.hrvBand && r.hrvBand[0], hi: r.hrvBand && r.hrvBand[1], tip: recTip(r) })) });
+  const last7 = DATA.recovery.slice(-7);
+  const bad = r => badRhr(r) || badHrv(r);
+  const nBad = last7.filter(bad).length, run = longestRun(last7, bad);
+  setText("l-recovery", `Ultimi 7 giorni: ${nBad} ${nBad === 1 ? "giorno" : "giorni"} con FC a riposo sopra la fascia o HRV sotto. ` +
+    (run >= 3 ? `${run} di fila: è un messaggio, vale la pena parlarne con il coach.` : "Nessun segnale che duri 3 giorni di fila."));
+  const first30 = mean(lastN(DATA.recovery.slice(0, 37), "rhr", 30)), recent30 = mean(lastN(DATA.recovery, "rhr", 30));
+  setText("r-rhr", `Media degli ultimi 30 giorni ${fmtNum(recent30)} bpm, contro ${fmtNum(first30)} nei primi 30 giorni registrati (da ${fmtDay(DATA.recovery[0].d)}). Una FC a riposo che scende nei mesi è un segno della base aerobica che cresce.`);
+  const h0 = mean(lastN(DATA.recovery.slice(0, 37), "hrv", 30)), h1 = mean(lastN(DATA.recovery, "hrv", 30));
+  setText("r-hrv", `Media degli ultimi 30 giorni ${fmtNum(h1)} ms, contro ${fmtNum(h0)} nei primi 30 giorni registrati. L'HRV si legge sulla tendenza e sulla fascia, mai sul singolo valore.`);
+
+  // sleep
+  const sv = sleep.filter(s => s.total != null);
+  bars(document.getElementById("c-sleep"), {
+    cats: sv.map(s => fmtDay(s.d)),
+    stacks: [{ name: "Sonno", color: "--s1", values: sv.map(s => s.total / 60) }],
+    refs: [{ y: 7, label: "7 h" }],
+    yFmt: v => v + " h",
+    tip: i => { const s = sv[i], r = recOf(s.d); return `<b>Notte verso il ${fmtDay(s.d)}</b><br>${hm(s.total)} · punteggio ${s.score ?? "–"}<br><span class="m">profondo ${hm(s.deep)} · REM ${hm(s.rem)}</span>` + (r ? `<br><span class="m">FC a riposo ${r.rhr ?? "–"} · HRV ${r.hrv ?? "–"}</span>` : ""); },
+  });
+  const under6 = DATA.sleep.slice(-14).filter(s => s.total != null && s.total < 360).length;
+  setText("l-sleep", `Media delle ultime 7 notti ${hm(Math.round(mean(sl7.map(s => s.total))))}; nelle ultime 14 notti ${under6} sotto le 6 ore. Una notte corta è rumore, più notti corte di fila pesano sul recupero.`);
+  table("t-sleep", [{ t: "Notte", l: 1 }, { t: "Totale" }, { t: "Profondo" }, { t: "REM" }, { t: "Punteggio" }],
+    DATA.sleep.slice(-14).reverse().map(s => [fmtDay(s.d), hm(s.total), hm(s.deep), hm(s.rem), s.score ?? "–"]));
+
+  setText("foot", `Dati: Garmin Connect (health-log/daily-health.md) e pain log. Generato il ${fmtDay(DATA.generated)} da .claude/scripts/build_health_pages.py.`);
+}
+render();
+let rt;
+window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+</script>
+</body>
+</html>

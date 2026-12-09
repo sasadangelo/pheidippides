@@ -40,6 +40,9 @@ Run every command from the repository root. Read `athlete-profile.md` first.
 - Never change `.claude/training-zones.yaml`, HR max included, and never touch the
   `## Coach Review` sections or `training-plan.md`: if a health signal should change a session,
   say so in the reply for the running coach.
+- **Dashboards**: after a run that changes a health or nutrition log, rebuild `docs/salute.html`
+  and `docs/nutrizione.html` and, when the verdict changed, add the commentary entry
+  (`.claude/skills/health-coach/references/dashboard.md`).
 - **Safety**: never diagnose, prescribe medication or interpret emergencies, and never replace a
   doctor, a clinician or a registered dietitian. Recommend medical advice for persistent,
   worsening, severe or concerning symptoms; urgent care for a possible emergency. Never

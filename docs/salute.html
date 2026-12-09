@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salute · Recupero, sonno e dolori</title>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f4f3ef;
+  --surface-1: #fcfcfb;
+  --border: #e2e1dc;
+  --grid: #ebeae6;
+  --axis: #a3a29c;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #77766f;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --s4: #eda100; --s5: #e87ba4; --s6: #008300;
+  --neutral: #b9b8b1;
+  --ref: #77766f;
+  --good: #0ca30c; --warning: #fab219; --critical: #d03b3b;
+  --good-text: #006300;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --page: #111110;
+    --surface-1: #1a1a19;
+    --border: #2e2e2b;
+    --grid: #2a2a28;
+    --axis: #5d5c56;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #96958d;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+    --neutral: #55544f;
+    --ref: #96958d;
+    --good-text: #3fbf3f;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #111110;
+  --surface-1: #1a1a19;
+  --border: #2e2e2b;
+  --grid: #2a2a28;
+  --axis: #5d5c56;
+  --text-primary: #f0efec;
+  --text-secondary: #c3c2b7;
+  --text-muted: #96958d;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #c98500; --s5: #d55181; --s6: #008300;
+  --neutral: #55544f;
+  --ref: #96958d;
+  --good-text: #3fbf3f;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+header { margin-bottom: 20px; }
+header a { color: var(--text-secondary); font-size: 13px; }
+h1 { font-size: 26px; margin: 6px 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--text-secondary); margin: 0; }
+nav.toc { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 14px 0 0; font-size: 13px; }
+nav.toc a { color: var(--text-secondary); text-decoration: none; border-bottom: 1px solid var(--border); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 20px 0 28px; }
+.tile { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.tile .k { font-size: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.04em; }
+.tile .v { font-size: 28px; font-weight: 650; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.tile .d { font-size: 12.5px; color: var(--text-secondary); }
+.tile .tag { display: inline-block; font-size: 11px; color: var(--text-muted); margin-left: 4px; }
+section { margin-top: 36px; }
+h2 { font-size: 19px; margin: 0 0 4px; }
+.lead { color: var(--text-secondary); margin: 0 0 14px; max-width: 75ch; }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 14px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px 10px; min-width: 0; }
+.card h3 { font-size: 14px; margin: 0; }
+.card .hint { font-size: 12.5px; color: var(--text-secondary); margin: 2px 0 8px; }
+.card .read { font-size: 13px; color: var(--text-primary); border-top: 1px solid var(--grid); margin-top: 6px; padding-top: 8px; }
+.badge { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px; border: 1px solid var(--border); color: var(--text-secondary); margin-left: 6px; vertical-align: 1px; }
+.badge.decide { color: var(--good-text); border-color: currentColor; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12.5px; color: var(--text-secondary); margin: 0 0 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+.legend i.dot { border-radius: 50%; }
+.legend i.hollow { background: transparent !important; border: 2px solid var(--text-secondary); border-radius: 50%; }
+.legend i.line { height: 0; width: 16px; border-top: 2px dashed var(--ref); border-radius: 0; }
+.chart { width: 100%; position: relative; }
+.chart svg { display: block; overflow: visible; }
+.chart text { fill: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.tw { overflow-x: auto; margin-top: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child, th.l, td.l { text-align: left; }
+th { color: var(--text-secondary); font-weight: 600; font-size: 12px; }
+details { margin-top: 8px; }
+summary { cursor: pointer; color: var(--text-secondary); font-size: 13px; }
+.foot { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; }
+#tip {
+  position: fixed; pointer-events: none; z-index: 10; max-width: 260px;
+  background: var(--surface-1); color: var(--text-primary);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px;
+  font-size: 12.5px; line-height: 1.45; box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+}
+#tip b { font-weight: 650; }
+#tip .m { color: var(--text-secondary); }
+
+.tiles { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.chart text { paint-order: stroke; stroke: var(--surface-1); stroke-width: 3px; stroke-linejoin: round; }
+.btnbar { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 4px; }
+.btn { display: inline-block; padding: 9px 16px; border-radius: 10px; border: 1.5px solid var(--s1); color: var(--s1); background: var(--surface-1); font-weight: 600; font-size: 14px; text-decoration: none; }
+.btn:hover { background: var(--s1); color: var(--surface-1); }
+details.more { margin-top: 6px; border-top: 1px solid var(--grid); padding-top: 6px; }
+details.more > summary { cursor: pointer; font-size: 12.5px; font-weight: 600; color: var(--s1); list-style: none; padding: 2px 0; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::before { content: "▸ "; }
+details.more[open] > summary::before { content: "▾ "; }
+details.more.how { border-top: 0; margin: -8px 0 14px; padding-top: 0; }
+details.more.how .lead { margin: 4px 0 0; font-size: 13.5px; }
+.coach { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+.coach .when { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.coach p, .coach li { max-width: 80ch; }
+.coach h4 { font-size: 13.5px; margin: 12px 0 2px; }
+.coach ul { margin: 4px 0; padding-left: 20px; }
+.prose { font-size: 13.5px; color: var(--text-primary); }
+.prose ul { padding-left: 20px; margin: 6px 0; }
+.prose p { max-width: 80ch; }
+td.wrap { white-space: normal; min-width: 220px; text-align: left; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="index.html">← Pheidippides</a> · <a href="dashboard-p2.html">Training Plan (Period 2) · Dashboard</a> · <a href="nutrizione.html">Nutrizione</a>
+    <h1>Salute · Recupero, sonno e dolori</h1>
+    <p class="sub" id="subtitle"></p>
+    <div class="btnbar"><a class="btn" href="nutrizione.html">🥗 Nutrizione e peso →</a><a class="btn" href="dashboard-p2.html">📊 Dashboard della corsa →</a></div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section id="commento">
+    <h2>Commento del coach della salute</h2>
+    <div class="coach" id="notes"></div>
+  </section>
+
+  <section id="dolori">
+    <h2>Dolori e fastidi</h2>
+    <p class="lead">Il semaforo dell'ultimo controllo per ogni zona. Gli episodi chiusi ("0, risolto") restano nello storico.</p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">🟢 si corre come da piano, con i controlli concordati; 🟡 si riduce (volume prima dell'intensità) e si ricontrolla; 🔴 stop e, se persiste, visita. La scala 0-10 è quella riferita dall'atleta; "n.r." vuol dire non riferito. Le regole sono in <code>.claude/skills/health-coach/references/pain.md</code>.</p></details>
+    <div class="card">
+      <div class="tw"><table id="t-pain"></table></div>
+      <details class="more"><summary>Tutti i controlli, con le decisioni</summary><div class="tw"><table id="t-pain-all"></table></div></details>
+    </div>
+  </section>
+
+  <section id="recupero">
+    <h2>Recupero</h2>
+    <p class="lead" id="l-recovery"></p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">La fascia colorata è il range accettabile dei 7 giorni precedenti (media ± 1 deviazione standard). Conta solo il lato sfavorevole (FC sopra, HRV sotto): un valore fuori fascia per un giorno è rumore, per 3 o più giorni è un messaggio. FC a riposo più alta e HRV più bassa del solito insieme dicono "recupero incompleto". Le linee tratteggiate verticali sono le gare. Sono segnali di recupero, non valori medici.</p></details>
+    <div class="grid2">
+      <div class="card">
+        <h3>FC a riposo</h3>
+        <p class="hint">bpm, ogni notte · più bassa = meglio</p>
+        <div class="chart" id="c-rhr"></div>
+        <details class="more"><summary>Approfondisci</summary><p class="read" id="r-rhr"></p></details>
+      </div>
+      <div class="card">
+        <h3>HRV notturna (RMSSD)</h3>
+        <p class="hint">ms, ogni notte · più alta = meglio</p>
+        <div class="chart" id="c-hrv"></div>
+        <details class="more"><summary>Approfondisci</summary><p class="read" id="r-hrv"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="sonno">
+    <h2>Sonno</h2>
+    <p class="lead" id="l-sleep"></p>
+    <div class="card">
+      <h3>Ore dormite</h3>
+      <p class="hint">ultime 60 notti; il punteggio Garmin e le fasi nel tooltip</p>
+      <div class="chart" id="c-sleep"></div>
+      <details class="more"><summary>Tabella delle ultime 14 notti</summary><div class="tw"><table id="t-sleep"></table></div></details>
+    </div>
+  </section>
+
+  <p class="foot" id="foot"></p>
+</div>
+<div id="tip" hidden></div>
+<script>
+const DATA = {"generated": "2026-12-09", "races": [{"d": "2026-11-08", "name": "Rome 5k"}, {"d": "2026-12-06", "name": "Best Woman (Race)"}], "recovery": [{"d": "2026-08-24", "rhr": 65.0, "rhrBand": null, "hrv": null, "hrvBand": null}, {"d": "2026-08-25", "rhr": 56.0, "rhrBand": null, "hrv": 50.0, "hrvBand": null}, {"d": "2026-08-26", "rhr": 61.0, "rhrBand": [57.0, 64.0], "hrv": 45.0, "hrvBand": null}, {"d": "2026-08-27", "rhr": 60.0, "rhrBand": [57.0, 64.0], "hrv": 51.0, "hrvBand": [46.0, 51.0]}, {"d": "2026-08-28", "rhr": 61.0, "rhrBand": [58.0, 63.0], "hrv": 42.0, "hrvBand": [43.0, 51.0]}, {"d": "2026-08-29", "rhr": 64.0, "rhrBand": [58.0, 64.0], "hrv": 52.0, "hrvBand": [44.0, 52.0]}, {"d": "2026-08-30", "rhr": 62.0, "rhrBand": [59.0, 64.0], "hrv": 45.0, "hrvBand": [44.0, 51.0]}, {"d": "2026-08-31", "rhr": 65.0, "rhrBand": [59.0, 64.0], "hrv": null, "hrvBand": [44.0, 51.0]}, {"d": "2026-09-01", "rhr": 62.0, "rhrBand": [61.0, 64.0], "hrv": 52.0, "hrvBand": [44.0, 52.0]}, {"d": "2026-09-02", "rhr": 61.0, "rhrBand": [61.0, 64.0], "hrv": 40.0, "hrvBand": [42.0, 52.0]}, {"d": "2026-09-03", "rhr": 61.0, "rhrBand": [61.0, 64.0], "hrv": 45.0, "hrvBand": [41.0, 51.0]}, {"d": "2026-09-04", "rhr": 58.0, "rhrBand": [60.0, 64.0], "hrv": 41.0, "hrvBand": [41.0, 51.0]}, {"d": "2026-09-05", "rhr": 60.0, "rhrBand": [59.0, 63.0], "hrv": 47.0, "hrvBand": [41.0, 49.0]}, {"d": "2026-09-06", "rhr": 57.0, "rhrBand": [58.0, 63.0], "hrv": 53.0, "hrvBand": [41.0, 51.0]}, {"d": "2026-09-07", "rhr": 58.0, "rhrBand": [58.0, 61.0], "hrv": 43.0, "hrvBand": [41.0, 51.0]}, {"d": "2026-09-08", "rhr": 60.0, "rhrBand": [58.0, 61.0], "hrv": 47.0, "hrvBand": [41.0, 49.0]}, {"d": "2026-09-09", "rhr": 53.0, "rhrBand": [56.0, 61.0], "hrv": 57.0, "hrvBand": [42.0, 53.0]}, {"d": "2026-09-10", "rhr": 56.0, "rhrBand": [55.0, 60.0], "hrv": 56.0, "hrvBand": [43.0, 55.0]}, {"d": "2026-09-11", "rhr": 55.0, "rhrBand": [55.0, 59.0], "hrv": 58.0, "hrvBand": [46.0, 57.0]}, {"d": "2026-09-12", "rhr": 55.0, "rhrBand": [54.0, 58.0], "hrv": 56.0, "hrvBand": [48.0, 58.0]}, {"d": "2026-09-13", "rhr": 53.0, "rhrBand": [53.0, 58.0], "hrv": 59.0, "hrvBand": [48.0, 59.0]}, {"d": "2026-09-14", "rhr": 59.0, "rhrBand": [53.0, 58.0], "hrv": 52.0, "hrvBand": [51.0, 59.0]}, {"d": "2026-09-15", "rhr": 55.0, "rhrBand": [53.0, 57.0], "hrv": 53.0, "hrvBand": [54.0, 58.0]}, {"d": "2026-09-16", "rhr": 57.0, "rhrBand": [54.0, 57.0], "hrv": 55.0, "hrvBand": [53.0, 58.0]}, {"d": "2026-09-17", "rhr": 59.0, "rhrBand": [54.0, 58.0], "hrv": 55.0, "hrvBand": [53.0, 58.0]}, {"d": "2026-09-18", "rhr": 58.0, "rhrBand": [54.0, 59.0], "hrv": 53.0, "hrvBand": [53.0, 57.0]}, {"d": "2026-09-19", "rhr": 56.0, "rhrBand": [55.0, 59.0], "hrv": 57.0, "hrvBand": [53.0, 57.0]}, {"d": "2026-09-20", "rhr": 56.0, "rhrBand": [56.0, 59.0], "hrv": 56.0, "hrvBand": [53.0, 56.0]}, {"d": "2026-09-21", "rhr": 61.0, "rhrBand": [56.0, 59.0], "hrv": null, "hrvBand": [53.0, 56.0]}, {"d": "2026-09-22", "rhr": 60.0, "rhrBand": [56.0, 60.0], "hrv": 47.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-09-23", "rhr": 56.0, "rhrBand": [56.0, 60.0], "hrv": 58.0, "hrvBand": [51.0, 58.0]}, {"d": "2026-09-24", "rhr": 56.0, "rhrBand": [56.0, 60.0], "hrv": 57.0, "hrvBand": [51.0, 58.0]}, {"d": "2026-09-25", "rhr": 55.0, "rhrBand": [55.0, 59.0], "hrv": 57.0, "hrvBand": [52.0, 59.0]}, {"d": "2026-09-26", "rhr": 59.0, "rhrBand": [55.0, 60.0], "hrv": 56.0, "hrvBand": [51.0, 59.0]}, {"d": "2026-09-27", "rhr": 53.0, "rhrBand": [54.0, 60.0], "hrv": 55.0, "hrvBand": [51.0, 59.0]}, {"d": "2026-09-28", "rhr": 57.0, "rhrBand": [54.0, 59.0], "hrv": 49.0, "hrvBand": [50.0, 58.0]}, {"d": "2026-09-29", "rhr": 57.0, "rhrBand": [54.0, 58.0], "hrv": 52.0, "hrvBand": [52.0, 58.0]}, {"d": "2026-09-30", "rhr": 58.0, "rhrBand": [55.0, 58.0], "hrv": 53.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-01", "rhr": 55.0, "rhrBand": [54.0, 58.0], "hrv": 58.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-02", "rhr": 57.0, "rhrBand": [55.0, 58.0], "hrv": 54.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-03", "rhr": 57.0, "rhrBand": [55.0, 58.0], "hrv": 57.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-04", "rhr": 61.0, "rhrBand": [56.0, 59.0], "hrv": null, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-05", "rhr": 56.0, "rhrBand": [56.0, 59.0], "hrv": 54.0, "hrvBand": [53.0, 57.0]}, {"d": "2026-10-06", "rhr": 60.0, "rhrBand": [56.0, 60.0], "hrv": 54.0, "hrvBand": [53.0, 57.0]}, {"d": "2026-10-07", "rhr": 57.0, "rhrBand": [56.0, 60.0], "hrv": 57.0, "hrvBand": [54.0, 57.0]}, {"d": "2026-10-08", "rhr": 55.0, "rhrBand": [56.0, 60.0], "hrv": 49.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-09", "rhr": 55.0, "rhrBand": [55.0, 59.0], "hrv": 54.0, "hrvBand": [51.0, 57.0]}, {"d": "2026-10-10", "rhr": 55.0, "rhrBand": [55.0, 59.0], "hrv": 55.0, "hrvBand": [51.0, 56.0]}, {"d": "2026-10-11", "rhr": 57.0, "rhrBand": [55.0, 58.0], "hrv": 54.0, "hrvBand": [52.0, 56.0]}, {"d": "2026-10-12", "rhr": 55.0, "rhrBand": [55.0, 58.0], "hrv": 52.0, "hrvBand": [51.0, 56.0]}, {"d": "2026-10-13", "rhr": 58.0, "rhrBand": [55.0, 57.0], "hrv": 52.0, "hrvBand": [51.0, 56.0]}, {"d": "2026-10-14", "rhr": 60.0, "rhrBand": [55.0, 58.0], "hrv": 51.0, "hrvBand": [51.0, 54.0]}, {"d": "2026-10-15", "rhr": 58.0, "rhrBand": [55.0, 59.0], "hrv": 49.0, "hrvBand": [51.0, 54.0]}, {"d": "2026-10-16", "rhr": 55.0, "rhrBand": [55.0, 59.0], "hrv": 55.0, "hrvBand": [51.0, 55.0]}, {"d": "2026-10-17", "rhr": 57.0, "rhrBand": [56.0, 59.0], "hrv": 49.0, "hrvBand": [50.0, 54.0]}, {"d": "2026-10-18", "rhr": 57.0, "rhrBand": [56.0, 59.0], "hrv": 49.0, "hrvBand": [49.0, 53.0]}, {"d": "2026-10-19", "rhr": 54.0, "rhrBand": [55.0, 59.0], "hrv": 51.0, "hrvBand": [49.0, 53.0]}, {"d": "2026-10-20", "rhr": 55.0, "rhrBand": [55.0, 58.0], "hrv": 53.0, "hrvBand": [49.0, 53.0]}, {"d": "2026-10-21", "rhr": 56.0, "rhrBand": [55.0, 57.0], "hrv": 52.0, "hrvBand": [49.0, 53.0]}, {"d": "2026-10-22", "rhr": 54.0, "rhrBand": [54.0, 57.0], "hrv": 50.0, "hrvBand": [49.0, 53.0]}, {"d": "2026-10-23", "rhr": 60.0, "rhrBand": [54.0, 58.0], "hrv": 53.0, "hrvBand": [49.0, 53.0]}, {"d": "2026-10-24", "rhr": 60.0, "rhrBand": [54.0, 59.0], "hrv": null, "hrvBand": [50.0, 53.0]}, {"d": "2026-10-25", "rhr": 60.0, "rhrBand": [54.0, 60.0], "hrv": 45.0, "hrvBand": [48.0, 53.0]}, {"d": "2026-10-26", "rhr": 59.0, "rhrBand": [55.0, 60.0], "hrv": 44.0, "hrvBand": [46.0, 53.0]}, {"d": "2026-10-27", "rhr": 59.0, "rhrBand": [56.0, 60.0], "hrv": 46.0, "hrvBand": [45.0, 52.0]}, {"d": "2026-10-28", "rhr": 60.0, "rhrBand": [57.0, 61.0], "hrv": 46.0, "hrvBand": [44.0, 50.0]}, {"d": "2026-10-29", "rhr": 62.0, "rhrBand": [59.0, 61.0], "hrv": 49.0, "hrvBand": [44.0, 50.0]}, {"d": "2026-10-30", "rhr": 61.0, "rhrBand": [59.0, 61.0], "hrv": 42.0, "hrvBand": [43.0, 47.0]}, {"d": "2026-10-31", "rhr": 59.0, "rhrBand": [59.0, 61.0], "hrv": 48.0, "hrvBand": [44.0, 48.0]}, {"d": "2026-11-01", "rhr": 61.0, "rhrBand": [59.0, 61.0], "hrv": 51.0, "hrvBand": [44.0, 49.0]}, {"d": "2026-11-02", "rhr": 58.0, "rhrBand": [59.0, 61.0], "hrv": 43.0, "hrvBand": [43.0, 49.0]}, {"d": "2026-11-03", "rhr": 59.0, "rhrBand": [59.0, 61.0], "hrv": 44.0, "hrvBand": [43.0, 49.0]}, {"d": "2026-11-04", "rhr": 56.0, "rhrBand": [58.0, 61.0], "hrv": 52.0, "hrvBand": [43.0, 51.0]}, {"d": "2026-11-05", "rhr": 57.0, "rhrBand": [57.0, 60.0], "hrv": 49.0, "hrvBand": [43.0, 51.0]}, {"d": "2026-11-06", "rhr": 57.0, "rhrBand": [57.0, 60.0], "hrv": 51.0, "hrvBand": [45.0, 52.0]}, {"d": "2026-11-07", "rhr": 62.0, "rhrBand": [57.0, 61.0], "hrv": 47.0, "hrvBand": [45.0, 51.0]}, {"d": "2026-11-08", "rhr": 58.0, "rhrBand": [56.0, 60.0], "hrv": 47.0, "hrvBand": [44.0, 51.0]}, {"d": "2026-11-09", "rhr": 63.0, "rhrBand": [56.0, 61.0], "hrv": 37.0, "hrvBand": [42.0, 51.0]}, {"d": "2026-11-10", "rhr": 61.0, "rhrBand": [57.0, 62.0], "hrv": 43.0, "hrvBand": [42.0, 51.0]}, {"d": "2026-11-11", "rhr": 57.0, "rhrBand": [57.0, 62.0], "hrv": 50.0, "hrvBand": [42.0, 51.0]}, {"d": "2026-11-12", "rhr": 59.0, "rhrBand": [57.0, 62.0], "hrv": 45.0, "hrvBand": [41.0, 50.0]}, {"d": "2026-11-13", "rhr": 59.0, "rhrBand": [58.0, 62.0], "hrv": 49.0, "hrvBand": [41.0, 49.0]}, {"d": "2026-11-14", "rhr": 55.0, "rhrBand": [56.0, 61.0], "hrv": 51.0, "hrvBand": [41.0, 51.0]}, {"d": "2026-11-15", "rhr": 61.0, "rhrBand": [57.0, 62.0], "hrv": 44.0, "hrvBand": [41.0, 50.0]}, {"d": "2026-11-16", "rhr": 59.0, "rhrBand": [57.0, 61.0], "hrv": 39.0, "hrvBand": [42.0, 50.0]}, {"d": "2026-11-17", "rhr": 57.0, "rhrBand": [56.0, 60.0], "hrv": 46.0, "hrvBand": [42.0, 50.0]}, {"d": "2026-11-18", "rhr": 57.0, "rhrBand": [56.0, 60.0], "hrv": 48.0, "hrvBand": [42.0, 50.0]}, {"d": "2026-11-19", "rhr": 58.0, "rhrBand": [56.0, 60.0], "hrv": null, "hrvBand": [42.0, 50.0]}, {"d": "2026-11-20", "rhr": 62.0, "rhrBand": [56.0, 61.0], "hrv": null, "hrvBand": [42.0, 50.0]}, {"d": "2026-11-21", "rhr": 57.0, "rhrBand": [57.0, 61.0], "hrv": 46.0, "hrvBand": [42.0, 48.0]}, {"d": "2026-11-22", "rhr": 58.0, "rhrBand": [57.0, 60.0], "hrv": 44.0, "hrvBand": [42.0, 48.0]}, {"d": "2026-11-23", "rhr": 54.0, "rhrBand": [55.0, 60.0], "hrv": 44.0, "hrvBand": [44.0, 47.0]}, {"d": "2026-11-24", "rhr": 53.0, "rhrBand": [54.0, 60.0], "hrv": 55.0, "hrvBand": [43.0, 51.0]}, {"d": "2026-11-25", "rhr": 56.0, "rhrBand": [54.0, 60.0], "hrv": 53.0, "hrvBand": [44.0, 53.0]}, {"d": "2026-11-26", "rhr": 55.0, "rhrBand": [54.0, 59.0], "hrv": null, "hrvBand": [44.0, 53.0]}, {"d": "2026-11-27", "rhr": 53.0, "rhrBand": [53.0, 57.0], "hrv": 53.0, "hrvBand": [45.0, 54.0]}, {"d": "2026-11-28", "rhr": 56.0, "rhrBand": [53.0, 57.0], "hrv": 51.0, "hrvBand": [46.0, 54.0]}, {"d": "2026-11-29", "rhr": 59.0, "rhrBand": [53.0, 57.0], "hrv": 47.0, "hrvBand": [47.0, 54.0]}, {"d": "2026-11-30", "rhr": 53.0, "rhrBand": [53.0, 57.0], "hrv": 47.0, "hrvBand": [48.0, 54.0]}, {"d": "2026-12-01", "rhr": 56.0, "rhrBand": [54.0, 57.0], "hrv": 48.0, "hrvBand": [47.0, 52.0]}, {"d": "2026-12-02", "rhr": 49.0, "rhrBand": [52.0, 57.0], "hrv": 52.0, "hrvBand": [47.0, 52.0]}, {"d": "2026-12-03", "rhr": 55.0, "rhrBand": [52.0, 57.0], "hrv": 57.0, "hrvBand": [47.0, 54.0]}, {"d": "2026-12-04", "rhr": 58.0, "rhrBand": [52.0, 58.0], "hrv": null, "hrvBand": [47.0, 54.0]}, {"d": "2026-12-05", "rhr": 58.0, "rhrBand": [52.0, 59.0], "hrv": 55.0, "hrvBand": [47.0, 55.0]}, {"d": "2026-12-06", "rhr": 59.0, "rhrBand": [52.0, 59.0], "hrv": 44.0, "hrvBand": [46.0, 55.0]}, {"d": "2026-12-07", "rhr": 60.0, "rhrBand": [53.0, 60.0], "hrv": 40.0, "hrvBand": [43.0, 55.0]}, {"d": "2026-12-08", "rhr": 52.0, "rhrBand": [52.0, 60.0], "hrv": 51.0, "hrvBand": [44.0, 56.0]}], "sleep": [{"d": "2026-08-24", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-08-25", "total": 415, "deep": 68, "rem": 55, "score": 82.0}, {"d": "2026-08-26", "total": 353, "deep": 50, "rem": 55, "score": 70.0}, {"d": "2026-08-27", "total": 337, "deep": 69, "rem": 55, "score": 72.0}, {"d": "2026-08-28", "total": 434, "deep": 41, "rem": 56, "score": 69.0}, {"d": "2026-08-29", "total": 337, "deep": 56, "rem": 57, "score": 72.0}, {"d": "2026-08-30", "total": 350, "deep": 46, "rem": 62, "score": 69.0}, {"d": "2026-08-31", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-09-01", "total": 357, "deep": 42, "rem": 63, "score": 71.0}, {"d": "2026-09-02", "total": 332, "deep": 47, "rem": 47, "score": 65.0}, {"d": "2026-09-03", "total": 380, "deep": 87, "rem": 46, "score": 72.0}, {"d": "2026-09-04", "total": 312, "deep": 29, "rem": 87, "score": 66.0}, {"d": "2026-09-05", "total": 283, "deep": 50, "rem": 42, "score": 60.0}, {"d": "2026-09-06", "total": 301, "deep": 45, "rem": 55, "score": 65.0}, {"d": "2026-09-07", "total": 373, "deep": 58, "rem": 78, "score": 75.0}, {"d": "2026-09-08", "total": 409, "deep": 52, "rem": 50, "score": 73.0}, {"d": "2026-09-09", "total": 349, "deep": 65, "rem": 75, "score": 77.0}, {"d": "2026-09-10", "total": 351, "deep": 58, "rem": 37, "score": 70.0}, {"d": "2026-09-11", "total": 425, "deep": 33, "rem": 81, "score": 82.0}, {"d": "2026-09-12", "total": 406, "deep": 37, "rem": 61, "score": 72.0}, {"d": "2026-09-13", "total": 377, "deep": 68, "rem": 82, "score": 79.0}, {"d": "2026-09-14", "total": 306, "deep": 63, "rem": null, "score": 52.0}, {"d": "2026-09-15", "total": 418, "deep": 105, "rem": 83, "score": 79.0}, {"d": "2026-09-16", "total": 344, "deep": 46, "rem": 63, "score": 72.0}, {"d": "2026-09-17", "total": 436, "deep": 49, "rem": 54, "score": 62.0}, {"d": "2026-09-18", "total": 352, "deep": 39, "rem": 47, "score": 70.0}, {"d": "2026-09-19", "total": 505, "deep": 65, "rem": 62, "score": 84.0}, {"d": "2026-09-20", "total": 346, "deep": 68, "rem": 34, "score": 64.0}, {"d": "2026-09-21", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-09-22", "total": 383, "deep": 58, "rem": 57, "score": 67.0}, {"d": "2026-09-23", "total": 370, "deep": 60, "rem": 60, "score": 76.0}, {"d": "2026-09-24", "total": 413, "deep": 42, "rem": 68, "score": 75.0}, {"d": "2026-09-25", "total": 462, "deep": 86, "rem": 36, "score": 70.0}, {"d": "2026-09-26", "total": 411, "deep": 46, "rem": 60, "score": 71.0}, {"d": "2026-09-27", "total": 336, "deep": 39, "rem": 81, "score": 72.0}, {"d": "2026-09-28", "total": 377, "deep": 45, "rem": 83, "score": 77.0}, {"d": "2026-09-29", "total": 329, "deep": 46, "rem": 33, "score": 71.0}, {"d": "2026-09-30", "total": 270, "deep": null, "rem": 31, "score": 48.0}, {"d": "2026-10-01", "total": 438, "deep": 62, "rem": 104, "score": 88.0}, {"d": "2026-10-02", "total": 445, "deep": 55, "rem": 45, "score": 58.0}, {"d": "2026-10-03", "total": 403, "deep": 63, "rem": 47, "score": 77.0}, {"d": "2026-10-04", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-10-05", "total": 367, "deep": 38, "rem": 78, "score": 75.0}, {"d": "2026-10-06", "total": 291, "deep": 72, "rem": 31, "score": 62.0}, {"d": "2026-10-07", "total": 321, "deep": 11, "rem": 84, "score": 64.0}, {"d": "2026-10-08", "total": 343, "deep": 17, "rem": 47, "score": 67.0}, {"d": "2026-10-09", "total": 350, "deep": 66, "rem": 77, "score": 75.0}, {"d": "2026-10-10", "total": 550, "deep": 68, "rem": 143, "score": 92.0}, {"d": "2026-10-11", "total": 490, "deep": 59, "rem": 50, "score": 76.0}, {"d": "2026-10-12", "total": 373, "deep": 54, "rem": 72, "score": 78.0}, {"d": "2026-10-13", "total": 402, "deep": 62, "rem": 42, "score": 76.0}, {"d": "2026-10-14", "total": 344, "deep": 72, "rem": 50, "score": 71.0}, {"d": "2026-10-15", "total": 321, "deep": 59, "rem": 23, "score": 65.0}, {"d": "2026-10-16", "total": 379, "deep": 75, "rem": 47, "score": 56.0}, {"d": "2026-10-17", "total": 452, "deep": 100, "rem": 75, "score": 67.0}, {"d": "2026-10-18", "total": 344, "deep": 56, "rem": 60, "score": 70.0}, {"d": "2026-10-19", "total": 401, "deep": 81, "rem": 62, "score": 80.0}, {"d": "2026-10-20", "total": 466, "deep": 77, "rem": 89, "score": 80.0}, {"d": "2026-10-21", "total": 369, "deep": 50, "rem": 91, "score": 75.0}, {"d": "2026-10-22", "total": 468, "deep": 74, "rem": 107, "score": 88.0}, {"d": "2026-10-23", "total": 345, "deep": 73, "rem": 39, "score": 69.0}, {"d": "2026-10-24", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-10-25", "total": 492, "deep": 61, "rem": 83, "score": 67.0}, {"d": "2026-10-26", "total": 370, "deep": 46, "rem": 43, "score": 69.0}, {"d": "2026-10-27", "total": 454, "deep": 53, "rem": 44, "score": 61.0}, {"d": "2026-10-28", "total": 335, "deep": 60, "rem": 58, "score": 73.0}, {"d": "2026-10-29", "total": 372, "deep": 52, "rem": 57, "score": 72.0}, {"d": "2026-10-30", "total": 486, "deep": 38, "rem": 89, "score": 79.0}, {"d": "2026-10-31", "total": 529, "deep": 51, "rem": 67, "score": 71.0}, {"d": "2026-11-01", "total": 378, "deep": 61, "rem": 55, "score": 71.0}, {"d": "2026-11-02", "total": 418, "deep": 52, "rem": 48, "score": 76.0}, {"d": "2026-11-03", "total": 427, "deep": 31, "rem": 69, "score": 76.0}, {"d": "2026-11-04", "total": 483, "deep": 112, "rem": 98, "score": 91.0}, {"d": "2026-11-05", "total": 352, "deep": 23, "rem": 46, "score": 71.0}, {"d": "2026-11-06", "total": 445, "deep": 58, "rem": 55, "score": 76.0}, {"d": "2026-11-07", "total": 458, "deep": 58, "rem": 72, "score": 79.0}, {"d": "2026-11-08", "total": 391, "deep": 99, "rem": 22, "score": 52.0}, {"d": "2026-11-09", "total": 344, "deep": 52, "rem": 34, "score": 63.0}, {"d": "2026-11-10", "total": 469, "deep": 61, "rem": 65, "score": 79.0}, {"d": "2026-11-11", "total": 406, "deep": 64, "rem": 50, "score": 76.0}, {"d": "2026-11-12", "total": 401, "deep": 11, "rem": 64, "score": 65.0}, {"d": "2026-11-13", "total": 407, "deep": 62, "rem": 71, "score": 78.0}, {"d": "2026-11-14", "total": 341, "deep": 23, "rem": 67, "score": 70.0}, {"d": "2026-11-15", "total": 367, "deep": 61, "rem": 45, "score": 57.0}, {"d": "2026-11-16", "total": 381, "deep": 81, "rem": 16, "score": 46.0}, {"d": "2026-11-17", "total": 447, "deep": 67, "rem": 98, "score": 91.0}, {"d": "2026-11-18", "total": 435, "deep": 79, "rem": 80, "score": 87.0}, {"d": "2026-11-19", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-11-20", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-11-21", "total": 363, "deep": 81, "rem": 86, "score": 78.0}, {"d": "2026-11-22", "total": 398, "deep": 62, "rem": 54, "score": 77.0}, {"d": "2026-11-23", "total": 381, "deep": 56, "rem": 98, "score": 81.0}, {"d": "2026-11-24", "total": 479, "deep": 51, "rem": 72, "score": 80.0}, {"d": "2026-11-25", "total": 376, "deep": 55, "rem": 74, "score": 78.0}, {"d": "2026-11-26", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-11-27", "total": 408, "deep": 69, "rem": 74, "score": 81.0}, {"d": "2026-11-28", "total": 431, "deep": 87, "rem": 81, "score": 83.0}, {"d": "2026-11-29", "total": 390, "deep": 70, "rem": 32, "score": 48.0}, {"d": "2026-11-30", "total": 365, "deep": 47, "rem": 72, "score": 77.0}, {"d": "2026-12-01", "total": 326, "deep": 58, "rem": 56, "score": 69.0}, {"d": "2026-12-02", "total": 490, "deep": 83, "rem": 59, "score": 86.0}, {"d": "2026-12-03", "total": 446, "deep": 57, "rem": 113, "score": 89.0}, {"d": "2026-12-04", "total": null, "deep": null, "rem": null, "score": null}, {"d": "2026-12-05", "total": 400, "deep": 62, "rem": null, "score": 44.0}, {"d": "2026-12-06", "total": 305, "deep": 58, "rem": 14, "score": 51.0}, {"d": "2026-12-07", "total": 465, "deep": 56, "rem": 103, "score": 84.0}, {"d": "2026-12-08", "total": 412, "deep": 79, "rem": 75, "score": 81.0}], "pain": [{"d": "2026-12-06", "site": "Arco plantare, mesopiede", "where": "Arco plantare, mesopiede (\"sotto la curva\"; storicamente sempre l'arco, una sola volta il tallone — atleta 6/12; piede sinistro, confermato)", "score": "~1 (\"appena appena\")", "light": "🟢 Verde", "decision": "Camminata facile oggi pomeriggio ok; stretching polpaccio/fascia; niente forza su polpacci e piedi finché i primi passi non sono puliti. In casa scarpe ammortizzate con supporto all'arco, non scalzo né ciabatte piatte. Controllo ai primi passi del 7/12: se peggio di oggi o >2/10 → giallo; dolore puntuale premendo un osso del mesopiede (dorso o lato interno), gonfiore o lividi → rosso, visita", "closed": false}, {"d": "2026-12-07", "site": "Tendine d'Achille dx", "where": "Tendine d'Achille dx (\"tendine del polpaccio destro\", \"sopra il tallone\", confermato)", "score": "n.r. (\"un po' indolenzito\")", "light": "🟢 Verde", "decision": "Nessuna corsa il 7/12 (transizione). Controllo ai primi passi dell'8/12", "closed": false}, {"d": "2026-12-07", "site": "Anca dx, glutei, attacco gluteo-femorali", "where": "Anca dx, glutei, attacco gluteo-femorali", "score": "n.r. (\"un po' indolenzito\")", "light": "🟢 Verde", "decision": "DOMS da gara (24-72 h): mobilità dolce, figura 4, ponte gluteo; nessun cambio", "closed": false}, {"d": "2026-12-08", "site": "Tendine d'Achille dx", "where": "Tendine d'Achille dx", "score": "0", "light": "🟢 Verde", "decision": "Resta aperto fino al test del 16/12. Ogni mattina: rigidità ai primi passi e sulle scale, prova della pinza (stringere il tendine 2-6 cm sopra il tallone tra pollice e indice), gonfiore o ispessimento. Niente calf raise e avampiede in S15 (già da piano). Allunghi di S16 (dom 20) e calf raise del test (mer 16) solo con 5 mattine pulite di fila. 🟡 se: rigidità al mattino che dura oltre i primi passi, 3+/10, dolore alla pinza o sulle scale, fastidio negli allunghi. 🔴 se: dolore acuto puntuale, gonfiore, zoppia, non riesce a salire sulle punte su una gamba; sensazione di \"calcio\" al polpaccio o polpaccio gonfio e caldo → cure urgenti", "closed": false}, {"d": "2026-12-08", "site": "Anca dx, glutei, attacco gluteo-femorali", "where": "Anca dx, glutei, attacco gluteo-femorali", "score": "0", "light": "🟢 Verde", "decision": "Si chiude con \"0, risolto\" se resta 0 dopo la seduta di forza di mer/gio. Ponte gluteo a due gambe ok; da fermare se tira all'attacco gluteo-femorali. In S16 lo stacco su una gamba si calibra leggero", "closed": false}], "notes": [{"date": "2026-12-08", "lead": "<p>Dopo la Best Woman il recupero è già tornato in fascia: il 7/12 FC a riposo 60 e HRV 40 (i valori peggiori della settimana), l'8/12 di nuovo 52 e 51. Nessun segnale che duri più giorni.</p>", "rest": "<h4>Da tenere d'occhio</h4>\n<ul><li><b>Tendine d'Achille destro</b>: indolenzito il giorno dopo la gara, l'8/12 a 0 con la prova della pinza negativa. Resta aperto fino al test di forza del 16/12: ogni mattina rigidità ai primi passi e pinza. Allunghi e calf raise solo dopo 5 mattine pulite di fila.</li><li><b>Anca destra e glutei</b>: DOMS da gara, a 0 l'8/12. Si chiude se resta a 0 dopo la seduta di forza di metà settimana.</li><li><b>Sonno</b>: la notte prima della gara 5h05, poi 7h45 e 6h52. Una notte corta prima di una gara è normale; l'obiettivo resta stare sopra le 7 ore nelle notti normali.</li></ul>"}]};
+
+const MONTHS = ["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+const toDate = s => new Date(s + "T12:00:00");
+const fmtDay = s => { const d = toDate(s); return d.getDate() + " " + MONTHS[d.getMonth()]; };
+const fmtPace = s => s == null ? "–" : Math.floor(s / 60) + ":" + String(Math.round(s % 60)).padStart(2, "0");
+const fmtNum = (v, n = 1) => v == null ? "–" : v.toFixed(n).replace(".", ",");
+const sum = a => a.reduce((x, y) => x + y, 0);
+const mean = a => a.length ? sum(a) / a.length : null;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const NS = "http://www.w3.org/2000/svg";
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+const metersPerBeat = a => (a.ngp && a.hr) ? (60000 / a.ngp) / a.hr : null;
+
+const TYPES = {
+  long: { name: "Lungo", color: "--s1" },
+  easy: { name: "Facile", color: "--s2" },
+  tempo: { name: "Tempo", color: "--s3" },
+  intervals: { name: "Ripetute", color: "--s4" },
+  race: { name: "Gara", color: "--s5" },
+  other: { name: "Allunghi e riscaldamento", color: "--s6" },
+};
+const typeKey = t => (t === "strides" || t === "warmup") ? "other" : t;
+
+/* ---------- tooltip ---------- */
+const tip = document.getElementById("tip");
+function showTip(evt, html) {
+  tip.innerHTML = html;
+  tip.hidden = false;
+  const r = tip.getBoundingClientRect();
+  let x = evt.clientX + 14, y = evt.clientY + 14;
+  if (x + r.width > window.innerWidth - 8) x = evt.clientX - r.width - 14;
+  if (y + r.height > window.innerHeight - 8) y = evt.clientY - r.height - 14;
+  tip.style.left = Math.max(8, x) + "px";
+  tip.style.top = Math.max(8, y) + "px";
+}
+function bindTip(node, html) {
+  node.addEventListener("pointerenter", e => showTip(e, html));
+  node.addEventListener("pointermove", e => showTip(e, html));
+  node.addEventListener("pointerleave", () => { tip.hidden = true; });
+  node.style.cursor = "default";
+}
+
+function niceTicks(min, max, count = 5, int = false) {
+  if (min === max) { min -= 1; max += 1; }
+  const span = max - min;
+  const raw = span / count;
+  const pow = Math.pow(10, Math.floor(Math.log10(raw)));
+  const step = Math.max(int ? 1 : 0, [1, 2, 2.5, 5, 10].map(m => m * pow).filter(s => !int || Number.isInteger(s)).find(s => span / s <= count) || 10 * pow);
+  const t0 = Math.floor(min / step) * step, t1 = Math.ceil(max / step) * step;
+  const ticks = [];
+  for (let t = t0; t <= t1 + step / 2; t += step) ticks.push(+t.toFixed(10));
+  return ticks;
+}
+
+function frame(container, height) {
+  container.innerHTML = "";
+  const w = Math.max(260, container.clientWidth);
+  const svg = el("svg", { width: w, height, role: "img" }, container);
+  return { svg, w, h: height };
+}
+
+function yAxis(svg, m, w, ticks, y, fmt) {
+  for (const t of ticks) {
+    el("line", { x1: m.l, x2: w - m.r, y1: y(t), y2: y(t), stroke: css("--grid"), "stroke-width": 1 }, svg);
+    const tx = el("text", { x: m.l - 6, y: y(t) + 4, "text-anchor": "end" }, svg);
+    tx.textContent = fmt(t);
+  }
+}
+
+/* Time-scaled dot chart. series: [{name, color, points:[{d, y, lo, hi, hollow, tip}], line}] */
+function timeDots(container, opts) {
+  const { svg, w, h } = frame(container, opts.height || 220);
+  const m = { l: 44, r: 14, t: 12, b: 26 };
+  const pts = opts.series.flatMap(s => s.points);
+  if (!pts.length) return;
+  const days = (opts.domain || pts.map(p => p.d)).map(d => toDate(d).getTime());
+  let x0 = Math.min(...days), x1 = Math.max(...days);
+  const padX = Math.max(86400000 * 2, (x1 - x0) * 0.04);
+  x0 -= padX; x1 += padX;
+  const ys = pts.flatMap(p => [p.y, p.lo, p.hi]).filter(v => v != null).concat((opts.refs || []).map(r => r.y));
+  let ymin = opts.yMin != null ? opts.yMin : Math.min(...ys), ymax = opts.yMax != null ? opts.yMax : Math.max(...ys);
+  const pad = (ymax - ymin) * 0.08 || 1;
+  if (opts.yMin == null) ymin -= pad;
+  if (opts.yMax == null) ymax += pad;
+  const ticks = niceTicks(ymin, ymax, opts.ticks || 4, opts.int).filter(t => t >= ymin - 1e-9 && t <= ymax + 1e-9);
+  const x = t => m.l + (t - x0) / (x1 - x0) * (w - m.l - m.r);
+  const yRaw = v => m.t + (ymax - v) / (ymax - ymin) * (h - m.t - m.b);
+  const y = opts.invert ? v => (h - m.b) - (yRaw(v) - m.t) : yRaw;
+  yAxis(svg, m, w, ticks, y, opts.yFmt || (v => v));
+  el("line", { x1: m.l, x2: w - m.r, y1: h - m.b, y2: h - m.b, stroke: css("--axis") }, svg);
+  // monthly ticks
+  const start = new Date(x0); start.setDate(1); start.setMonth(start.getMonth() + 1);
+  for (let d = new Date(start); d.getTime() <= x1; d.setMonth(d.getMonth() + 1)) {
+    const xx = x(d.getTime());
+    el("line", { x1: xx, x2: xx, y1: h - m.b, y2: h - m.b + 4, stroke: css("--axis") }, svg);
+    const tx = el("text", { x: xx, y: h - m.b + 16, "text-anchor": "middle" }, svg);
+    tx.textContent = "1 " + MONTHS[d.getMonth()];
+  }
+  for (const r of opts.refs || []) {
+    el("line", { x1: m.l, x2: w - m.r, y1: y(r.y), y2: y(r.y), stroke: css("--ref"), "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
+    const tx = el("text", { x: w - m.r, y: y(r.y) - 5, "text-anchor": "end" }, svg);
+    tx.textContent = r.label;
+  }
+  const surface = css("--surface-1");
+  for (const s of opts.series) {
+    const color = css(s.color);
+    const sp = [...s.points].sort((a, b) => toDate(a.d) - toDate(b.d));
+    if (s.line && sp.length > 1) {
+      el("path", { d: sp.map((p, i) => (i ? "L" : "M") + x(toDate(p.d).getTime()) + " " + y(p.y)).join(" "), fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round", opacity: 0.55 }, svg);
+    }
+    for (const p of sp) {
+      const g = el("g", {}, svg);
+      const cx = x(toDate(p.d).getTime()) + (p.dx || 0);
+      if (p.band) {
+        // red outside the planned band (too fast above, too slow below), green inside it
+        const ya = y(p.band[0]), yb = y(p.band[1]), top = Math.min(ya, yb), bottom = Math.max(ya, yb);
+        const col = { x: cx - 10, width: 20 };
+        el("rect", { ...col, y: m.t, height: Math.max(0, top - m.t), fill: css("--critical"), opacity: 0.16 }, g);
+        el("rect", { ...col, y: top, height: bottom - top, fill: css("--good"), opacity: 0.32 }, g);
+        el("rect", { ...col, y: bottom, height: Math.max(0, h - m.b - bottom), fill: css("--critical"), opacity: 0.16 }, g);
+      }
+      if (p.lo != null && p.hi != null) {
+        el("line", { x1: cx, x2: cx, y1: y(p.lo), y2: y(p.hi), stroke: color, "stroke-width": 4, "stroke-linecap": "round", opacity: 0.45 }, g);
+      }
+      el("circle", { cx, cy: y(p.y), r: p.r || 5, fill: p.hollow ? surface : color, stroke: p.hollow ? color : surface, "stroke-width": p.r ? 1 : 2 }, g);
+      const hit = el("circle", { cx, cy: y(p.y), r: 12, fill: "transparent" }, g);
+      if (p.tip) bindTip(hit, p.tip);
+    }
+  }
+}
+
+/* Category bar chart, optionally stacked. stacks: [{name, color, values[]}] */
+function bars(container, opts) {
+  const { svg, w, h } = frame(container, opts.height || 220);
+  const m = { l: 44, r: 10, t: 14, b: 26 };
+  const n = opts.cats.length;
+  const totals = opts.cats.map((_, i) => sum(opts.stacks.map(s => s.values[i] || 0)));
+  const refs = opts.refs || [];
+  const ymax = Math.max(...totals, ...refs.map(r => r.y)) * 1.1 || 1;
+  const ticks = niceTicks(0, ymax, 4).filter(t => t <= ymax * 1.15);
+  const top = ticks[ticks.length - 1];
+  const y = v => m.t + (top - v) / top * (h - m.t - m.b);
+  yAxis(svg, m, w, ticks, y, opts.yFmt || (v => v));
+  const band = (w - m.l - m.r) / n;
+  const bw = Math.min(42, band * 0.68);
+  const labelEvery = Math.ceil(n / Math.max(1, Math.floor((w - m.l - m.r) / 52)));
+  opts.cats.forEach((cat, i) => {
+    const cx = m.l + band * i + band / 2;
+    let base = 0;
+    const g = el("g", {}, svg);
+    const visible = opts.stacks.map((s, k) => ({ k, v: s.values[i] || 0 })).filter(o => o.v > 0);
+    visible.forEach((o, j) => {
+      const s = opts.stacks[o.k];
+      const y0 = y(base), y1 = y(base + o.v);
+      const gap = j > 0 ? 2 : 0;
+      const hh = Math.max(0, y0 - y1 - gap);
+      const isTop = j === visible.length - 1;
+      const r = isTop ? Math.min(4, hh, bw / 2) : 0;
+      const x0 = cx - bw / 2, yt = y1, yb = y1 + hh;
+      const d = `M${x0} ${yb} L${x0} ${yt + r} Q${x0} ${yt} ${x0 + r} ${yt} L${x0 + bw - r} ${yt} Q${x0 + bw} ${yt} ${x0 + bw} ${yt + r} L${x0 + bw} ${yb} Z`;
+      el("path", { d, fill: css(s.color) }, g);
+      base += o.v;
+    });
+    if (opts.labels && opts.labels[i] != null) {
+      const tx = el("text", { x: cx, y: y(totals[i]) - 5, "text-anchor": "middle", style: "fill:" + css("--text-secondary") }, g);
+      tx.textContent = opts.labels[i];
+    }
+    if (i % labelEvery === 0) {
+      const tx = el("text", { x: cx, y: h - m.b + 16, "text-anchor": "middle" }, svg);
+      tx.textContent = cat;
+    }
+    const hit = el("rect", { x: cx - band / 2, y: m.t, width: band, height: h - m.t - m.b, fill: "transparent" }, g);
+    if (opts.tip) bindTip(hit, opts.tip(i));
+  });
+  el("line", { x1: m.l, x2: w - m.r, y1: h - m.b, y2: h - m.b, stroke: css("--axis") }, svg);
+  for (const r of refs) {
+    el("line", { x1: m.l, x2: w - m.r, y1: y(r.y), y2: y(r.y), stroke: css("--ref"), "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
+    const tx = el("text", { x: w - m.r, y: y(r.y) - 5, "text-anchor": "end" }, svg);
+    tx.textContent = r.label;
+  }
+}
+
+function legend(id, items) {
+  document.getElementById(id).innerHTML = items.map(it =>
+    `<span><i class="${it.cls || ""}" style="${it.color ? "background:var(" + it.color + ")" : ""}"></i>${it.name}</span>`).join("");
+}
+function table(id, head, rows) {
+  const t = document.getElementById(id);
+  t.innerHTML = "<thead><tr>" + head.map(hd => `<th class="${hd.l ? "l" : ""}">${hd.t}</th>`).join("") + "</tr></thead><tbody>" +
+    rows.map(r => "<tr>" + r.map((c, i) => `<td class="${head[i].l ? "l" : ""}">${c}</td>`).join("") + "</tr>").join("") + "</tbody>";
+}
+const setText = (id, html) => { document.getElementById(id).innerHTML = html; };
+
+
+/* Time-scaled line with an optional range band, markers and a crosshair.
+   opts: {points:[{d, y, lo, hi, hollow, tip}], color, height, refs:[{y,label}], markers:[{d,label}], yFmt, trend:{d0, y0, perDay}, dots} */
+function timeLine(container, opts) {
+  const { svg, w, h } = frame(container, opts.height || 220);
+  const m = { l: 44, r: 14, t: 14, b: 26 };
+  const pts = opts.points.filter(p => p.y != null).sort((a, b) => toDate(a.d) - toDate(b.d));
+  if (!pts.length) return;
+  const all = opts.points.map(p => toDate(p.d).getTime());
+  let x0 = Math.min(...all), x1 = Math.max(...all);
+  const padX = Math.max(86400000, (x1 - x0) * 0.02);
+  x0 -= padX; x1 += padX;
+  const ys = opts.points.flatMap(p => [p.y, p.lo, p.hi]).filter(v => v != null).concat((opts.refs || []).map(r => r.y));
+  let ymin = Math.min(...ys), ymax = Math.max(...ys);
+  const pad = (ymax - ymin) * 0.08 || 1;
+  ymin -= pad; ymax += pad;
+  const ticks = niceTicks(ymin, ymax, 4).filter(t => t >= ymin && t <= ymax);
+  const x = t => m.l + (t - x0) / (x1 - x0) * (w - m.l - m.r);
+  const y = v => m.t + (ymax - v) / (ymax - ymin) * (h - m.t - m.b);
+  yAxis(svg, m, w, ticks, y, opts.yFmt || (v => v));
+  el("line", { x1: m.l, x2: w - m.r, y1: h - m.b, y2: h - m.b, stroke: css("--axis") }, svg);
+  const start = new Date(x0); start.setDate(1); start.setMonth(start.getMonth() + 1);
+  for (let d = new Date(start); d.getTime() <= x1; d.setMonth(d.getMonth() + 1)) {
+    const xx = x(d.getTime());
+    el("line", { x1: xx, x2: xx, y1: h - m.b, y2: h - m.b + 4, stroke: css("--axis") }, svg);
+    el("text", { x: xx, y: h - m.b + 16, "text-anchor": "middle" }, svg).textContent = "1 " + MONTHS[d.getMonth()];
+  }
+  const color = css(opts.color || "--s1");
+  // range band, broken where the range is missing
+  let run = [];
+  const flushBand = () => {
+    if (run.length > 1) {
+      const top = run.map(p => `${x(toDate(p.d).getTime())} ${y(p.hi)}`), bot = run.slice().reverse().map(p => `${x(toDate(p.d).getTime())} ${y(p.lo)}`);
+      el("path", { d: "M" + top.concat(bot).join(" L") + " Z", fill: color, opacity: 0.14 }, svg);
+    }
+    run = [];
+  };
+  for (const p of opts.points.slice().sort((a, b) => toDate(a.d) - toDate(b.d))) { if (p.lo != null && p.hi != null) run.push(p); else flushBand(); }
+  flushBand();
+  for (const r of opts.refs || []) {
+    el("line", { x1: m.l, x2: w - m.r, y1: y(r.y), y2: y(r.y), stroke: css("--ref"), "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
+    el("text", { x: w - m.r, y: y(r.y) - 5, "text-anchor": "end" }, svg).textContent = r.label;
+  }
+  for (const mk of opts.markers || []) {
+    const xx = x(toDate(mk.d).getTime());
+    if (xx < m.l || xx > w - m.r) continue;
+    el("line", { x1: xx, x2: xx, y1: m.t, y2: h - m.b, stroke: css("--ref"), "stroke-width": 1, "stroke-dasharray": "2 3" }, svg);
+    const nearEnd = xx > w - m.r - 70;
+    el("text", { x: nearEnd ? xx - 3 : xx + 3, y: m.t + 8, "text-anchor": nearEnd ? "end" : "start" }, svg).textContent = mk.label;
+  }
+  if (opts.trend) {
+    const t = opts.trend, dA = toDate(t.d0).getTime(), dB = x1 - padX;
+    const yAt = ms => t.y0 + t.perDay * (ms - dA) / 86400000;
+    el("line", { x1: x(dA), x2: x(dB), y1: y(yAt(dA)), y2: y(yAt(dB)), stroke: css("--text-secondary"), "stroke-width": 1.5, "stroke-dasharray": "6 4" }, svg);
+  }
+  if (opts.line !== false && pts.length > 1) {
+    el("path", { d: pts.map((p, i) => (i ? "L" : "M") + x(toDate(p.d).getTime()) + " " + y(p.y)).join(" "), fill: "none", stroke: color, "stroke-width": 2, "stroke-linejoin": "round" }, svg);
+  }
+  const surface = css("--surface-1");
+  if (opts.dots) for (const p of pts) {
+    el("circle", { cx: x(toDate(p.d).getTime()), cy: y(p.y), r: 4.5, fill: p.hollow ? surface : color, stroke: p.hollow ? color : surface, "stroke-width": 2 }, svg);
+  }
+  // crosshair + tooltip on the nearest point
+  const cross = el("line", { y1: m.t, y2: h - m.b, stroke: css("--axis"), "stroke-width": 1, visibility: "hidden" }, svg);
+  const focus = el("circle", { r: 5.5, fill: color, stroke: surface, "stroke-width": 2, visibility: "hidden" }, svg);
+  const hit = el("rect", { x: m.l, y: m.t, width: w - m.l - m.r, height: h - m.t - m.b, fill: "transparent" }, svg);
+  const move = e => {
+    const r = svg.getBoundingClientRect(), mx = e.clientX - r.left;
+    let best = pts[0], bd = Infinity;
+    for (const p of pts) { const dd = Math.abs(x(toDate(p.d).getTime()) - mx); if (dd < bd) { bd = dd; best = p; } }
+    const cx = x(toDate(best.d).getTime());
+    cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); cross.setAttribute("visibility", "visible");
+    focus.setAttribute("cx", cx); focus.setAttribute("cy", y(best.y)); focus.setAttribute("visibility", "visible");
+    showTip(e, best.tip || `<b>${fmtDay(best.d)}</b><br>${best.y}`);
+  };
+  hit.addEventListener("pointermove", move);
+  hit.addEventListener("pointerenter", move);
+  hit.addEventListener("pointerleave", () => { tip.hidden = true; cross.setAttribute("visibility", "hidden"); focus.setAttribute("visibility", "hidden"); });
+}
+
+/* Grouped bars. series: [{name, color, values[]}] */
+function groupBars(container, opts) {
+  const { svg, w, h } = frame(container, opts.height || 220);
+  const m = { l: 44, r: 10, t: 14, b: 26 };
+  const n = opts.cats.length, k = opts.series.length;
+  const vals = opts.series.flatMap(s => s.values).filter(v => v != null).concat((opts.refs || []).map(r => r.y));
+  const top = niceTicks(0, Math.max(...vals) * 1.08, 4).slice(-1)[0];
+  const ticks = niceTicks(0, top, 4).filter(t => t <= top);
+  const y = v => m.t + (top - v) / top * (h - m.t - m.b);
+  yAxis(svg, m, w, ticks, y, opts.yFmt || (v => v));
+  const band = (w - m.l - m.r) / n;
+  const bw = Math.min(16, (band * 0.8 - 2 * (k - 1)) / k);
+  const labelEvery = Math.ceil(n / Math.max(1, Math.floor((w - m.l - m.r) / 52)));
+  opts.cats.forEach((cat, i) => {
+    const g = el("g", {}, svg);
+    const left = m.l + band * i + band / 2 - (k * bw + (k - 1) * 2) / 2;
+    opts.series.forEach((s, j) => {
+      const v = s.values[i];
+      if (v == null || v <= 0) return;
+      const x0 = left + j * (bw + 2), yt = y(v), yb = y(0), r = Math.min(4, bw / 2, yb - yt);
+      el("path", { d: `M${x0} ${yb} L${x0} ${yt + r} Q${x0} ${yt} ${x0 + r} ${yt} L${x0 + bw - r} ${yt} Q${x0 + bw} ${yt} ${x0 + bw} ${yt + r} L${x0 + bw} ${yb} Z`, fill: css(s.color) }, g);
+    });
+    if (i % labelEvery === 0) el("text", { x: m.l + band * i + band / 2, y: h - m.b + 16, "text-anchor": "middle" }, svg).textContent = cat;
+    const hit = el("rect", { x: m.l + band * i, y: m.t, width: band, height: h - m.t - m.b, fill: "transparent" }, g);
+    if (opts.tip) bindTip(hit, opts.tip(i));
+  });
+  el("line", { x1: m.l, x2: w - m.r, y1: h - m.b, y2: h - m.b, stroke: css("--axis") }, svg);
+  for (const r of opts.refs || []) {
+    el("line", { x1: m.l, x2: w - m.r, y1: y(r.y), y2: y(r.y), stroke: css("--ref"), "stroke-width": 1.5, "stroke-dasharray": "5 4" }, svg);
+    el("text", { x: w - m.r, y: y(r.y) - 5, "text-anchor": "end" }, svg).textContent = r.label;
+  }
+}
+
+function renderNotes(id, notes) {
+  const box = document.getElementById(id);
+  if (!notes.length) { box.innerHTML = "<p class='lead'>Nessun commento ancora.</p>"; return; }
+  const [last, ...older] = notes;
+  box.innerHTML = `<div class="when">Aggiornato al ${fmtDay(last.date)}</div>${last.lead}` +
+    (last.rest ? `<details class="more"><summary>Tutto il commento</summary>${last.rest}</details>` : "") +
+    (older.length ? `<details class="more"><summary>Aggiornamenti precedenti</summary>${older.map(o => `<div class="when">${fmtDay(o.date)}</div>${o.lead}${o.rest}`).join("")}</details>` : "");
+}
+const raceMarkers = () => DATA.races.map(r => ({ d: r.d, label: "gara" }));
+const it = v => v == null ? "–" : String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+
+
+const DAYS = 120;  // window of the charts
+const cutoff = (() => { const d = new Date(); d.setDate(d.getDate() - DAYS); return d.toISOString().slice(0, 10); })();
+const rec = DATA.recovery.filter(r => r.d >= cutoff);
+const sleep = DATA.sleep.slice(-60);  // bars stay readable on a phone
+const hm = m => m == null ? "–" : Math.floor(m / 60) + "h " + String(m % 60).padStart(2, "0");
+const lastN = (arr, key, n) => arr.filter(r => r[key] != null).slice(-n).map(r => r[key]);
+const sleepOf = d => DATA.sleep.find(s => s.d === d);
+const recOf = d => DATA.recovery.find(r => r.d === d);
+// unfavourable side only: resting HR above its range, HRV below its range
+const badRhr = r => r.rhr != null && r.rhrBand && r.rhr > r.rhrBand[1];
+const badHrv = r => r.hrv != null && r.hrvBand && r.hrv < r.hrvBand[0];
+const longestRun = (arr, f) => { let best = 0, cur = 0; for (const r of arr) { cur = f(r) ? cur + 1 : 0; best = Math.max(best, cur); } return best; };
+
+function recTip(r) {
+  const s = sleepOf(r.d);
+  return `<b>${fmtDay(r.d)}</b><br>FC a riposo ${r.rhr ?? "–"} bpm <span class="m">(fascia ${r.rhrBand ? r.rhrBand.join("-") : "–"})</span>` +
+    `<br>HRV ${r.hrv ?? "–"} ms <span class="m">(fascia ${r.hrvBand ? r.hrvBand.join("-") : "–"})</span>` +
+    (s ? `<br>Sonno ${hm(s.total)} · punteggio ${s.score ?? "–"}` : "");
+}
+
+function render() {
+  const last = DATA.recovery[DATA.recovery.length - 1];
+  setText("subtitle", `Ultimi ${DAYS} giorni · aggiornato al ${fmtDay(last.d)}`);
+  const rhr7 = mean(lastN(DATA.recovery, "rhr", 7)), hrv7 = mean(lastN(DATA.recovery, "hrv", 7));
+  const lastRhr = DATA.recovery.filter(r => r.rhr != null).slice(-1)[0], lastHrv = DATA.recovery.filter(r => r.hrv != null).slice(-1)[0];
+  const sl7 = DATA.sleep.filter(s => s.total != null).slice(-7);
+  // open episodes: latest check of each site, not closed
+  const sites = {};
+  for (const p of DATA.pain) sites[p.site] = p;
+  const open = Object.values(sites).filter(p => !p.closed);
+  document.getElementById("tiles").innerHTML = [
+    { k: "FC a riposo", v: lastRhr.rhr + " bpm", d: `${fmtDay(lastRhr.d)} · media 7 gg ${fmtNum(rhr7)}` },
+    { k: "HRV", v: lastHrv.hrv + " ms", d: `${fmtDay(lastHrv.d)} · media 7 gg ${fmtNum(hrv7)}` },
+    { k: "Sonno", v: hm(Math.round(mean(sl7.map(s => s.total)))), d: `media 7 notti · punteggio ${fmtNum(mean(sl7.filter(s => s.score != null).map(s => s.score)), 0)}` },
+    { k: "Dolori aperti", v: String(open.length), d: open.map(p => p.light.split(" ")[0]).join(" ") || "nessuno" },
+  ].map(t => `<div class="tile"><div class="k">${t.k}</div><div class="v">${t.v}</div><div class="d">${t.d}</div></div>`).join("");
+
+  renderNotes("notes", DATA.notes);
+
+  // pain
+  table("t-pain", [{ t: "Zona", l: 1 }, { t: "Ultimo controllo" }, { t: "0-10" }, { t: "Semaforo", l: 1 }, { t: "Stato", l: 1 }],
+    Object.values(sites).sort((a, b) => a.closed - b.closed || b.d.localeCompare(a.d)).map(p => [p.site, fmtDay(p.d), p.score.split(" ")[0], p.light, p.closed ? "chiuso" : "aperto"]));
+  const t = document.getElementById("t-pain-all");
+  t.innerHTML = "<thead><tr><th class='l'>Data</th><th class='l'>Zona</th><th>0-10</th><th class='l'>Semaforo</th><th class='l'>Decisione</th></tr></thead><tbody>" +
+    DATA.pain.slice().reverse().map(p => `<tr><td class="l">${fmtDay(p.d)}</td><td class="l">${p.site}</td><td>${p.score}</td><td class="l">${p.light}</td><td class="wrap">${p.decision}</td></tr>`).join("") + "</tbody>";
+
+  // recovery
+  const markers = raceMarkers();
+  timeLine(document.getElementById("c-rhr"), { color: "--s1", markers,
+    points: rec.map(r => ({ d: r.d, y: r.rhr, lo: r.rhrBand && r.rhrBand[0], hi: r.rhrBand && r.rhrBand[1], tip: recTip(r) })) });
+  timeLine(document.getElementById("c-hrv"), { color: "--s1", markers,
+    points: rec.map(r => ({ d: r.d, y: r.hrv, lo: r.hrvBand && r.hrvBand[0], hi: r.hrvBand && r.hrvBand[1], tip: recTip(r) })) });
+  const last7 = DATA.recovery.slice(-7);
+  const bad = r => badRhr(r) || badHrv(r);
+  const nBad = last7.filter(bad).length, run = longestRun(last7, bad);
+  setText("l-recovery", `Ultimi 7 giorni: ${nBad} ${nBad === 1 ? "giorno" : "giorni"} con FC a riposo sopra la fascia o HRV sotto. ` +
+    (run >= 3 ? `${run} di fila: è un messaggio, vale la pena parlarne con il coach.` : "Nessun segnale che duri 3 giorni di fila."));
+  const first30 = mean(lastN(DATA.recovery.slice(0, 37), "rhr", 30)), recent30 = mean(lastN(DATA.recovery, "rhr", 30));
+  setText("r-rhr", `Media degli ultimi 30 giorni ${fmtNum(recent30)} bpm, contro ${fmtNum(first30)} nei primi 30 giorni registrati (da ${fmtDay(DATA.recovery[0].d)}). Una FC a riposo che scende nei mesi è un segno della base aerobica che cresce.`);
+  const h0 = mean(lastN(DATA.recovery.slice(0, 37), "hrv", 30)), h1 = mean(lastN(DATA.recovery, "hrv", 30));
+  setText("r-hrv", `Media degli ultimi 30 giorni ${fmtNum(h1)} ms, contro ${fmtNum(h0)} nei primi 30 giorni registrati. L'HRV si legge sulla tendenza e sulla fascia, mai sul singolo valore.`);
+
+  // sleep
+  const sv = sleep.filter(s => s.total != null);
+  bars(document.getElementById("c-sleep"), {
+    cats: sv.map(s => fmtDay(s.d)),
+    stacks: [{ name: "Sonno", color: "--s1", values: sv.map(s => s.total / 60) }],
+    refs: [{ y: 7, label: "7 h" }],
+    yFmt: v => v + " h",
+    tip: i => { const s = sv[i], r = recOf(s.d); return `<b>Notte verso il ${fmtDay(s.d)}</b><br>${hm(s.total)} · punteggio ${s.score ?? "–"}<br><span class="m">profondo ${hm(s.deep)} · REM ${hm(s.rem)}</span>` + (r ? `<br><span class="m">FC a riposo ${r.rhr ?? "–"} · HRV ${r.hrv ?? "–"}</span>` : ""); },
+  });
+  const under6 = DATA.sleep.slice(-14).filter(s => s.total != null && s.total < 360).length;
+  setText("l-sleep", `Media delle ultime 7 notti ${hm(Math.round(mean(sl7.map(s => s.total))))}; nelle ultime 14 notti ${under6} sotto le 6 ore. Una notte corta è rumore, più notti corte di fila pesano sul recupero.`);
+  table("t-sleep", [{ t: "Notte", l: 1 }, { t: "Totale" }, { t: "Profondo" }, { t: "REM" }, { t: "Punteggio" }],
+    DATA.sleep.slice(-14).reverse().map(s => [fmtDay(s.d), hm(s.total), hm(s.deep), hm(s.rem), s.score ?? "–"]));
+
+  setText("foot", `Dati: Garmin Connect (health-log/daily-health.md) e pain log. Generato il ${fmtDay(DATA.generated)} da .claude/scripts/build_health_pages.py.`);
+}
+render();
+let rt;
+window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+</script>
+</body>
+</html>

@@ -36,3 +36,4 @@ with the assessment.
 - `references/nutrition.md`: assessment, meal log, review and maintenance.
 - `references/pain.md`: pains and niggles, traffic light, pain log.
 - `scripts/nutrition_assessment.py`: BMR, TDEE, calorie and macro targets.
+- `references/dashboard.md`: the Salute and Nutrizione pages, their commentary and how to rebuild them.

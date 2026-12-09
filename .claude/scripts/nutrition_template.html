@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutrizione · Peso, calorie e macro</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="index.html">← Pheidippides</a> · <a href="dashboard-p2.html">Training Plan (Period 2) · Dashboard</a> · <a href="salute.html">Salute</a>
+    <h1>Nutrizione · Peso, calorie e macro</h1>
+    <p class="sub" id="subtitle"></p>
+    <div class="btnbar"><a class="btn" href="salute.html">❤️ Salute: recupero, sonno, dolori →</a><a class="btn" href="dashboard-p2.html">📊 Dashboard della corsa →</a></div>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section id="commento">
+    <h2>Commento del coach della salute</h2>
+    <div class="coach" id="notes"></div>
+  </section>
+
+  <section id="peso">
+    <h2>Peso</h2>
+    <p class="lead" id="l-weight"></p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">Ogni punto è una pesata Garmin. I punti pieni sono pesate al mattino a digiuno (dal 7/12), quelli vuoti pesate prese in altri momenti, spesso dopo la corsa, quindi un po' più basse del vero. La linea tratteggiata è la tendenza delle ultime 12 settimane: conta lei, non la singola pesata, che cambia di ±0,5 kg con acqua e sale.</p></details>
+    <div class="card">
+      <div class="legend" id="lg-weight"></div>
+      <div class="chart" id="c-weight"></div>
+      <details class="more"><summary>Circonferenza vita</summary><div class="tw"><table id="t-waist"></table></div></details>
+    </div>
+  </section>
+
+  <section id="calorie">
+    <h2>Calorie del diario</h2>
+    <p class="lead" id="l-kcal"></p>
+    <details class="more how"><summary>Come si legge</summary><p class="lead">Una barra per ogni giorno registrato e chiuso; i giorni in corso o parziali sono esclusi, i giorni non registrati non contano come zero. L'introito "dal peso", nel testo sopra, è quello che il calo di peso fa pensare (fabbisogno stimato più il deficit che spiega la tendenza, ~7.700 kcal per kg): se le barre restano molto sotto quel valore, nel diario sfugge qualcosa (olio, pane, assaggi). Le kcal sono stime da porzioni standard, con un margine del 10-20%. Le kcal dell'allenamento Garmin sono solo contesto, non si sommano.</p></details>
+    <div class="card">
+      <div class="chart" id="c-kcal"></div>
+    </div>
+  </section>
+
+  <section id="macro">
+    <h2>Macronutrienti</h2>
+    <p class="lead" id="l-macro"></p>
+    <div class="card">
+      <h3>Rispetto agli obiettivi</h3>
+      <p class="hint">% dell'obiettivo del giorno; 100% = centrato</p>
+      <div class="legend" id="lg-macro"></div>
+      <div class="chart" id="c-macro"></div>
+      <details class="more"><summary>Tabella dei giorni</summary><div class="tw"><table id="t-days"></table></div></details>
+    </div>
+  </section>
+
+  <section id="settimane">
+    <h2>Settimana per settimana</h2>
+    <p class="lead">Medie dei soli giorni registrati e chiusi.</p>
+    <div class="card"><div class="tw"><table id="t-weeks"></table></div></div>
+  </section>
+
+  <section id="prova">
+    <h2>Prova del diario completo e abitudini</h2>
+    <p class="lead" id="l-trial"></p>
+    <div class="card prose">
+      <details class="more"><summary>La prova</summary><div id="trial"></div></details>
+      <details class="more"><summary>Abitudini</summary><div id="habits"></div></details>
+    </div>
+  </section>
+
+  <p class="foot" id="foot"></p>
+</div>
+<div id="tip" hidden></div>
+<script>
+const DATA = /*__DATA__*/null;
+/*__HELPERS__*/
+
+const P = DATA.profile, T = P.targets;
+const closed = DATA.days.filter(d => !d.partial && d.kcal != null);
+const dietDays = closed.filter(d => d.d >= P.diet_start_date);
+const trialDays = closed.filter(d => d.d >= DATA.trialStart);
+const monday = s => { const d = toDate(s); d.setDate(d.getDate() - (d.getDay() + 6) % 7); return d.toISOString().slice(0, 10); };
+const kg = v => fmtNum(v, 1) + " kg";
+
+// weight trend: least squares over the last 12 weeks of weigh-ins
+function trend() {
+  const w = DATA.weights;
+  if (w.length < 3) return null;
+  const end = toDate(w[w.length - 1].d).getTime(), from = end - 84 * 86400000;
+  const pts = w.filter(p => toDate(p.d).getTime() >= from);
+  const xs = pts.map(p => (toDate(p.d).getTime() - from) / 86400000), ys = pts.map(p => p.kg);
+  const mx = mean(xs), my = mean(ys);
+  const slope = sum(xs.map((x, i) => (x - mx) * (ys[i] - my))) / sum(xs.map(x => (x - mx) ** 2));
+  return { d0: pts[0].d, y0: my + slope * (xs[0] - mx), perDay: slope, n: pts.length, from: pts[0].d };
+}
+
+function render() {
+  const tr = trend();
+  const perWeek = tr ? tr.perDay * 7 : null;
+  const fromWeight = tr ? T.tdee_now_kcal + perWeek * 7700 / 7 : null;
+  const lastW = DATA.weights[DATA.weights.length - 1];
+  const avgKcal = mean(dietDays.map(d => d.kcal)), avgP = mean(dietDays.map(d => d.p));
+  setText("subtitle", `Dieta dal ${fmtDay(P.diet_start_date)} (obiettivo ${fmtNum(P.goal_weight_kg, 0)} kg, ${P.diet_period_label}) · aggiornato al ${fmtDay(DATA.days[DATA.days.length - 1].d)}`);
+
+  document.getElementById("tiles").innerHTML = [
+    { k: "Peso", v: kg(lastW.kg), d: `${fmtDay(lastW.d)} · ${lastW.fasting ? "a digiuno" : "non a digiuno"}` },
+    { k: "Tendenza", v: perWeek == null ? "–" : (perWeek > 0 ? "+" : "") + fmtNum(perWeek, 2) + " kg", d: "a settimana, ultime 12 sett." },
+    { k: "Calorie", v: it(avgKcal), d: `media dieta · obiettivo ${it(T.diet_calories_kcal)}` },
+    { k: "Proteine", v: it(avgP) + " g", d: `media dieta · obiettivo ${T.protein_g} g` },
+    { k: "Diario completo", v: String(trialDays.length), d: `giorni chiusi dal ${fmtDay(DATA.trialStart)}` },
+  ].map(t => `<div class="tile"><div class="k">${t.k}</div><div class="v">${t.v}</div><div class="d">${t.d}</div></div>`).join("");
+
+  renderNotes("notes", DATA.notes);
+
+  // weight
+  legend("lg-weight", [{ name: "a digiuno", color: "--s1", cls: "dot" }, { name: "non a digiuno", cls: "hollow" }, { name: "tendenza 12 sett.", cls: "line" }]);
+  timeLine(document.getElementById("c-weight"), {
+    color: "--s1", dots: true, line: false, trend: tr,
+    refs: [{ y: P.goal_weight_kg, label: "obiettivo " + fmtNum(P.goal_weight_kg, 0) + " kg" }],
+    markers: [{ d: P.diet_start_date, label: "inizio dieta" }],
+    yFmt: v => fmtNum(v, 0),
+    points: DATA.weights.map(w => ({ d: w.d, y: w.kg, hollow: !w.fasting, tip: `<b>${fmtDay(w.d)}</b><br>${kg(w.kg)}<br><span class="m">${w.fasting ? "a digiuno" : "non a digiuno (spesso dopo la corsa)"}</span>` })),
+  });
+  const first = DATA.weights[0];
+  setText("l-weight", `Da ${kg(first.kg)} (${fmtDay(first.d)}) a ${kg(lastW.kg)} (${fmtDay(lastW.d)}); tendenza ${perWeek == null ? "–" : fmtNum(perWeek, 2) + " kg a settimana"}. Mancano ${fmtNum(lastW.kg - P.goal_weight_kg, 1)} kg all'obiettivo.`);
+  table("t-waist", [{ t: "Data", l: 1 }, { t: "Vita" }, { t: "Note", l: 1 }], DATA.waist.slice().reverse().map(w => [fmtDay(w.d), w.cm + " cm", w.note]));
+
+  // calories
+  const refs = [{ y: T.diet_calories_kcal, label: "obiettivo " + it(T.diet_calories_kcal) }];
+  bars(document.getElementById("c-kcal"), {
+    cats: closed.map(d => fmtDay(d.d)),
+    stacks: [{ name: "kcal", color: "--s1", values: closed.map(d => d.kcal) }],
+    refs, yFmt: v => it(v),
+    tip: i => { const d = closed[i]; return `<b>${fmtDay(d.d)}</b><br>${it(d.kcal)} kcal <span class="m">(obiettivo ${it(d.target)})</span><br>P ${it(d.p)} g · C ${it(d.c)} g · G ${it(d.f)} g<br>punteggio ${d.score ?? "–"}<br><span class="m">${d.state}</span>`; },
+  });
+  setText("l-kcal", `Nei giorni di dieta chiusi la media è ${it(avgKcal)} kcal su un obiettivo di ${it(T.diet_calories_kcal)}` +
+    (fromWeight ? `; il calo di peso fa pensare a circa ${it(Math.round(fromWeight / 10) * 10)} kcal al giorno.` : "."));
+
+  // macros (days with the current targets)
+  const md = closed.filter(d => d.target === T.diet_calories_kcal);
+  legend("lg-macro", [{ name: `Proteine (${T.protein_g} g)`, color: "--s1" }, { name: `Carboidrati (${T.carbs_g} g)`, color: "--s2" }, { name: `Grassi (${T.fat_g} g)`, color: "--s3" }]);
+  groupBars(document.getElementById("c-macro"), {
+    cats: md.map(d => fmtDay(d.d)),
+    series: [
+      { name: "Proteine", color: "--s1", values: md.map(d => d.p / T.protein_g * 100) },
+      { name: "Carboidrati", color: "--s2", values: md.map(d => d.c / T.carbs_g * 100) },
+      { name: "Grassi", color: "--s3", values: md.map(d => d.f / T.fat_g * 100) },
+    ],
+    refs: [{ y: 100, label: "100%" }], yFmt: v => v + "%",
+    tip: i => { const d = md[i]; return `<b>${fmtDay(d.d)}</b><br>Proteine ${it(d.p)} g <span class="m">(${it(d.p / T.protein_g * 100)}%)</span><br>Carboidrati ${it(d.c)} g <span class="m">(${it(d.c / T.carbs_g * 100)}%)</span><br>Grassi ${it(d.f)} g <span class="m">(${it(d.f / T.fat_g * 100)}%)</span>`; },
+  });
+  const pc = mean(md.map(d => d.p / T.protein_g * 100)), cc = mean(md.map(d => d.c / T.carbs_g * 100)), fc = mean(md.map(d => d.f / T.fat_g * 100));
+  setText("l-macro", `Da quando valgono gli obiettivi di oggi (${md.length} giorni chiusi): proteine al ${it(pc)}%, carboidrati al ${it(cc)}%, grassi al ${it(fc)}% dell'obiettivo.`);
+  table("t-days", [{ t: "Giorno", l: 1 }, { t: "kcal" }, { t: "Obiettivo" }, { t: "P" }, { t: "C" }, { t: "G" }, { t: "Punteggio" }, { t: "Stato", l: 1 }],
+    DATA.days.slice().reverse().map(d => [fmtDay(d.d), it(d.kcal), it(d.target), it(d.p), it(d.c), it(d.f), d.score ?? "–", d.state]));
+
+  // weeks
+  const weeks = {};
+  for (const d of closed) (weeks[monday(d.d)] ||= []).push(d);
+  table("t-weeks", [{ t: "Settimana", l: 1 }, { t: "Giorni" }, { t: "kcal" }, { t: "P" }, { t: "C" }, { t: "G" }, { t: "Punteggio" }],
+    Object.entries(weeks).sort((a, b) => b[0].localeCompare(a[0])).map(([w, ds]) => [
+      "dal " + fmtDay(w), ds.length + "/7", it(mean(ds.map(d => d.kcal))), it(mean(ds.map(d => d.p))), it(mean(ds.map(d => d.c))), it(mean(ds.map(d => d.f))), it(mean(ds.filter(d => d.score != null).map(d => d.score))),
+    ]));
+
+  // trial and habits
+  setText("l-trial", `Dal ${fmtDay(DATA.trialStart)} si scrive tutto, condimenti compresi: ${trialDays.length} ${trialDays.length === 1 ? "giorno chiuso" : "giorni chiusi"} finora, media ${it(mean(trialDays.map(d => d.kcal)))} kcal.`);
+  setText("trial", DATA.trial);
+  setText("habits", DATA.habits);
+
+  setText("foot", `Dati: nutrition-log/ (diario, sintesi, misure, profilo) e pesate Garmin (health-log/daily-health.md). Generato il ${fmtDay(DATA.generated)} da .claude/scripts/build_health_pages.py.`);
+}
+render();
+let rt;
+window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+</script>
+</body>
+</html>
