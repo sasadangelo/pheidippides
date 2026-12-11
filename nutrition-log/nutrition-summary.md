@@ -20,6 +20,7 @@ Le medie settimanali e mensili considerano solo i giorni alimentari registrati. 
 | 2026-12-08 | 2.205 kcal | 1.970 kcal | 88/100        | 113 g    | 225 g       | 94 g   | 262 kcal (S15 Easy Run) | 82/100   | Stima provvisoria (festivo) |
 | 2026-12-09 | 1.845 kcal | 1.970 kcal | 94/100        | 68 g     | 204 g       | 85 g   | nessun dato (riposo) | 79/100        | Stima provvisoria (cena riferita l'11/12) |
 | 2026-12-10 | 1.595 kcal | 1.970 kcal | 81/100        | 109 g    | 119 g       | 74 g   | nessun dato (riposo) | 76/100        | Stima provvisoria |
+| 2026-12-11 | ~420 kcal fino a colazione | 1.970 kcal | —             | 27 g     | 61 g        | 5 g    | nessun dato (riposo) | —             | In corso (solo colazione) |
 
 Qualita alimentare del 2026-09-13: parziale; acqua riferita ma non misurata, nessuna frutta o verdura, un calice di vino e soluzione salina senza etichetta nutrizionale.
 Qualita alimentare del 2026-09-14: parziale; una porzione di verdura a pranzo, nessuna frutta, idratazione non misurata; grassi molto sopra target per mousse di salmone e gelato Magnum Almond.
@@ -40,6 +41,7 @@ Qualita alimentare del 2026-12-07: parziale; primo giorno del deficit e della pr
 Qualita alimentare del 2026-12-08: parziale; festivo (Immacolata), secondo giorno del deficit, S15 Easy Run. Colazione dopo la corsa pan bauletto con miele + banana + grana 30 g, pranzo un piatto e mezzo di lasagna (ragù, mozzarella, salame) + 2 salsicce con patate + arancia (range ~1.250-1.650), cena leggera come da abitudine: 2 toast di pane bianco con bresaola 50 g (range ~210-340 se i toast erano 2 fette invece di 4); frutta (banana, arancia), nessuna verdura, nessun alcol, idratazione non misurata; range del giorno ~1.900-2.450 kcal; grassi sopra target (94 g su 58), proteine e carboidrati vicini al target; Garmin 262 kcal. Subscore: proteine 97, carboidrati 92, grassi 38.
 Qualita alimentare del 2026-12-09: parziale; terzo giorno del deficit, riposo. Colazione cappuccino + caffè, festa in ufficio al posto del pranzo (2 pizzette, 1 tramezzino, 4 mini cornetti mignon, una confezione di Golia Bianca, caffè; ~1.175 kcal), cena ricordata l'11/12: 3 fette di prosciutto crudo (~40 g), 2-3 fette di pane (~75 g), grana (~40 g, "non più di 50"), semi di zucca (~20 g); nessuna frutta né verdura, nessun alcol riferito, idratazione non misurata; range ~1.500-2.200 kcal; calorie vicine al target, proteine basse (68 g su 117), grassi sopra (85 g su 58). Chiuso prima come non completo, riaperto e chiuso come completo l'11/12. Subscore: proteine 58, carboidrati 83, grassi 53.
 Qualita alimentare del 2026-12-10: parziale; quarto giorno del deficit, giovedì in ufficio, riposo. Colazione solo caffè (terza volta a dicembre: 4/12, 5/12, 10/12), pranzo insalatona con tonno, lattuga, rucola e carote + pollo + banana, cena fettina di vitello + spighetta per la scarpetta nell'olio della padella (~15 g d'olio assunti, range 10-25) + una fetta di pizza margherita + insalata con il bis (riferita l'11/12; condimento non riferito, ~15 g d'olio assunti); verdura a pranzo e a cena, frutta (banana), nessun alcol riferito, idratazione non misurata; range ~1.350-1.950 kcal; proteine vicine al target, grassi un po' sopra (74 g su 58: scarpetta e condimento), carboidrati bassi (119 g su 245) e calorie sotto. Subscore: proteine 93, carboidrati 49, grassi 72.
+2026-12-11: in corso — colazione registrata (2 toast di pan bauletto con bresaola + arancia, ~420 kcal, P 27 g: la colazione proteine + carboidrati della revisione), pranzo e cena da aggiungere; non incluso nelle medie.
 
 ## Prova di diario completo (dal 2026-12-07)
 
@@ -57,6 +59,14 @@ Concordata il 2026-12-06 con l'atleta. Il diario registra in media ~1.450-1.500 
 
 - **Domeniche e festivi** (riferito il 2026-12-08): pranzo abbondante in famiglia, poi niente cena o una cena molto leggera. Va bene così, non è una restrizione: i consigli sulla cena si adattano a questa abitudine. Se c'è fame la sera: qualcosa di piccolo e proteico (yogurt greco, latte, un po' di bresaola, ~100-200 kcal). Nelle domeniche con lungo e forza, il recupero passa dalla colazione dopo la corsa e dal pranzo (proteine + carboidrati). Nel diario si scrive "cena: niente", così il giorno resta completo.
 - **Olio in cucina** (riferito il 2026-12-08): non usa il cucchiaio, versa l'olio EVO con una bottiglia con beccuccio facendo 2-3 giri nella padella (stima ~15-30 g a pentola, 20 g usati per la pasta e piselli del 7/12). Taratura del "giro" proposta (padella sulla bilancia, tara, un giro, leggere i grammi): da fare, poi il diario userà i giri.
+
+## Porzioni di riferimento
+
+Pesi e valori tarati dall'atleta: le stime del diario usano questi al posto delle porzioni standard.
+
+- **Pan bauletto bianco** (etichetta, riferito il 2026-12-11): 1 fetta = 25 g; 269 kcal/100 g (~67 kcal a fetta; per 100 g ~P 9 g, C 48 g, G 4 g). Un toast = 2 fette = 50 g (~135 kcal). Le stime passate usavano già ~25 g a fetta (2 fette ~50 g, 4 fette ~100 g): nessuna correzione da fare.
+- **Bresaola** (riferito il 2026-12-11): 1 fetta ~10 g (~15 kcal, ~3 g di proteine); nel toast 2 fette. Le fettine piccole di fine confezione ~5-8 g.
+- **Olio EVO**: il "giro" del beccuccio è ancora da tarare (vedi Abitudini); fino ad allora ~15-30 g a padella.
 
 ## Sintesi settimanale
 

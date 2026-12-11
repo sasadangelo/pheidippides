@@ -2,6 +2,11 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
+## 2026-12-11 — in corso, ~420 kcal fino a colazione (target 1.970) | P 27 g, C 61 g, G 5 g | nessuno score (giorno aperto) | quinto giorno del deficit; riposo (transizione)
+
+- Colazione: 2 toast di pan bauletto (4 fette da 25 g = 100 g, riferito; 269 kcal/100 g da etichetta) con bresaola (4 fette da ~10 g = 40 g, riferite, + 2 fettine piccole di fine confezione, ~13 g assunti, range 10-16 g; ~53 g in tutto) + 1 arancia (~150 g) — ~420 kcal (P 27 g, C 61 g, G 5 g)
+- Note: la colazione proteine + carboidrati della revisione dell'11/12 (idea 2 di `breakfast-ideas.md`, con pan bauletto); frutta (arancia); caffè non riferito; giorno aperto, pranzo e cena da aggiungere; pesata riferita 76.3 kg (da inserire su Garmin come al solito: il peso arriva con il sync in `health-log/daily-health.md`; a digiuno, prima della colazione, confermato)
+
 ## 2026-12-10 — 1.595 kcal (target 1.970) | P 109 g, C 119 g, G 74 g | score 76/100 | quarto giorno del deficit; giovedì in ufficio; riposo (S16, transizione)
 
 - Colazione: solo caffè (riferito), senza zucchero (assunto) — trascurabile
