@@ -54,5 +54,9 @@ How to write and progress the strength, mobility and stretching work in
 - Keep the plan in Italian, like the other athlete-facing files.
 - **Watch workouts**: for each session, prepare a strength workout for the running coach to push
   through `platform-sync`: date, name `SXX Strength <session>` (English), exercises from
-  Garmin's catalog as `CATEGORY/NAME`, reps or time per side as separate steps, rest steps
-  between sets, stretching in the description. Return it; never push it yourself.
+  Garmin's catalog as `CATEGORY/NAME`, rest steps between sets, stretching in the description.
+  Per-side exercises: one step per side for every set, with the side and the set in the step
+  `note` (e.g. `Row right 1/2`, `Row left 1/2`, `Row right 2/2`, `Row left 2/2`): 2 sets per arm
+  are 4 steps, never 2 unlabelled steps (in S15 that turned 2 x 10 per arm into 1 x 10). Extra
+  weak-side sets are extra labelled steps. Alternating exercises (dead bug) stay one step per
+  set, with "8 per side" in the note. Return it; never push it yourself.

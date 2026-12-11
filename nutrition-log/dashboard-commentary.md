@@ -3,6 +3,25 @@
 Una voce per aggiornamento (`## YYYY-MM-DD`), la più recente in alto. Il primo paragrafo è quello
 visibile nella pagina, il resto va in "Tutto il commento". Stesse parole e stessi numeri della chat.
 
+## 2026-12-11
+
+Prima settimana del deficit promossa sulla costanza: quattro giorni su quattro completi, media 1.808 kcal su 1.970 e proteine a 101 g su 117. I target per ora restano: si decide il 20/12, dopo due settimane piene di diario e almeno 2-3 pesate a digiuno a settimana (per ora solo quella del 7/12). Da sistemare: carboidrati bassi (171 g su 245) e grassi alti (80 g su 58), quasi tutti a colazione e a cena.
+
+### Cosa va bene
+- Diario completo ogni giorno dal 2/12; con tutto scritto l'introito registrato è salito da ~1.450-1.500 a ~1.810 kcal, più vicino ai ~1.900-2.000 che il calo di peso fa pensare: la sottostima di prima era probabile.
+- Proteine a 101 g di media (76 g a settembre), frutta quasi tutti i giorni, niente alcol.
+- Mensa del giovedì 10/12 ben scelta (insalatona con tonno, pollo, banana), e a cena insalata con il bis.
+
+### Le priorità
+- **Colazione mai solo caffè** (4, 5 e 10/12): yogurt greco o skyr con una banana (anche da portare in ufficio il giovedì), oppure due fette di pane con bresaola e un frutto. +250-400 kcal, +20-25 g di proteine, +40-50 g di carboidrati.
+- **A cena un solo grasso "da tavola"**: salume, formaggio o semi di zucca, uno per sera, non tutti e tre. Al posto degli altri pane, patate o legumi e un contorno di verdura (a cena c'è stata 1 sera su 4 nei giorni del deficit, il 10/12: da ripetere).
+- **Pesate e olio**: 2-3 pesate a settimana a digiuno (sabato 12, lunedì 14, giovedì 17, sabato 19) e la taratura del "giro" d'olio con la bilancia.
+
+### Da tenere d'occhio
+- Stare sotto il target non è un merito: le 1.595 kcal del 10/12 (colazione solo caffè) sono vicine al limite basso, non l'obiettivo.
+- Natale a Umbertide (21-27/12): niente bilancia della cucina, si vive; il diario può essere più leggero.
+- Lunedì 21 c'è il Tempo dopo una domenica senza cena: domenica 20 una cena leggera con carboidrati (es. toast con bresaola).
+
 ## 2026-12-08
 
 La costanza c'è: a dicembre scrivi ogni giorno e le proteine sono salite (media 95 g, 112 g il 7/12). Le due priorità sono più carboidrati e meno grassi "nascosti" (salumi e formaggi), e il diario completo fino a fine dicembre: oggi il diario dice ~1.700 kcal, il calo di peso fa pensare a ~1.900-2.000.

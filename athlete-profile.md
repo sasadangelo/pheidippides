@@ -52,6 +52,7 @@ aggiornato: 2026-12-07 · creato con l'onboarding (`.claude/skills/running-coach
 
 ## Salute
 - Visite approfondite, anche cardiologiche, sempre nella norma; nessun farmaco
+- Pressione ~120/80 (visita medico-sportiva e misurazioni a casa, riferito 2026-12-11): per il sale bastano le indicazioni generali (<5 g al giorno), nessuna restrizione particolare
 - 52 anni: un picco di FC anomalo si chiarisce prima con le domande sui sintomi. FC max 185 (zone in .claude/training-zones.yaml)
 - Fascia plantare: fastidio cronico, da sempre; controllo dei primi passi al mattino
 - ORL e vie respiratorie ricorrenti → health coach; operato ai turbinati, lavaggi nasali con soluzione fisiologica indicati a vita; aerosol con Fluimucil quando sente muco nelle orecchie (già prescritto più volte in passato)

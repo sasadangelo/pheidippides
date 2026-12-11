@@ -2,11 +2,19 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-09 — in corso (parziale, nessuno score) ~1.265 kcal fino alla festa in ufficio | P 33 g, C 161 g, G 55 g | terzo giorno del deficit (target 1.970); riposo (S15, transizione)
+## 2026-12-10 — 1.595 kcal (target 1.970) | P 109 g, C 119 g, G 74 g | score 76/100 | quarto giorno del deficit; giovedì in ufficio; riposo (S16, transizione)
+
+- Colazione: solo caffè (riferito), senza zucchero (assunto) — trascurabile
+- Pranzo: insalatona con tonno (1 scatoletta all'olio da 80 g sgocciolata, assunta) + lattuga e rucola (~80 g) + carote (~80 g) + olio (~1 cucchiaio, 10 g, assunto) + pollo, petto/aletta (~130 g cotto, ~5 g d'olio, assunti) + 1 banana (~120 g) — ~650 kcal (P 62 g, C 35 g, G 28 g)
+- Cena: 1 fettina di vitello (~120 g cruda, assunta) + 1 spighetta di pane (~60 g, assunta) usata per la scarpetta nell'olio e nel fondo della padella ("un bel po'": ~15 g d'olio assorbiti, assunti; range 10-25 g) + 1 fetta di pizza margherita (~150 g, trancio assunto come il 3/12) + insalata con il bis (riferito l'11/12; 2 porzioni, ~150 g di insalata verde mista, assunte; condimento non riferito: ~15 g d'olio in tutto, assunti come i giri del beccuccio, range 10-20 g, + aceto) — ~945 kcal (P 47 g, C 84 g, G 46 g)
+- Note: range del giorno ~1.350-1.950 kcal (olio della scarpetta e dell'insalata, porzione del pollo, misura della fetta); verdura a pranzo (lattuga, rucola, carote) e a cena (insalata, con il bis: aggiunta l'11/12), frutta (banana); colazione di nuovo solo caffè (4/12, 5/12, 10/12); nessuno spuntino riferito; nessun alcol riferito; idratazione non misurata; nessun allenamento Garmin. Subscore: proteine 93, carboidrati 49, grassi 72
+
+## 2026-12-09 — 1.845 kcal (target 1.970) | P 68 g, C 204 g, G 85 g | score 79/100 | terzo giorno del deficit; riposo (S15, transizione)
 
 - Colazione: 1 cappuccino (latte intero ~150 ml) + 1 caffè, senza zucchero (assunto) — ~90 kcal (P 5 g, C 7 g, G 5 g)
 - Festa in ufficio al posto del pranzo (confermato: non ha pranzato; tarda mattinata, assunta): 2 pizzette da buffet (~35-40 g l'una, assunte) + 1 tramezzino (nome non ricordato, ripieno standard assunto: pane in cassetta, maionese, prosciutto cotto o tonno, ~100 g) + 4 mini cornetti mignon (3 alla ricotta, 1 alla crema, ~40 g l'uno, assunti) + 1 confezione di Golia Bianca (stick ~46 g, con zucchero, assunta) + 1 caffè — ~1.175 kcal (P 28 g, C 154 g, G 50 g)
-- Note: giornata in corso; la festa ha sostituito il pranzo (confermato); cena da aggiungere (indicazione: proteine magre, verdura, una porzione di carboidrati, condimenti leggeri, ~600-700 kcal); grassi già quasi al target (55 g su 58), proteine basse (33 g su 117); nessuna frutta né verdura finora; nessun alcol riferito; nessun allenamento Garmin
+- Cena (ricordata e riferita l'11/12): 3 fette di prosciutto crudo "non molto grandi" (~40 g, assunte) + 2-3 fette di pane (~75 g, assunto come il 4/12) + grana (~40 g, riferito "non più di 50 g") + una manciata di semi di zucca (~20 g, come al solito) — ~580 kcal (P 35 g, C 43 g, G 30 g)
+- Note: riaperta e chiusa come completa l'11/12 (cena ricordata due giorni dopo); la festa ha sostituito il pranzo (confermato); range del giorno ~1.500-2.200 kcal (buffet, grana, pane); grassi sopra target (buffet, grana, semi), proteine basse (68 g su 117: la festa ne ha date poche); nessuna frutta né verdura; nessun alcol riferito; nessun allenamento Garmin. Subscore: proteine 58, carboidrati 83, grassi 53
 
 ## 2026-12-08 — 2.205 kcal (target 1.970) | P 113 g, C 225 g, G 94 g | score 82/100 | secondo giorno del deficit; festivo (Immacolata); S15 Easy Run
 

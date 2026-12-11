@@ -57,7 +57,7 @@ Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce
 
 | Settimana | Corsa | Forza | Note |
 |---|---|---|---|
-| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10**: parte alta e core (piegamenti, rematore a un braccio con il manubrio, 3 x 8-12 per braccio, mano e ginocchio dello stesso lato appoggiati su sedia o divano, schiena piatta, gomito verso il fianco; dead bug, side plank +1 dx, plank, glute bridge a due gambe) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
+| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10** (fatta ven 11): parte alta e core, **2 serie** (prima seduta dopo la gara: piegamenti 2 x 10, rematore a un braccio con il manubrio 2 x 10 per braccio (fatto 1 x 10: passi dell'orologio senza lato), mano e ginocchio dello stesso lato appoggiati su sedia o divano, schiena piatta, gomito verso il fianco; dead bug 2 x 8 per lato, side plank 2 x 40" +1 dx, plank 2 x 40", glute bridge a due gambe 2 x 12) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
 | **S16** (14-20 dic), transizione | 3 facili (mar, ven, dom) | **Mer 16: test mensile** · **ven 18: seduta A di calibrazione** (2 serie, corpo libero, si cercano le varianti da 8-12) | Il calf raise (nel test e nella seduta) solo con i primi passi puliti da almeno 5 giorni; altrimenti si salta e si fa a gennaio. Niente la domenica: allunghi |
 | **S17** (21-27 dic), Natale | lun 21 Tempo, mer 23 facile, dom 27 sera lungo | **Lun 21: A dopo il Tempo** (corpo libero, 3 serie) · **mer 23: B ridotta** dopo la corsa (sbarra se va, poi casa) | 24-27 a Umbertide: solo equilibrio. Niente forza dopo il viaggio |
 | **S18** (28 dic-3 gen), Capodanno | mar 29 Ripetute, gio 31 Tempo ★, dom 3 lungo | **Gio 31: A dopo il Tempo** · **dom 3: B** | Prima progressione di carico (calf raise), se la calibrazione è pulita. Lun 28 e mer 30 niente (24 h prima di Ripetute e Tempo). Tornano i drills (mar 29) |
@@ -79,6 +79,11 @@ Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce
 
 ### Orologio
 Ogni seduta di forza si carica come allenamento a parte (`SXX Strength A`, `SXX Strength B`; in S15 `S15 Strength Upper Core`), preparato dallo strength coach e caricato dal running coach con `platform-sync`. Il test mensile non va sull'orologio.
+
+**Serie e ripetizioni sull'orologio (2026-12-11)**: in S15 il piano diceva 3 x 8-12 per piegamenti e rematore, l'orologio ne aveva 2 x 10; vale l'orologio, e la regola diventa questa:
+- **2 serie** nella transizione e nella calibrazione (S15, ven 18 di S16) e nelle sedute "a metà" (S21, S25, mezza seduta di S24); **3 serie** dal lunedì 21 (S17) in poi, come nella tabella della seduta A. Le serie in più sul lato debole (+1 sx nel bulgaro, +1 dx nel side plank) si aggiungono sempre.
+- Le ripetizioni sono un numero fisso perché l'orologio lo chiede: **10**, il centro di 8-12, con "8-12" nella nota del passo; si sale a 12 sull'orologio solo quando la serie a 10 è pulita con 3 o più ripetizioni in riserva, poi si cambia variante o carico.
+- **Esercizi per lato: un passo per lato per ogni serie, con il lato nella nota del passo** (es. "Row right 1/2", "Row left 1/2", "Row right 2/2", "Row left 2/2"): 2 serie per braccio sono 4 passi, mai 2 passi senza lato. In S15 il rematore aveva 2 passi senza lato ed è stato fatto 1 x 10 per braccio invece di 2 x 10. Vale per tutto: calf raise, bulgaro (con la serie in più sul sinistro), stacco su una gamba, side plank (con la serie in più sul destro), glute bridge su una gamba. Il dead bug, che alterna i lati nella stessa serie, resta un passo per serie con "8 per lato" nella nota. Pausa 75" tra le serie.
 
 ---
 
