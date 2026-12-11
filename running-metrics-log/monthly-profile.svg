@@ -29,9 +29,9 @@
 <text x="76.5" y="266.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">FS</text>
 <line x1="300" y1="262" x2="155.0" y2="117.0" style="stroke:var(--grid, #ebeae6)" stroke-width="0.7"/>
 <text x="142.0" y="108.0" text-anchor="end" style="fill:var(--text-secondary, #52514e)" font-size="12">MCS</text>
-<polygon points="300.0,154.6 300.0,262.0 337.6,262.0 326.3,288.3 300.0,295.5 275.1,286.9 265.8,262.0 275.8,237.8" style="fill:var(--s3, #1baf7a);stroke:var(--s3, #1baf7a)" fill-opacity="0.12" stroke-width="2"/>
+<polygon points="300.0,154.6 300.0,262.0 337.4,262.0 326.3,288.3 300.0,295.5 275.1,286.9 265.8,262.0 275.8,237.8" style="fill:var(--s3, #1baf7a);stroke:var(--s3, #1baf7a)" fill-opacity="0.12" stroke-width="2"/>
 <circle cx="300.0" cy="154.6" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · ES: 10.0 (indice 143)</title></circle>
-<circle cx="337.6" cy="262.0" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · Soglia: 6:15/km (indice 102)</title></circle>
+<circle cx="337.4" cy="262.0" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · Soglia: 6:16/km (indice 102)</title></circle>
 <circle cx="326.3" cy="288.3" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · VO2max: 40.8 (indice 102)</title></circle>
 <circle cx="300.0" cy="295.5" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · EF: 0.912 (indice 100)</title></circle>
 <circle cx="275.1" cy="286.9" r="4" style="fill:var(--s3, #1baf7a);stroke:var(--surface-1, #fcfcfb)" stroke-width="2"><title>Ottobre 2026 · M: 0.924 (indice 101)</title></circle>

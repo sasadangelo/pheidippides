@@ -51,21 +51,6 @@
 
 ---
 
-## Heart-Rate Zones
-
-- **Metodo**: Karvonen
-- **FC max**: 185 bpm
-- **FC riposo media**: 55.5 bpm
-- **Riserva cardiaca**: 129.5 bpm
-
-| Zona | % HRR | FC |
-| --- | ---: | ---: |
-| Zone 1 | 50-60% | 120-133 bpm |
-| Zone 2 | 60-75% | 133-153 bpm |
-| Zone 3 | 75-85% | 153-166 bpm |
-| Zone 4 | 85-93% | 166-176 bpm |
-| Zone 5 | 93-100% | 176-185 bpm |
-
 ## Coach Review
 
 ### 2026-12-08 · S15 Easy Run
@@ -75,3 +60,18 @@
 - **Athlete:** RPE 1, "Debole": gambe un po' imballate, "solo una corsa di recupero era possibile". Il 7/12 indolenzimento sul lato destro (tendine d'Achille sopra il tallone, anca, glutei, attacco glutei-bicipite femorale), stamattina tutto a posto. Achille seguito dal health coach in health-log/pain-log.md
 - **Verdict:** come previsto: una vera corsa di recupero, FC sotto il tetto di 150 per tutto il tempo, partenza davvero piano. I DOMS del giorno 2 dopo una 10K in soglia sono attesi; da tenere d'occhio solo l'Achille destro (rigidità del mattino, primi passi)
 - **Next:** mercoledì o giovedì la forza (parte alta e core, niente calf raise pesanti, avampiede e salti); domenica 13 corsa facile 30' facoltativa, decide l'atleta con i primi passi del mattino
+
+## Heart-Rate Zones
+
+- **Metodo**: Karvonen
+- **FC max**: 185 bpm
+- **FC riposo media**: 56.3 bpm
+- **Riserva cardiaca**: 128.7 bpm
+
+| Zona | % HRR | FC |
+| --- | ---: | ---: |
+| Zone 1 | 50-60% | 121-134 bpm |
+| Zone 2 | 60-75% | 134-153 bpm |
+| Zone 3 | 75-85% | 153-166 bpm |
+| Zone 4 | 85-93% | 166-176 bpm |
+| Zone 5 | 93-100% | 176-185 bpm |

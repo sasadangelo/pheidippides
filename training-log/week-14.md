@@ -30,9 +30,9 @@
 **RPE**: 3/10
 **sRPE**: 177
 **Sensazione**: Molto forte (100/100)
-**Economia**: EF 0.937 m/battito · M 0.932 · RES 87.4 · RE 0.716 (254 W)
 **Decoupling**: 1.1%
 **ES**: 13.6 (Base solida)
+**Economia**: EF 0.937 m/battito · M 0.932 · RES 87.4 · RE 0.716 (254 W)
 **Run time**: 0:58:54
 **Walk time**: 0:00:08
 **Elevation**: 14 m
