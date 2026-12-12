@@ -20,7 +20,8 @@ Le medie settimanali e mensili considerano solo i giorni alimentari registrati. 
 | 2026-12-08 | 2.205 kcal | 1.970 kcal | 88/100        | 113 g    | 225 g       | 94 g   | 262 kcal (S15 Easy Run) | 82/100   | Stima provvisoria (festivo) |
 | 2026-12-09 | 1.845 kcal | 1.970 kcal | 94/100        | 68 g     | 204 g       | 85 g   | nessun dato (riposo) | 79/100        | Stima provvisoria (cena riferita l'11/12) |
 | 2026-12-10 | 1.595 kcal | 1.970 kcal | 81/100        | 109 g    | 119 g       | 74 g   | nessun dato (riposo) | 76/100        | Stima provvisoria |
-| 2026-12-11 | ~420 kcal fino a colazione | 1.970 kcal | —             | 27 g     | 61 g        | 5 g    | nessun dato (riposo) | —             | In corso (solo colazione) |
+| 2026-12-11 | 2.770 kcal | 1.970 kcal | 59/100        | 123 g    | 284 g       | 108 g  | nessun dato (riposo) | 62/100        | Stima provvisoria (cena fuori, prima birra della prova) |
+| 2026-12-12 | ~910 kcal fino a pranzo | 1.970 kcal | —             | 29 g     | 113 g       | 38 g   | 283 kcal (S15 Easy Run Optional) | —   | In corso (cena da aggiungere) |
 
 Qualita alimentare del 2026-09-13: parziale; acqua riferita ma non misurata, nessuna frutta o verdura, un calice di vino e soluzione salina senza etichetta nutrizionale.
 Qualita alimentare del 2026-09-14: parziale; una porzione di verdura a pranzo, nessuna frutta, idratazione non misurata; grassi molto sopra target per mousse di salmone e gelato Magnum Almond.
@@ -41,7 +42,8 @@ Qualita alimentare del 2026-12-07: parziale; primo giorno del deficit e della pr
 Qualita alimentare del 2026-12-08: parziale; festivo (Immacolata), secondo giorno del deficit, S15 Easy Run. Colazione dopo la corsa pan bauletto con miele + banana + grana 30 g, pranzo un piatto e mezzo di lasagna (ragù, mozzarella, salame) + 2 salsicce con patate + arancia (range ~1.250-1.650), cena leggera come da abitudine: 2 toast di pane bianco con bresaola 50 g (range ~210-340 se i toast erano 2 fette invece di 4); frutta (banana, arancia), nessuna verdura, nessun alcol, idratazione non misurata; range del giorno ~1.900-2.450 kcal; grassi sopra target (94 g su 58), proteine e carboidrati vicini al target; Garmin 262 kcal. Subscore: proteine 97, carboidrati 92, grassi 38.
 Qualita alimentare del 2026-12-09: parziale; terzo giorno del deficit, riposo. Colazione cappuccino + caffè, festa in ufficio al posto del pranzo (2 pizzette, 1 tramezzino, 4 mini cornetti mignon, una confezione di Golia Bianca, caffè; ~1.175 kcal), cena ricordata l'11/12: 3 fette di prosciutto crudo (~40 g), 2-3 fette di pane (~75 g), grana (~40 g, "non più di 50"), semi di zucca (~20 g); nessuna frutta né verdura, nessun alcol riferito, idratazione non misurata; range ~1.500-2.200 kcal; calorie vicine al target, proteine basse (68 g su 117), grassi sopra (85 g su 58). Chiuso prima come non completo, riaperto e chiuso come completo l'11/12. Subscore: proteine 58, carboidrati 83, grassi 53.
 Qualita alimentare del 2026-12-10: parziale; quarto giorno del deficit, giovedì in ufficio, riposo. Colazione solo caffè (terza volta a dicembre: 4/12, 5/12, 10/12), pranzo insalatona con tonno, lattuga, rucola e carote + pollo + banana, cena fettina di vitello + spighetta per la scarpetta nell'olio della padella (~15 g d'olio assunti, range 10-25) + una fetta di pizza margherita + insalata con il bis (riferita l'11/12; condimento non riferito, ~15 g d'olio assunti); verdura a pranzo e a cena, frutta (banana), nessun alcol riferito, idratazione non misurata; range ~1.350-1.950 kcal; proteine vicine al target, grassi un po' sopra (74 g su 58: scarpetta e condimento), carboidrati bassi (119 g su 245) e calorie sotto. Subscore: proteine 93, carboidrati 49, grassi 72.
-2026-12-11: in corso — colazione registrata (2 toast di pan bauletto con bresaola + arancia, ~420 kcal, P 27 g: la colazione proteine + carboidrati della revisione), pranzo e cena da aggiungere; non incluso nelle medie.
+Qualita alimentare del 2026-12-11: parziale; quinto giorno del deficit, riposo. Colazione 2 toast di pan bauletto con bresaola + arancia (~420 kcal, P 27 g: la colazione proteine + carboidrati della revisione), pranzo pasta e fagioli con brodo vegetale (piatto di casa assunto, ~570 kcal, riferito il 12/12), cena fuori con la famiglia all'American Graffiti: Bacon Cheeseburger con patatine (confermate il 12/12), 3 pezzi di Graffix mix fritto, birra scura media ~0.4 L (~1.780 kcal); frutta (arancia), legumi a pranzo, nessuna verdura vera, **prima bevanda alcolica della prova di diario** (1 birra, ~18 g di alcol), idratazione non misurata; range ~2.450-3.150 kcal; calorie e grassi ben sopra target (108 g su 58: fritti, bacon, cheddar), proteine e carboidrati sopra. Una cena fuori, non da compensare nei giorni dopo. Subscore: proteine 95, carboidrati 84, grassi 14.
+2026-12-12: in corso — colazione prima della corsa: caffè + 2 merendine Balconi a rotolo (~320 kcal, P 4 g, G 17 g: soli dolci, quasi niente proteine); pranzo pasta al salmone con panna (porzione di casa assunta, ~590 kcal, range ~520-750; P 25 g, G 21 g); proteine basse finora (29 g), nessuna frutta né verdura; Garmin S15 Easy Run (Optional) 283 kcal; cena da aggiungere; non incluso nelle medie.
 
 ## Prova di diario completo (dal 2026-12-07)
 
@@ -51,7 +53,7 @@ Concordata il 2026-12-06 con l'atleta. Il diario registra in media ~1.450-1.500 
 - Diario completo ogni giorno, weekend compresi: olio e condimenti, pane, formaggi e salumi, assaggi, spuntini, bevande
 - Peso: 2-3 pesate a settimana al mattino a digiuno; si usa solo la media settimanale
 - Vita: misura a fine dicembre in `measurements.md`
-- Andamento (al 2026-12-11): 7/12, 8/12, 9/12 e 10/12 completi (4 su 4 giorni trascorsi); la cena del 9/12 è stata ricordata solo l'11/12, dopo che il giorno era già stato chiuso come non completo. Media dei giorni completi 1.808 kcal. Per non rischiare altri buchi: segnare la cena la sera stessa, anche solo una nota veloce sul telefono
+- Andamento (al 2026-12-12): 7/12-11/12 completi (5 su 5); 12/12 in corso (colazione e pranzo registrati, manca la cena); la cena del 9/12 è stata ricordata solo l'11/12, dopo che il giorno era già stato chiuso come non completo. Media dei giorni completi 2.000 kcal (1.808 senza la cena fuori dell'11/12). Prima birra della prova l'11/12. Per non rischiare altri buchi: segnare la cena la sera stessa, anche solo una nota veloce sul telefono
 - Esito: se l'introito registrato sale verso ~1.900-2.000 kcal, la sottostima è confermata e i target restano; se resta basso con peso stabile, si ricalibrano le stime (TDEE) in `nutrition-profile.json`
 - Revisione del 2026-12-11: target invariati (1.970 kcal, P117 C245 G58). Il diario completo registra già ~1.810 kcal contro i ~1.450-1.500 di prima: la distanza dai ~1.900-2.000 indicati dal calo di peso si sta chiudendo, quindi la sottostima è probabile. Pesate: solo una nella settimana (7/12, 76.2 kg), nessuna media settimanale possibile. Decisione sui target il 2026-12-20, dopo due settimane complete: la settimana di Natale a Umbertide (21-27/12) non è rappresentativa né per il diario né per il peso. Servono 2-3 pesate a digiuno a settimana (proposta: sabato 12, lunedì 14, giovedì 17, sabato 19)
 
@@ -108,15 +110,16 @@ Pesi e valori tarati dall'atleta: le stime del diario usano questi al posto dell
 
 ### 2026-12-07 - 2026-12-13 (settimana in corso, primo del deficit e della prova di diario completo)
 
-- Giorni registrati: **4/4 giorni trascorsi** (7/12-10/12, tutti completi)
-- Media calorie alimentari: **1.808 kcal/giorno** su target di **1.970 kcal/giorno**
-- Scostamento medio: **-162 kcal/giorno**
-- Media nutrition score: **79/100**
-- Proteine medie: **101 g/giorno** su target di 117 g
-- Carboidrati medi: **171 g/giorno** su target di 245 g
-- Grassi medi: **80 g/giorno** su target di 58 g
-- Calorie Garmin registrate: **262 kcal** (S15 Easy Run, 8/12)
-- Valutazione: **parziale**, settimana in corso; proteine vicine al target il 7, 8 e 10/12, basse il 9/12 (festa in ufficio); carboidrati sotto (sopra i 200 g solo l'8 e il 9/12), grassi sopra l'8, il 9 e il 10/12; colazione solo caffè il 10/12; verdura a cena 1 sera su 4 (10/12)
+- Giorni registrati: **5 completi (7/12-11/12)** + 12/12 in corso, escluso dalle medie
+- Media calorie alimentari: **2.000 kcal/giorno** su target di **1.970 kcal/giorno**
+- Scostamento medio: **+30 kcal/giorno**
+- Media nutrition score: **76/100**
+- Proteine medie: **105 g/giorno** su target di 117 g
+- Carboidrati medi: **193 g/giorno** su target di 245 g
+- Grassi medi: **86 g/giorno** su target di 58 g
+- Calorie Garmin registrate: **545 kcal** (S15 Easy Run 262, 8/12; S15 Easy Run Optional 283, 12/12, giorno in corso)
+- Alcol: **1 birra scura media** (11/12, cena fuori), la prima della prova di diario
+- Valutazione: **parziale**, settimana in corso; la cena fuori dell'11/12 (~1.780 kcal, fritti e birra) porta la media da 1.808 a 2.000 kcal; grassi sopra target 4 giorni su 5 (8-11/12), carboidrati sotto tranne l'11/12, proteine vicine al target il 7, 8, 10 e 11/12, basse il 9/12 (festa in ufficio); colazione solo caffè il 10/12; verdura a cena 1 sera su 5 (10/12); 12/12 aperto (colazione di soli dolci, pasta al salmone con panna)
 
 ## Sintesi mensile
 
@@ -131,13 +134,14 @@ Pesi e valori tarati dall'atleta: le stime del diario usano questi al posto dell
 - Calorie Garmin registrate nei giorni alimentari disponibili: **667 kcal** (2026-09-13 e 2026-09-18)
 - Valutazione: **non rappresentativa del mese**, perche il diario copre solo 5 giorni; pattern ricorrente di proteine nettamente sotto target
 
-### Dicembre 2026, mese in corso al 2026-12-10
+### Dicembre 2026, mese in corso al 2026-12-11
 
-- Giorni registrati: **9 completi (2/12-10/12)** su 10 giorni trascorsi (1/12 non registrato)
-- Media calorie alimentari: **1.761 kcal/giorno** su target di **1.970 kcal/giorno** (valido dal 2026-12-07; riferimento per i giorni baseline)
-- Media nutrition score: **73/100**
-- Proteine medie: **95 g/giorno** su target di 117 g
-- Carboidrati medi: **171 g/giorno** su target di 245 g
-- Grassi medi: **76 g/giorno** su target di 58 g
+- Giorni registrati: **10 completi (2/12-11/12)** su 11 giorni trascorsi (1/12 non registrato)
+- Media calorie alimentari: **1.862 kcal/giorno** su target di **1.970 kcal/giorno** (valido dal 2026-12-07; riferimento per i giorni baseline)
+- Media nutrition score: **72/100**
+- Proteine medie: **98 g/giorno** su target di 117 g
+- Carboidrati medi: **183 g/giorno** su target di 245 g
+- Grassi medi: **80 g/giorno** su target di 58 g
+- Alcol: **1 birra** (11/12), la prima del mese nei giorni registrati
 - Calorie Garmin registrate nei giorni alimentari completi: **1.252 kcal** (2026-12-03, 2026-12-06 e 2026-12-08)
-- Valutazione: **parziale**, 5 giorni baseline (uno di gara) + 4 giorni di deficit completi
+- Valutazione: **parziale**, 5 giorni baseline (uno di gara) + 5 giorni di deficit completi (uno con cena fuori)

@@ -1,0 +1,192 @@
+{
+  "workouts": [
+    {
+      "date": "2026-12-18",
+      "name": "S16 Strength A",
+      "sport": "strength",
+      "description": "Calibration: 2 sets, bodyweight, find the 8-12 variant (stop at a clean 10, note reps in reserve). After the easy run if it stays under 40', otherwise in the evening. Rest 75s between sets. Calf raise only if first steps and Achilles are clean (Monday 14 and test 16): otherwise skip those steps. Sharp pain or pain growing during a set: stop that exercise. After: static stretching (plantar fascia, calf gastro + soleus, hamstrings, quads, hip flexors, pigeon/figure 4 left 30s, right 2 x 30s).",
+      "steps": [
+        {
+          "type": "warmup",
+          "exercise": "WARM_UP/STRETCH_90_90",
+          "reps": 16,
+          "note": "90/90 hip switch, slow, 8 per side, hands behind as needed"
+        },
+        {
+          "type": "interval",
+          "exercise": "CALF_RAISE/SINGLE_LEG_STANDING_CALF_RAISE",
+          "reps": 10,
+          "note": "Calf right 1/2, on step, towel under toes, 3-2-3, bodyweight, 8-12. Skip if Mon/test showed stiffness"
+        },
+        {
+          "type": "interval",
+          "exercise": "CALF_RAISE/SINGLE_LEG_STANDING_CALF_RAISE",
+          "reps": 10,
+          "note": "Calf left 1/2, on step, towel under toes, 3-2-3, bodyweight, 8-12. Skip if Mon/test showed stiffness"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "CALF_RAISE/SINGLE_LEG_STANDING_CALF_RAISE",
+          "reps": 10,
+          "note": "Calf right 2/2, on step, towel under toes, 3-2-3, bodyweight, 8-12. Skip if Mon/test showed stiffness"
+        },
+        {
+          "type": "interval",
+          "exercise": "CALF_RAISE/SINGLE_LEG_STANDING_CALF_RAISE",
+          "reps": 10,
+          "note": "Calf left 2/2, on step, towel under toes, 3-2-3, bodyweight, 8-12. Skip if Mon/test showed stiffness"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "LUNGE/DUMBBELL_BULGARIAN_SPLIT_SQUAT",
+          "reps": 10,
+          "note": "Bulgarian right 1/2, bodyweight, back foot on chair, knee over 2nd toe, 8-12"
+        },
+        {
+          "type": "interval",
+          "exercise": "LUNGE/DUMBBELL_BULGARIAN_SPLIT_SQUAT",
+          "reps": 10,
+          "note": "Bulgarian left 1/3, bodyweight, back foot on chair, knee over 2nd toe, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "LUNGE/DUMBBELL_BULGARIAN_SPLIT_SQUAT",
+          "reps": 10,
+          "note": "Bulgarian right 2/2, bodyweight, back foot on chair, knee over 2nd toe, 8-12"
+        },
+        {
+          "type": "interval",
+          "exercise": "LUNGE/DUMBBELL_BULGARIAN_SPLIT_SQUAT",
+          "reps": 10,
+          "note": "Bulgarian left 2/3, bodyweight, back foot on chair, knee over 2nd toe, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "LUNGE/DUMBBELL_BULGARIAN_SPLIT_SQUAT",
+          "reps": 10,
+          "note": "Bulgarian left 3/3 (extra, weak side), bodyweight, back foot on chair, knee over 2nd toe, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "DEADLIFT/SINGLE_LEG_ROMANIAN_DEADLIFT_WITH_DUMBBELL",
+          "reps": 10,
+          "note": "SL deadlift right leg 1/2, light DB in opposite hand (or none), 8-12"
+        },
+        {
+          "type": "interval",
+          "exercise": "DEADLIFT/SINGLE_LEG_ROMANIAN_DEADLIFT_WITH_DUMBBELL",
+          "reps": 10,
+          "note": "SL deadlift left leg 1/2, light DB in opposite hand (or none), 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "DEADLIFT/SINGLE_LEG_ROMANIAN_DEADLIFT_WITH_DUMBBELL",
+          "reps": 10,
+          "note": "SL deadlift right leg 2/2, light DB in opposite hand (or none), 8-12"
+        },
+        {
+          "type": "interval",
+          "exercise": "DEADLIFT/SINGLE_LEG_ROMANIAN_DEADLIFT_WITH_DUMBBELL",
+          "reps": 10,
+          "note": "SL deadlift left leg 2/2, light DB in opposite hand (or none), 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PUSH_UP/PUSH_UP",
+          "reps": 10,
+          "note": "Floor, 8-12, count reps in reserve (1/2)"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PUSH_UP/PUSH_UP",
+          "reps": 10,
+          "note": "Floor, 8-12, count reps in reserve (2/2)"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank right 1/3"
+        },
+        {
+          "type": "rest",
+          "time_s": 15,
+          "note": "Switch side"
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank left 1/2"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank right 2/3"
+        },
+        {
+          "type": "rest",
+          "time_s": 15,
+          "note": "Switch side"
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank left 2/2"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "PLANK/SIDE_PLANK",
+          "time_s": 40,
+          "note": "Side plank right 3/3 (extra, weak side)"
+        }
+      ]
+    }
+  ]
+}

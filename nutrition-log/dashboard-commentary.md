@@ -3,6 +3,15 @@
 Una voce per aggiornamento (`## YYYY-MM-DD`), la più recente in alto. Il primo paragrafo è quello
 visibile nella pagina, il resto va in "Tutto il commento". Stesse parole e stessi numeri della chat.
 
+## 2026-12-12
+
+Cinque giorni completi su cinque e, con la cena fuori dell'11/12, la media della settimana sale a 2.000 kcal su 1.970: proprio l'introito che il calo di peso faceva pensare, quindi la sottostima di prima è quasi confermata. Una cena fuori con la famiglia va bene così e non si compensa nei giorni dopo. Il punto da sistemare restano i grassi (86 g su 58 di media); i target si decidono sempre il 20/12.
+
+### Da tenere d'occhio
+- 11/12: 2.770 kcal, score 62; cena ~1.780 kcal (cheeseburger con patatine, fritti, birra) e prima birra della prova di diario.
+- Grassi sopra target 4 giorni su 5 (8-11/12): fritti, salumi e formaggi, spesso insieme nello stesso pasto.
+- Pesate a digiuno: 7/12 76.2 kg, 11/12 76.3 kg; ne servono ancora 1-2 questa settimana per la prima media.
+
 ## 2026-12-11
 
 Prima settimana del deficit promossa sulla costanza: quattro giorni su quattro completi, media 1.808 kcal su 1.970 e proteine a 101 g su 117. I target per ora restano: si decide il 20/12, dopo due settimane piene di diario e almeno 2-3 pesate a digiuno a settimana (per ora solo quella del 7/12). Da sistemare: carboidrati bassi (171 g su 245) e grassi alti (80 g su 58), quasi tutti a colazione e a cena.

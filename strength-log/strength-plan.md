@@ -23,6 +23,7 @@ Sezione spostata da `training-plan.md` il 2026-12-04. Aggiornato per il P2 ([tra
 5. **Il calendario segue il piano**: transizione, Natale e Capodanno, scarico, due taper, recupero (tabella sotto). Regola del running coach: **mai forza nelle 24 ore prima di Ripetute o Tempo/cruise, né il giorno prima di una gara**.
 6. **Inverno**: dopo il lungo, al parco solo i 5-8' che servono la sbarra (finché si è caldi); il resto e lo stretching **in casa, entro un'ora**. La mobilità prima di correre si fa in casa, poi si esce. Sudati al freddo nel parco per 20' non è una buona idea con le vie respiratorie che si ammalano spesso.
 7. **La pliometria leggera può tornare** nei drills del martedì, ma solo alle condizioni scritte sotto (non prima di S19).
+8. **Anca dx in extrarotazione (dal 12/12/2026)**: nel piccione sul muretto la gamba dx resta più alta della sx (osservazione dell'atleta; dettagli in [strength-mobility.md](strength-mobility.md), test 9). Due cose, solo mobilità, nessun carico in più: (a) **da subito**, nello stretching dopo ogni corsa il piccione sul muretto (o la figura 4) diventa fisso, non più facoltativo: **sx 30", dx 2 x 30"**, fino a una tensione sopportabile nel gluteo, mai un pizzico davanti all'anca o all'inguine; (b) **da ven 18/12**, dopo il test del 16 che fa da punto di partenza, il **90/90 alternato** (hip switch) nella mobilità prima di ogni corsa e della seduta A: seduti, ginocchia a 90°, si passano lentamente le ginocchia da un lato all'altro, 8 per lato, mani a terra dietro quanto serve. Il lavoro di forza sul gluteo dx c'è già (side plank +1 dx, bridge, stacco su una gamba, bulgaro): non si aggiunge altro. Verifica: test 9 al 20/1.
 
 ## Le sedute del P2
 
@@ -40,7 +41,7 @@ Subito dopo il Tempo se la corsa sta sotto i 40' (muscoli caldi); **la sera** qu
 | Calf raise su una gamba sul gradino, asciugamano arrotolato sotto le dita, 3" su, 2" fermo, 3" giù | 3 x 8-12 per gamba | corpo libero | manubrio nella mano dello stesso lato (+2 kg alla volta), poi zaino con i pesi |
 | Squat bulgaro (piede dietro su sedia o divano), ginocchio sopra il secondo dito | 3 x 8-12 per gamba, **+1 serie sul sinistro** | corpo libero | manubrio nella mano opposta alla gamba avanti, poi più carico fino a 10 kg; oltre, zaino con i pesi sulle spalle (+ manubrio) |
 | Stacco su una gamba con manubrio (mano opposta alla gamba d'appoggio) | 3 x 8-12 per gamba | manubrio leggero | più carico fino a 10 kg; oltre, tempo più lento in discesa (3") o zaino |
-| Piegamenti | 3 x 8-12 | mani sul tavolo o sul divano | mani più basse → pavimento → piedi rialzati |
+| Piegamenti | 3 x 8-12 | **a terra** (11/12: 2 x 10 puliti, con margine) | a terra fino a 12 pulite → piedi rialzati (gradino, poi sedia o divano) |
 | Side plank | 2 x 40" per lato, **+1 serie sul destro** | 40" | +5-10" quando le serie sono facili, fino a 60"; poi con la gamba sollevata |
 
 ### Seduta B: domenica dopo il lungo (~15'), la leggera
@@ -57,8 +58,8 @@ Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce
 
 | Settimana | Corsa | Forza | Note |
 |---|---|---|---|
-| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10** (fatta ven 11): parte alta e core, **2 serie** (prima seduta dopo la gara: piegamenti 2 x 10, rematore a un braccio con il manubrio 2 x 10 per braccio (fatto 1 x 10: passi dell'orologio senza lato), mano e ginocchio dello stesso lato appoggiati su sedia o divano, schiena piatta, gomito verso il fianco; dead bug 2 x 8 per lato, side plank 2 x 40" +1 dx, plank 2 x 40", glute bridge a due gambe 2 x 12) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
-| **S16** (14-20 dic), transizione | 3 facili (mar, ven, dom) | **Mer 16: test mensile** · **ven 18: seduta A di calibrazione** (2 serie, corpo libero, si cercano le varianti da 8-12) | Il calf raise (nel test e nella seduta) solo con i primi passi puliti da almeno 5 giorni; altrimenti si salta e si fa a gennaio. Niente la domenica: allunghi |
+| **S15** (7-13 dic), transizione | 1 corsa facile, domenica facoltativa | **1 seduta, mer 9 o gio 10** (fatta ven 11): parte alta e core, **2 serie** (prima seduta dopo la gara: piegamenti a terra 2 x 10, rematore a un braccio con il manubrio 2 x 10 per braccio (fatto 1 x 10: passi dell'orologio senza lato), mano e ginocchio dello stesso lato appoggiati su sedia o divano, schiena piatta, gomito verso il fianco; dead bug 2 x 8 per lato, side plank 2 x 40" +1 dx, plank 2 x 40", glute bridge a due gambe 2 x 12) | Niente calf raise, squat, avampiede o salti finché i primi passi non sono puliti. Dom 13, se corre al parco: appeso alla sbarra 3 x 10", facoltativo |
+| **S16** (14-20 dic), transizione | 3 facili (mar, ven, dom) | **Mer 16: test mensile** (con il nuovo test 9, figura 4) · **ven 18: seduta A di calibrazione** (2 serie, corpo libero, si cercano le varianti da 8-12) | Il calf raise (nel test e nella seduta) solo con i primi passi puliti da almeno 5 giorni; altrimenti si salta e si fa a gennaio. Niente la domenica: allunghi |
 | **S17** (21-27 dic), Natale | lun 21 Tempo, mer 23 facile, dom 27 sera lungo | **Lun 21: A dopo il Tempo** (corpo libero, 3 serie) · **mer 23: B ridotta** dopo la corsa (sbarra se va, poi casa) | 24-27 a Umbertide: solo equilibrio. Niente forza dopo il viaggio |
 | **S18** (28 dic-3 gen), Capodanno | mar 29 Ripetute, gio 31 Tempo ★, dom 3 lungo | **Gio 31: A dopo il Tempo** · **dom 3: B** | Prima progressione di carico (calf raise), se la calibrazione è pulita. Lun 28 e mer 30 niente (24 h prima di Ripetute e Tempo). Tornano i drills (mar 29) |
 | **S19-S20** (4-17 gen), carico | mar Ripetute, ven Tempo/cruise, dom lungo | **Ven A · dom B** (S20: A la sera, c'è il cruise) | Un esercizio progredisce a settimana. Prima finestra possibile per la pliometria |
@@ -70,7 +71,7 @@ Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce
 | **S27** (1-7 mar), specifica 5K | mar 1000 a ritmo 5K, ven Tempo | **Ven A · dom B** | Carichi tenuti, nessuna progressione |
 | **S28** (8-14 mar), taper + Acea | mar ripetute leggere, gio shakeout, **sab 13 gara** | **Mer 10: solo core e parte alta (10')**, niente gambe | Test di uscita dal P2 nella settimana di recupero dopo l'Acea (mer 18/3) |
 
-**Test mensili del P2**: 16/12 (base del blocco: fine dicembre è tutto feste, senza un giorno libero lontano da Ripetute e Tempo), 20/1 (scarico), 18/2 (recupero dopo Fregene), 18/3 (dopo l'Acea). Stesse condizioni e stessa variante del calf raise (pavimento). Il 16/12 si ricontrolla anche l'equilibrio dx (19" il 25/11), con 2 tentativi per lato.
+**Test mensili del P2**: 16/12 (base del blocco: fine dicembre è tutto feste, senza un giorno libero lontano da Ripetute e Tempo), 20/1 (scarico), 18/2 (recupero dopo Fregene), 18/3 (dopo l'Acea). Stesse condizioni e stessa variante del calf raise (pavimento). Il 16/12 si ricontrolla anche l'equilibrio dx (19" il 25/11), con 2 tentativi per lato. Dal 16/12 c'è anche il test 9, la figura 4 (extrarotazione dell'anca, cm dal ginocchio al pavimento, dx e sx).
 
 ### Pliometria leggera: quando torna
 - **Condizioni**: almeno 3 settimane di fila con i primi passi del mattino a 0/10 e nessun fastidio alla fascia dopo le sedute, e il calf raise pesante del venerdì tollerato senza reazioni il mattino dopo. Al più presto S19 (martedì 5/1), e solo in una settimana di carico (S19-S20, S22-S23, S26): mai in scarico, taper o recupero.
@@ -78,7 +79,7 @@ Il pistol squat (obiettivo 2027) entra nel P3: in P2 lo squat bulgaro costruisce
 - **Stop**: un fastidio alla fascia il mattino dopo → si torna al passo prima; la seconda volta → si sospende e si passa al controllo del dolore.
 
 ### Orologio
-Ogni seduta di forza si carica come allenamento a parte (`SXX Strength A`, `SXX Strength B`; in S15 `S15 Strength Upper Core`), preparato dallo strength coach e caricato dal running coach con `platform-sync`. Il test mensile non va sull'orologio.
+Ogni seduta di forza si carica come allenamento a parte (`SXX Strength A`, `SXX Strength B`; in S15 `S15 Strength Upper Core`), preparato dallo strength coach e caricato dal running coach con `platform-sync`. Il test mensile non va sull'orologio. **Dal 2026-12-12 ogni allenamento dell'orologio è salvato in `strength-log/watch/SXX-strength-<seduta>.json`** (formato SPEC di `garmin_workouts.py push`), così quello che va sull'orologio resta scritto: il primo è [S16-strength-a.json](watch/S16-strength-a.json) (ven 18/12, calibrazione).
 
 **Serie e ripetizioni sull'orologio (2026-12-11)**: in S15 il piano diceva 3 x 8-12 per piegamenti e rematore, l'orologio ne aveva 2 x 10; vale l'orologio, e la regola diventa questa:
 - **2 serie** nella transizione e nella calibrazione (S15, ven 18 di S16) e nelle sedute "a metà" (S21, S25, mezza seduta di S24); **3 serie** dal lunedì 21 (S17) in poi, come nella tabella della seduta A. Le serie in più sul lato debole (+1 sx nel bulgaro, +1 dx nel side plank) si aggiungono sempre.
@@ -93,6 +94,7 @@ Ogni seduta di forza si carica come allenamento a parte (`SXX Strength A`, `SXX 
 - [ ] Leg swing avanti/indietro — 10 per gamba
 - [ ] Leg swing laterale — 10 per gamba
 - [ ] Cerchi con le anche — 10 per lato
+- [ ] 90/90 alternato (hip switch), seduti, lento — 8 per lato — *dal 18/12*
 - [ ] Circonduzioni del bacino — 10 per lato
 - [ ] Affondo camminato con rotazione del busto — 8-10 passi
 - [ ] Caviglie: cerchi + flessione/estensione dinamica — 20 per lato
@@ -114,7 +116,7 @@ Nel P2 i drills ripartono martedì 29/12 (S18): in S15-S17 non ci sono Ripetute.
 - [ ] Femorali (ischiocrurali) (gamba tesa, piede sul muretto)
 - [ ] Quadricipite (in piedi, tallone al gluteo)
 - [ ] Flessori dell'anca (affondo statico, bacino in avanti)
-- [ ] Piriforme/gluteo (figura a 4) — *se lo stretching dell'anca col piede sul muretto non allunga già il gluteo*
+- [ ] Piriforme/gluteo: piccione sul muretto o figura 4 — sx 30", **dx 2 x 30"** (dal 12/12, anca dx più rigida); tensione nel gluteo, mai un pizzico davanti all'anca
 
 *Niente forza oggi — le gambe hanno già dato il massimo.*
 
@@ -124,6 +126,7 @@ Nel P2 i drills ripartono martedì 29/12 (S18): in S15-S17 non ci sono Ripetute.
 - [ ] Leg swing avanti/indietro — 10 per gamba
 - [ ] Leg swing laterale — 10 per gamba
 - [ ] Cerchi con le anche — 10 per lato
+- [ ] 90/90 alternato (hip switch), seduti, lento — 8 per lato — *dal 18/12*
 - [ ] Circonduzioni del bacino — 10 per lato
 - [ ] Affondo camminato con rotazione del busto — 8-10 passi
 - [ ] Caviglie: cerchi + flessione/estensione dinamica — 20 per lato
@@ -134,7 +137,7 @@ Nel P2 i drills ripartono martedì 29/12 (S18): in S15-S17 non ci sono Ripetute.
 - [ ] Femorali (ischiocrurali) (piede sul muretto) — 20-30 sec per lato
 - [ ] Quadricipite — 20-30 sec per lato
 - [ ] Flessori dell'anca — 20-30 sec per lato
-- [ ] Piriforme/gluteo (figura a 4) — 20-30 sec per lato — *se lo stretching dell'anca col piede sul muretto non allunga già il gluteo*
+- [ ] Piriforme/gluteo: piccione sul muretto o figura 4 — sx 30", **dx 2 x 30"** (dal 12/12, anca dx più rigida); tensione nel gluteo, mai un pizzico davanti all'anca
 
 ### Checklist — Giorno Lungo
 
@@ -142,6 +145,7 @@ Nel P2 i drills ripartono martedì 29/12 (S18): in S15-S17 non ci sono Ripetute.
 - [ ] Leg swing avanti/indietro — 10 per gamba
 - [ ] Leg swing laterale — 10 per gamba
 - [ ] Cerchi con le anche — 10 per lato
+- [ ] 90/90 alternato (hip switch), seduti, lento — 8 per lato — *dal 18/12*
 - [ ] Circonduzioni del bacino — 10 per lato
 - [ ] Affondo camminato con rotazione del busto — 8-10 passi
 - [ ] Caviglie: cerchi + flessione/estensione dinamica — 20 per lato
@@ -153,7 +157,7 @@ Nel P2 i drills ripartono martedì 29/12 (S18): in S15-S17 non ci sono Ripetute.
 - [ ] Femorali (ischiocrurali) (piede sul muretto) — 20-30 sec per lato
 - [ ] Quadricipite — 20-30 sec per lato
 - [ ] Flessori dell'anca — 20-30 sec per lato
-- [ ] Piriforme/gluteo (figura a 4) — 20-30 sec per lato — *se lo stretching dell'anca col piede sul muretto non allunga già il gluteo*
+- [ ] Piriforme/gluteo: piccione sul muretto o figura 4 — sx 30", **dx 2 x 30"** (dal 12/12, anca dx più rigida); tensione nel gluteo, mai un pizzico davanti all'anca
 
 Le corse facili della transizione e degli scarichi usano la stessa mobilità prima e lo stesso stretching dopo.
 

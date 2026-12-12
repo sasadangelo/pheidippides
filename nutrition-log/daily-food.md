@@ -2,10 +2,18 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-11 — in corso, ~420 kcal fino a colazione (target 1.970) | P 27 g, C 61 g, G 5 g | nessuno score (giorno aperto) | quinto giorno del deficit; riposo (transizione)
+## 2026-12-12 — in corso, ~910 kcal fino a pranzo (target 1.970) | P 29 g, C 113 g, G 38 g | nessuno score (giorno aperto) | sesto giorno del deficit; S15 Easy Run (Optional) alle 11:15
+
+- Colazione (prima della corsa): caffè (senza zucchero, assunto) + 2 merendine Balconi a rotolo ("tronco roll", pan di spagna arrotolato con crema; ~37 g l'una assunti, range 35-40 g) — ~320 kcal (P 4 g, C 39 g, G 17 g)
+- Pranzo: pasta al salmone con panna (porzione non riferita, porzione di casa assunta: ~100 g di pasta secca, ~50 g di salmone affumicato, ~50 ml di panna da cucina, ~5 g di olio o burro per il sugo) — ~590 kcal (P 25 g, C 74 g, G 21 g)
+- Note: colazione di soli dolci prima della corsa (pochi carboidrati utili, grassi della crema, quasi niente proteine); pranzo range ~520-750 kcal (porzione, panna fresca invece che da cucina, condimento); nessuna frutta né verdura finora; giorno aperto, cena da aggiungere; Garmin S15 Easy Run (Optional) 283 kcal (contesto, non sommate al target)
+
+## 2026-12-11 — 2.770 kcal (target 1.970) | P 123 g, C 284 g, G 108 g | score 62/100 | quinto giorno del deficit; riposo (transizione); cena fuori
 
 - Colazione: 2 toast di pan bauletto (4 fette da 25 g = 100 g, riferito; 269 kcal/100 g da etichetta) con bresaola (4 fette da ~10 g = 40 g, riferite, + 2 fettine piccole di fine confezione, ~13 g assunti, range 10-16 g; ~53 g in tutto) + 1 arancia (~150 g) — ~420 kcal (P 27 g, C 61 g, G 5 g)
-- Note: la colazione proteine + carboidrati della revisione dell'11/12 (idea 2 di `breakfast-ideas.md`, con pan bauletto); frutta (arancia); caffè non riferito; giorno aperto, pranzo e cena da aggiungere; pesata riferita 76.3 kg (da inserire su Garmin come al solito: il peso arriva con il sync in `health-log/daily-health.md`; a digiuno, prima della colazione, confermato)
+- Pranzo (riferito il 12/12): pasta e fagioli con brodo vegetale, un piatto di casa (porzione non riferita: ~90 g di pasta secca, range 80-100 g, + ~150 g di fagioli cotti + un filo d'olio, ~8 g, assunti) — ~570 kcal (P 22 g, C 92 g, G 11 g)
+- Cena (fuori con la famiglia, American Graffiti, sera tardi): 1 Bacon Cheeseburger normale (panino, hamburger di manzo ~150 g cotto, cheddar, bacon, salsa, assunti) con patatine fritte di contorno (porzione normale, confermate il 12/12; ~120 g assunti) + 3 pezzi di Graffix mix fritto (6 pezzi divisi con il figlio: anelli di cipolla, mozzarella, pollo, jalapeños, ~30 g l'uno assunti) + 1 birra scura media (~0.4 L, ~5-6%) — ~1.780 kcal (P 74 g, C 131 g, G 92 g; birra ~190 kcal, di cui ~18 g di alcol)
+- Note: la colazione proteine + carboidrati della revisione dell'11/12 (idea 2 di `breakfast-ideas.md`, con pan bauletto); frutta (arancia), legumi a pranzo; caffè non riferito; cena tardi, abbondante, salata e fritta, con alcol (prima birra della prova di diario); range del giorno ~2.450-3.150 kcal (misura dell'hamburger e delle patatine, salse, pezzi del mix, porzione della pasta); nessuna verdura oltre a quella del panino; pesata 76.3 kg a digiuno, arrivata su Garmin; nessun allenamento Garmin. Subscore: proteine 95, carboidrati 84, grassi 14
 
 ## 2026-12-10 — 1.595 kcal (target 1.970) | P 109 g, C 119 g, G 74 g | score 76/100 | quarto giorno del deficit; giovedì in ufficio; riposo (S16, transizione)
 
