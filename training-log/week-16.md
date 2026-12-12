@@ -3,21 +3,53 @@
 ## Week Summary
 
 ### Overall Totals
-- **Total Activities**: 1
-- **Total Distance**: 3.76 km
-- **Total Time**: 0:29:47
-- **Total Elevation**: 3 m
-- **Total Calories**: 262 kcal (1/1 activities with data)
-- **Total TSS**: 30 (1/1 activities with a valid NGP/IF)
-- **Average RPE**: 1.0/10 (1/1 activities rated)
-- **Total sRPE**: 30 (RPE x minutes, rated activities only)
+- **Total Activities**: 2
+- **Total Distance**: 7.66 km
+- **Total Time**: 0:59:37
+- **Total Elevation**: 11 m
+- **Total Calories**: 545 kcal (2/2 activities with data)
+- **Total TSS**: 64 (2/2 activities with a valid NGP/IF)
+- **Average RPE**: 1.0/10 (2/2 activities rated)
+- **Total sRPE**: 60 (RPE x minutes, rated activities only)
 
 ### Running Totals
-- **Total Run Time**: 0:29:41
-- **Total Walk Time**: 0:00:21
+- **Total Run Time**: 0:59:15
+- **Total Walk Time**: 0:00:47
 
 ## Activities
 
+### 2026-12-12 11:15:00 - S15 Easy Run (Optional)
+
+**Type**: Run
+**Distance**: 3.91 km
+**Duration**: 0:29:50
+**Pace**: 7:41/km
+**NGP medio**: 7:36/km
+**IF**: 0.82
+**TSS**: 33
+**RPE**: 1/10
+**sRPE**: 30
+**Sensazione**: Debole (25/100)
+**Run time**: 0:29:34
+**Walk time**: 0:00:26
+**Elevation**: 8 m
+**Calories**: 283 kcal
+**Heart Rate**: 148 bpm (max: 160)
+**Power**: 242 W (NP: 244 W, 86% of threshold 285 W, P2 Easy) · 3.12 W/kg
+**Meteo**: 13°C, rugiada 1°C, umidità 42% (stazione Roma Fiumicino, aria all'ombra)
+**Note**: Corsa di recupero. Oggi le gambe erano più fresche di martedì ma mi sentivo un po' pesante e credi i battiti fossero un po' alti. Per questo RPE ho messo debole.
+
+#### Lap Details
+
+| Lap | Distance | Time    | Pace     | HR  | Power | Elevation |
+|-----|----------|---------|----------|-----|-------|-----------|
+| 1   | 1.00 km  | 0:07:42 | 7:52/km  | 137 | 242 W | 3 m       |
+| 2   | 1.00 km  | 0:07:21 | 7:21/km  | 149 | 246 W | 1 m       |
+| 3   | 1.00 km  | 0:07:40 | 7:41/km  | 152 | 245 W | 3 m       |
+| 4   | 0.91 km  | 0:07:06 | 7:50/km  | 154 | 236 W | 1 m       |
+| 5   | 0.00 km  | 0:00:01 | 10:54/km | 151 | 203 W | 0 m       |
+
+---
 ### 2026-12-08 08:11:00 - S15 Easy Run
 
 **Type**: Run
@@ -53,6 +85,14 @@
 
 ## Coach Review
 
+### 2026-12-12 · S15 Easy Run (Optional)
+- **Planned:** corsa facile 30' facoltativa (domenica 13, anticipata a sabato), FC ≤150
+- **Done:** 3.91 km in 29:50, 7:41/km, FC media 148 (max 160); per km 137 → 149 (7:21) → 152 → 154: ultimi 2 km sopra il tetto di 150. NP 244 W contro 232 di martedì: corsa un po' più spinta
+- **Context:** notte di 5h27 (score 66) dopo 7h22; FC a riposo 59, al bordo alto della fascia (54-59), HRV 50 in fascia. 13°C alle 11:15 contro 1°C alle 8 di martedì. Forza parte alta e core il giorno prima
+- **Athlete:** gambe più fresche di martedì ma corpo pesante, battiti alti; RPE 1, "Debole"
+- **Verdict:** un filo peggio del previsto, con le cause in vista: notte corta, 12°C in più a metà giornata e il secondo km a 7:21, più veloce della fascia, da cui la FC non è più scesa. Efficienza ~3% sotto martedì: rumore di una giornata, non un segnale (HRV in fascia, nessun dolore). La regola resta: in facile decide la FC, sopra 150 si rallenta anche a 8:15-8:30
+- **Next:** S16 come da piano: martedì 15 facile 30' FC ≤150, partendo piano e tenendo il secondo km sopra 7:35; test di forza mercoledì 16
+
 ### 2026-12-08 · S15 Easy Run
 - **Planned:** corsa facile 30' con FC ≤150 e passi corti, solo con fascia a 0-2/10, niente zoppia, DOMS sopportabili, FC a riposo ~58 o meno e HRV nella fascia — ~3.8 km
 - **Done:** 3.76 km in 29:47, 8:00/km, FC 138 (max 148), 230 W (P1). Primo km a 8:22 con FC 127, poi 7:48-7:57 a 141-143. 1°C, parco; poi una camminata al parco
@@ -65,8 +105,8 @@
 
 - **Metodo**: Karvonen
 - **FC max**: 185 bpm
-- **FC riposo media**: 56.3 bpm
-- **Riserva cardiaca**: 128.7 bpm
+- **FC riposo media**: 56.4 bpm
+- **Riserva cardiaca**: 128.6 bpm
 
 | Zona | % HRR | FC |
 | --- | ---: | ---: |

@@ -1,0 +1,19 @@
+{
+  "workouts": [
+    {"date": "2026-12-15", "name": "S16 Easy Run",
+     "description": "Easy 30'. Passo 7:35-8:13/km, FC <=150: decide la FC, sopra 150 rallenta anche a 8:15-8:30.",
+     "steps": [{"type": "interval", "time_s": 1800}]},
+    {"date": "2026-12-18", "name": "S16 Easy Run",
+     "description": "Easy 35'. Passo 7:35-8:13/km, FC <=150: decide la FC, sopra 150 rallenta anche a 8:15-8:30.",
+     "steps": [{"type": "interval", "time_s": 2100}]},
+    {"date": "2026-12-20", "name": "S16 Easy Run + Strides",
+     "description": "Easy 40' poi 5 allunghi rilassati di ~80 m, camminata/trotto di recupero. Passo 7:35-8:13/km, FC <=150: decide la FC, sopra 150 rallenta anche a 8:15-8:30. Allunghi solo se Achille/fascia plantare sono a posto ai primi passi quella mattina, altrimenti salta.",
+     "steps": [
+       {"type": "interval", "time_s": 2400},
+       {"repeat": 5, "steps": [
+         {"type": "interval", "distance_m": 80},
+         {"type": "recovery", "lap": true}
+       ]}
+     ]}
+  ]
+}

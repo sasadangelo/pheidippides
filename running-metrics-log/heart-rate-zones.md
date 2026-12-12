@@ -1,11 +1,11 @@
 # Heart-Rate Zones
 
-## 2026-12-11
+## 2026-12-12
 
 - **Metodo**: Karvonen
 - **FC max**: 185 bpm
-- **FC riposo media**: 56.3 bpm
-- **Riserva cardiaca**: 128.7 bpm
+- **FC riposo media**: 56.4 bpm
+- **Riserva cardiaca**: 128.6 bpm
 
 | Zona | % HRR | FC |
 | --- | ---: | ---: |
