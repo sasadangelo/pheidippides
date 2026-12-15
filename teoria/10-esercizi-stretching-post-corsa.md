@@ -88,7 +88,7 @@ In ogni figura la zona colorata è il muscolo che si allunga, dove va sentita la
 - **Gli errori da evitare:** alzare la spalla verso l'orecchio, ruotare il busto per seguire il braccio.
 
 ### Pettorali al palo (apertura del petto)
-<!-- figura da aggiungere: avambraccio contro un palo, gomito all'altezza della spalla, busto ruotato dalla parte opposta, zona evidenziata davanti al petto e alla spalla -->
+![Stretching dei pettorali al palo](img/10-stretching/pettorali-palo.png)
 
 - **Dove:** al parco contro un palo, un albero o lo spigolo di un muro; a casa contro lo stipite di una porta.
 - **Come si fa:** di fianco al palo, l'avambraccio appoggiato in verticale, con il gomito all'altezza della spalla e piegato ad angolo retto. Si fa un piccolo passo avanti con la gamba dello stesso lato e si ruota piano il busto dalla parte opposta.

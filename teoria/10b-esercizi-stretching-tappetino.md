@@ -25,14 +25,14 @@ In ogni figura la zona colorata è il muscolo che si allunga.
 ## Quadricipiti
 
 ### Quadricipite in ginocchio — *Anjaneyasana con il piede in mano*
-<!-- figura da aggiungere: un ginocchio a terra, l'altro piede avanti; la mano prende il piede dietro e porta il tallone verso il gluteo; zona evidenziata davanti alla coscia della gamba dietro -->
+![Quadricipite in ginocchio con il piede in mano](img/10b-stretching/quadricipite-ginocchio.png)
 
 - **Come si fa:** un ginocchio sul tappetino, l'altro piede avanti a terra, ginocchio sopra la caviglia. Con la mano dello stesso lato si prende il piede della gamba a terra e si porta il tallone verso il gluteo. Bacino in avanti, "coda sotto".
 - **Cosa si sente:** tensione forte davanti alla coscia della gamba dietro, fino all'anca: allunga insieme quadricipite e flessori.
 - **Gli errori da evitare:** la schiena che si inarca, il bacino che ruota. Se non si arriva al piede, si usa un asciugamano attorno alla caviglia.
 
 ### Quadricipite sul fianco
-<!-- figura da aggiungere: sdraiati sul fianco, gamba sotto piegata, mano che prende il piede della gamba sopra portando il tallone al gluteo; zona evidenziata davanti alla coscia sopra -->
+![Quadricipite sdraiati sul fianco](img/10b-stretching/quadricipite-fianco.png)
 
 - **Come si fa:** sdraiati su un fianco, la testa sul braccio. La gamba sotto piegata in avanti, per stabilità. Con la mano libera si prende il piede della gamba sopra e si porta il tallone verso il gluteo, spingendo l'anca in avanti.
 - **Cosa si sente:** tensione davanti alla coscia sopra.
@@ -42,7 +42,7 @@ In ogni figura la zona colorata è il muscolo che si allunga.
 ## Flessori dell'anca
 
 ### Flessori dell'anca in ginocchio — *Anjaneyasana*
-<!-- figura da aggiungere: un ginocchio a terra, l'altro piede avanti, busto dritto, braccio dello stesso lato del ginocchio a terra alzato e inclinato dalla parte opposta; zona evidenziata davanti all'anca della gamba dietro -->
+![Flessori dell'anca in ginocchio con il braccio alzato](img/10b-stretching/flessori-ginocchio.png)
 
 - **Come si fa:** un ginocchio sul tappetino, l'altro piede avanti. Busto dritto, "coda sotto", poi si sposta il bacino in avanti di pochi centimetri. Per andare più a fondo si alza il braccio del lato del ginocchio a terra e ci si inclina appena dalla parte opposta.
 - **Cosa si sente:** tensione davanti all'anca e all'inguine della gamba dietro.
@@ -50,7 +50,7 @@ In ogni figura la zona colorata è il muscolo che si allunga.
 - **Gli errori da evitare:** spingere il bacino molto avanti inarcando la schiena: il movimento è piccolo, si sente subito se il bacino è "sotto".
 
 ### Lucertola modificata — *Utthan Pristhasana*
-<!-- figura da aggiungere: affondo basso con il ginocchio dietro a terra, entrambe le mani a terra all'interno del piede davanti, bacino basso; zona evidenziata davanti all'anca dietro e all'interno della coscia davanti -->
+![Lucertola modificata con le mani a terra](img/10b-stretching/lucertola.png)
 
 - **Come si fa:** dall'affondo, il ginocchio dietro sul tappetino e **entrambe le mani a terra all'interno del piede davanti**. Si lascia scendere il bacino. Più intenso: avambracci a terra, o il ginocchio davanti che si apre un po' verso l'esterno.
 - **Cosa si sente:** davanti all'anca della gamba dietro, e all'interno della coscia e nel gluteo della gamba davanti.
@@ -59,7 +59,7 @@ In ogni figura la zona colorata è il muscolo che si allunga.
 ## Femorali
 
 ### Femorali 90/90
-<!-- figura da aggiungere: supini, anca e ginocchio a 90 gradi, mani dietro la coscia, gamba che si distende verso il soffitto; zona evidenziata dietro la coscia -->
+![Femorali 90/90 da supini](img/10b-stretching/femorali-90-90.png)
 
 - **Come si fa:** supini, una gamba distesa a terra. L'altra con anca e ginocchio a 90°, le mani intrecciate dietro la coscia. Si distende il ginocchio verso il soffitto finché si sente tirare, e lì ci si ferma.
 - **Cosa si sente:** tensione dietro la coscia, a metà.
@@ -67,7 +67,7 @@ In ogni figura la zona colorata è il muscolo che si allunga.
 - **Gli errori da evitare:** tirare la coscia verso il petto mentre si distende la gamba, sollevare il bacino.
 
 ### Gamba alzata con l'asciugamano (e laterale) — *Supta Padangusthasana*
-<!-- figura da aggiungere: supini, asciugamano attorno al piede della gamba alzata e tesa, poi la gamba che scende di lato; zona evidenziata dietro la coscia -->
+![Gamba alzata con l'asciugamano, da supini](img/10b-stretching/gamba-alzata-asciugamano.png)
 
 - **Come si fa:** supini, un asciugamano attorno alla pianta del piede, gamba tesa verso il soffitto: è lo stretching dei femorali. Poi, tenendo l'asciugamano, si lascia **scendere la gamba di lato**, verso il pavimento (adduttori), e infine **dall'altra parte**, attraverso il corpo (lato esterno dell'anca e gluteo).
 - **Cosa si sente:** dietro la coscia, poi all'interno, poi all'esterno dell'anca.
