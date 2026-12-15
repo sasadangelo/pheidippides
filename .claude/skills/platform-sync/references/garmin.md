@@ -144,7 +144,7 @@ Take the sessions from today to the end of the current plan week (the next week 
 - **Strength** (only when the athlete asks): a separate workout with `"sport": "strength"` on the same day as the run. Exercises from Garmin's catalog as `"exercise": "CATEGORY/NAME"` (check names in https://connect.garmin.com/web-data/exercises/Exercises.json), reps or time per side as separate steps, rest steps between sets, stretching in `description`. The athlete trains in a park with shoes: no towel, no mirror. In recovery/race weeks push the half block the plan prescribes.
 - **Mobility**: not pushed. The athlete does the pre-run mobility routine without the watch (decided 2026-11-29; the `Pre-run mobility` library workout was deleted). Push it again only if the athlete asks: a single undated workout (no `date` in the SPEC: library only, never scheduled; re-pushing replaces it by name).
 - Rest days: nothing to push.
-- Name: `S<n> <session>` in English (e.g. `S10 Light intervals`), short enough for the watch screen; plan notes that matter during the run go in `description`.
+- Name: `S<n> <session>` in English (e.g. `S10 Light intervals`), short enough for the watch screen; plan notes that matter during the run go in `description`. Names must be unique within the week (the watch copies only one of two same-named workouts): when two sessions share a type, add the duration or distance (e.g. `S17 Easy Run 35'`, `S17 Easy Run 40' + Strides`).
 
 ### 2. Preview, then push
 

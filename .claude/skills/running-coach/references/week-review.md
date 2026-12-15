@@ -39,7 +39,11 @@ chooses.
 7. **Confirm next week**: the planned sessions, checked against the weekly template, the days
    the athlete can train, the weather and any change from Adapt. Make the sketched sessions
    precise (paces, HR, reps) and, after the athlete agrees, run the `platform-sync` skill to
-   push them to the Garmin calendar (task "push week SXX, athlete agreed").
+   push them to the Garmin calendar (task "push week SXX, athlete agreed"). Give every session
+   a name unique within the week: the watch copies only one of two same-named workouts, so when
+   two sessions share a type add the duration or distance (`S17 Easy Run 35'`,
+   `S17 Easy Run 40' + Strides`). Easy runs go without pace alerts, the pace band and the HR
+   ceiling in the notes (athlete's choice, 2026-12-12).
 8. **Focus for next week**: one or two things, not a list.
 
 ## Write it down
