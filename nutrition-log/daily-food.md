@@ -2,11 +2,41 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
-## 2026-12-12 — in corso, ~910 kcal fino a pranzo (target 1.970) | P 29 g, C 113 g, G 38 g | nessuno score (giorno aperto) | sesto giorno del deficit; S15 Easy Run (Optional) alle 11:15
+## 2026-12-16 — 2.415 kcal (target 1.970) | P 80 g, C 257 g, G 106 g | score 69/100 | mercoledì in ufficio con festa di un collega; nessun allenamento sincronizzato (dati Garmin fino al 15/12)
+
+- Colazione: solo caffè, senza zucchero (assunto) — trascurabile (il toast con miele registrato prima non c'è stato, corretto il 17/12)
+- Metà mattina (festa in ufficio): 4 pezzi di formaggio, morbido e stagionato (~20 g l'uno, ~80 g, assunti) + 2 fette di pane (~60 g, assunte) + vino, 2 volte "due dita" (~120 ml in tutto, ~12% assunto) + 1 fetta di torta (~100 g, torta da festa con crema assunta) + 5-6 fettine di salamino (~5 g l'una, ~28 g) — ~1.025 kcal (P 37 g, C 81 g, G 51 g; vino ~95 kcal, ~12 g di alcol)
+- Pranzo: pizza margherita (porzione non riferita: ~200 g assunti, range da un trancio di mensa ~150 g a una pizza intera ~350 g) + carote (~100 g, ~5 g d'olio assunti) + 1 Fanta (lattina 330 ml assunta) — ~730 kcal (P 23 g, C 104 g, G 23 g)
+- Cena: 1 pezzo e mezzo di pizza bianca (~100 g a pezzo, ~150 g, assunti) + 6 fette tonde di pancetta arrotolata (~9 g l'una, ~55 g, assunte) — ~660 kcal (P 20 g, C 72 g, G 32 g)
+- Note: range del giorno ~2.000-3.000 kcal (misura della pizza a pranzo, formaggi e torta della festa); colazione solo caffè (quarta volta a dicembre: 4/12, 5/12, 10/12, 16/12); la festa a metà mattina è stata un pasto intero (~1.025 kcal) e poi è arrivato anche il pranzo pieno; verdura solo le carote, nessuna frutta; alcol: vino ~120 ml (seconda bevanda alcolica della prova di diario); bibita zuccherata (Fanta); giornata molto salata (formaggi, salamino, pancetta, pizza bianca); idratazione non misurata. Subscore: proteine 68, carboidrati 95, grassi 17
+
+## 2026-12-15 — 1.445 kcal (target 1.970) | P 65 g, C 186 g, G 50 g | score 73/100 | martedì; S16 Easy Run 30' alle 8:06; riferito il 17/12 (ricostruito a memoria)
+
+- Colazione (dopo la corsa): toast di pan bauletto (2 fette, 50 g, assunte) con miele (~20 g, assunto) + 1 banana (~120 g) — ~300 kcal (P 6 g, C 68 g, G 2 g)
+- Pranzo: pasta al pomodoro (~100 g di pasta secca, ~100 g di passata, ~10 g d'olio, assunti; formaggio non riferito, considerato assente) — ~465 kcal (P 14 g, C 76 g, G 12 g)
+- Cena: prosciutto (crudo assunto, ~60 g) + 1 mozzarella (~125 g, assunta come il 7/12) + pane (2-3 fette, ~75 g, assunte come il 9/12) — ~675 kcal (P 45 g, C 42 g, G 36 g)
+- Note: riferito due giorni dopo ("ieri" nel messaggio, letto come 15/12: la corsa è del 15 e il 16/12 era già registrato); range del giorno ~1.300-1.750 kcal (pasta, olio, mozzarella, pane); spuntini e caffè non riferiti (considerati assenti); frutta (banana), nessuna verdura; nessun alcol riferito; idratazione non misurata; Garmin S16 Easy Run 308 kcal (contesto, non sommate al target). Subscore: proteine 56, carboidrati 76, grassi 86
+
+## 2026-12-14 — 1.285 kcal (target 1.970) | P 96 g, C 115 g, G 49 g | score 68/100 | lunedì; riposo; riferito il 17/12 (ricostruito a memoria)
+
+- Colazione: toast di pan bauletto (2 fette, 50 g, assunte) con miele (~20 g, assunto) — ~195 kcal (P 5 g, C 41 g, G 2 g)
+- Pranzo: 1 fettina di manzo (~120 g cruda, ~5 g d'olio, assunti) + insalatona con tonno (1 scatoletta all'olio da 80 g sgocciolata), rucola (~50 g) e carote (~100 g), ~10 g d'olio (assunti) + 1 banana (~120 g) — ~600 kcal (P 48 g, C 37 g, G 29 g)
+- Cena: pollo (~150 g di petto crudo, ~5 g d'olio, assunti) + scarola in padella (~200 g, ~10 g d'olio, assunti) + un paio di fette di pane (~60 g) — ~485 kcal (P 43 g, C 37 g, G 18 g)
+- Note: riferito tre giorni dopo; range del giorno ~1.150-1.550 kcal (olio, pollo, pane); spuntini non riferiti (considerati assenti); verdura a pranzo (rucola, carote) e a cena (scarola), frutta (banana); nessun alcol riferito; idratazione non misurata; nessun allenamento Garmin. Subscore: proteine 82, carboidrati 47, grassi 84
+
+## 2026-12-13 — 1.510 kcal (target 1.970) | P 64 g, C 163 g, G 67 g | score 73/100 | domenica; riposo; riferito il 17/12 (ricostruito a memoria)
+
+- Colazione: toast di pan bauletto (2 fette, 50 g, assunte) con miele (~20 g, assunto) — ~195 kcal (P 5 g, C 41 g, G 2 g)
+- Pranzo: pasta con zucchine, speck e robiola (~100 g di pasta secca, ~150 g di zucchine, ~30 g di speck, ~50 g di robiola, ~10 g d'olio, assunti) — ~690 kcal (P 28 g, C 75 g, G 30 g)
+- Pomeriggio: formaggio (~50 g, stagionato o semistagionato assunto) + un po' di pane (~30 g) — ~270 kcal (P 15 g, C 16 g, G 16 g)
+- Sera (cena leggera della domenica): 3 taralli (riferiti 2-4, ~25 g) + formaggio piccante (~40 g, assunto) + un po' di pane (~30 g) — ~355 kcal (P 16 g, C 31 g, G 19 g)
+- Note: riferito quattro giorni dopo; range del giorno ~1.300-1.850 kcal (porzione della pasta della domenica, quantità dei formaggi); formaggio tre volte nella giornata (robiola, pomeriggio, sera); verdura solo le zucchine della pasta, nessuna frutta; nessun alcol riferito; idratazione non misurata; nessun allenamento Garmin. Subscore: proteine 55, carboidrati 67, grassi 84
+
+## 2026-12-12 — non completo, ~910 kcal fino a pranzo (target 1.970) | P 29 g, C 113 g, G 38 g | nessuno score (cena non ricordata, escluso dalle medie) | sesto giorno del deficit; S15 Easy Run (Optional) alle 11:15
 
 - Colazione (prima della corsa): caffè (senza zucchero, assunto) + 2 merendine Balconi a rotolo ("tronco roll", pan di spagna arrotolato con crema; ~37 g l'una assunti, range 35-40 g) — ~320 kcal (P 4 g, C 39 g, G 17 g)
 - Pranzo: pasta al salmone con panna (porzione non riferita, porzione di casa assunta: ~100 g di pasta secca, ~50 g di salmone affumicato, ~50 ml di panna da cucina, ~5 g di olio o burro per il sugo) — ~590 kcal (P 25 g, C 74 g, G 21 g)
-- Note: colazione di soli dolci prima della corsa (pochi carboidrati utili, grassi della crema, quasi niente proteine); pranzo range ~520-750 kcal (porzione, panna fresca invece che da cucina, condimento); nessuna frutta né verdura finora; giorno aperto, cena da aggiungere; Garmin S15 Easy Run (Optional) 283 kcal (contesto, non sommate al target)
+- Note: colazione di soli dolci prima della corsa (pochi carboidrati utili, grassi della crema, quasi niente proteine); pranzo range ~520-750 kcal (porzione, panna fresca invece che da cucina, condimento); nessuna frutta né verdura fino a pranzo; cena non ricordata (riferito il 17/12): giorno chiuso come non completo, escluso dalle medie; Garmin S15 Easy Run (Optional) 283 kcal (contesto, non sommate al target)
 
 ## 2026-12-11 — 2.770 kcal (target 1.970) | P 123 g, C 284 g, G 108 g | score 62/100 | quinto giorno del deficit; riposo (transizione); cena fuori
 

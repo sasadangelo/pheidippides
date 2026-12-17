@@ -3,6 +3,16 @@
 Una voce per aggiornamento (`## YYYY-MM-DD`), la più recente in alto. Il primo paragrafo è quello
 visibile nella pagina, il resto va in "Tutto il commento". Stesse parole e stessi numeri della chat.
 
+## 2026-12-17
+
+Recuperati 13-15/12: tre giorni sotto target (1.510, 1.285 e 1.445 kcal), con i grassi finalmente in target il 14 e il 15/12. Ma ricostruiti a memoria fanno 1.413 kcal di media contro le 2.070 dei giorni scritti in giornata: la differenza è probabilmente quello che la memoria perde (olio, spuntini, assaggi), quindi per i target del 20/12 contano i giorni scritti la sera stessa. Il punto fisso restano le proteine: buone solo quando c'è una vera fonte proteica (96 g il 14/12 con manzo, tonno e pollo), basse quando il pasto è pasta e formaggio.
+
+### Da tenere d'occhio
+- Formaggio quasi ogni giorno: tre volte il 13/12 (robiola, pomeriggio, sera), mozzarella il 15/12, formaggi alla festa del 16/12. Un formaggio al giorno; le altre volte carne, pesce, uova, legumi o bresaola.
+- 16/12 abbondante (~2.415 kcal, score 69): la festa a metà mattina (~1.025 kcal) ha fatto da pasto e poi è arrivato anche il pranzo pieno. Non si compensa: si torna alla giornata normale. Porzione della pizza del pranzo ancora da chiarire.
+- Colazione: toast con miele tre giorni su tre (13-15/12), ~5 g di proteine; solo caffè il 16/12 (quarta volta a dicembre).
+- Prova di diario: 9 giorni del deficit completi (media 1.851 kcal); 12/12 chiuso come non completo (cena non ricordata), fuori dalle medie. Per il 20/12 servono 17-19/12 scritti in giornata e le pesate a digiuno di oggi e di sabato.
+
 ## 2026-12-12
 
 Cinque giorni completi su cinque e, con la cena fuori dell'11/12, la media della settimana sale a 2.000 kcal su 1.970: proprio l'introito che il calo di peso faceva pensare, quindi la sottostima di prima è quasi confermata. Una cena fuori con la famiglia va bene così e non si compensa nei giorni dopo. Il punto da sistemare restano i grassi (86 g su 58 di media); i target si decidono sempre il 20/12.
