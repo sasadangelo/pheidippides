@@ -3,6 +3,14 @@
 Una voce per aggiornamento (`## YYYY-MM-DD`), la più recente in alto. Il primo paragrafo è quello
 visibile nella pagina, il resto va in "Tutto il commento". Stesse parole e stessi numeri della chat.
 
+## 2026-12-17
+
+Nessun dolore aperto: il tendine d'Achille destro si chiude oggi, a 0 dall'8/12 con dieci mattine pulite di fila. Si chiude con le parole dell'atleta, nessun dolore di alcun tipo da tempo; i calf raise del 13 e del 16/12 non risultano nei log, quindi la prova di carico sul tendine non è verificata.
+
+### Da tenere d'occhio
+- **Tendine d'Achille destro**: chiuso. Il controllo vero è lunedì 21, ai primi passi, dopo gli allunghi di domenica 20: rigidità, scale, prova della pinza. Se torna, si riapre.
+- **Anca destra e fascia plantare sinistra**: chiuse dal 12/12; stesso controllo il giorno dopo gli allunghi.
+
 ## 2026-12-12
 
 Una notte corta, non un calo del recupero: 5h27 (score 66, REM 39') dopo notti di 6h52-7h58 dal 7 all'11/12, FC a riposo 59, al bordo alto della fascia (54-59), HRV 50, dentro (43-52). Una cena tardi, abbondante, salata e fritta con una birra è una causa plausibile della notte e dei battiti più alti nella corsa di oggi, insieme ai 13°C e al secondo km più veloce. Serata in famiglia: ogni tanto va benissimo. Sul fronte dolori è tutto pulito: anca destra e fascia plantare chiuse, tendine d'Achille a 0 da cinque mattine.

@@ -39,8 +39,11 @@ PAGES = [
     (SCRIPTS / "health_template.html", ROOT / "docs" / "salute.html"),
     (SCRIPTS / "nutrition_template.html", ROOT / "docs" / "nutrizione.html"),
 ]
-# Weigh-ins before this day were often taken after a run, not fasting (nutrition-summary.md).
-FASTING_WEIGH_INS_FROM = "2026-12-07"
+# Every weigh-in is fasting (before breakfast); up to this day they were often taken after the
+# morning run, slightly lower (athlete-profile.md, nutrition-summary.md).
+POST_RUN_WEIGH_INS_UNTIL = "2026-11-27"
+# Start of the complete meal diary and of the calorie target (eating control started in August 2026).
+DIARY_TRIAL_FROM = "2026-12-07"
 
 
 # ---------- markdown helpers ----------
@@ -174,7 +177,7 @@ def nutrition_data() -> dict[str, Any]:
             "garmin": r[7], "score": num(r[8]) if not partial else None, "state": r[9], "partial": partial,
         })
     weights = [
-        {"d": r[0], "kg": num(r[1]), "fasting": r[0] >= FASTING_WEIGH_INS_FROM}
+        {"d": r[0], "kg": num(r[1]), "afterRun": r[0] <= POST_RUN_WEIGH_INS_UNTIL}
         for r in table_rows(section(HEALTH.read_text(encoding="utf-8"), "Weight"))
         if num(r[1]) is not None
     ]
@@ -185,7 +188,7 @@ def nutrition_data() -> dict[str, Any]:
         "weights": weights,
         "waist": waist,
         "profile": json.loads(PROFILE.read_text(encoding="utf-8")),
-        "trialStart": FASTING_WEIGH_INS_FROM,
+        "trialStart": DIARY_TRIAL_FROM,
         "trial": md_html(trial),
         "habits": md_html(section(summary, "Abitudini")),
     }

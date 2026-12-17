@@ -37,7 +37,7 @@
 **Heart Rate**: 149 bpm (max: 159)
 **Power**: 249 W (NP: 251 W, 88% of threshold 285 W, P2 Easy) · 3.21 W/kg
 **Meteo**: 4°C (percepiti 2°C), rugiada 4°C, umidità 100% (stazione Roma Fiumicino, aria all'ombra)
-**Note**: Buon allenamento. Battiti un po' altini. Da questa corsa la fcmax è 185 come su Philippides. Quindi VO2max2 è scesa verso i 42 con Garmin. Anche il temp in zona 3. Comunque oggi battiti un po' alti.
+**Note**: Buon allenamento. Battiti un po' altini. Da questa corsa la fcmax è 185 come su Philippides. Quindi VO2max2 è scesa verso i 42 con Garmin. Anche il temp in zona 3. Comunque oggi battiti un po' alti. Come al solito mobilità prima e stretching alla fine. Ho fatto 5 allunghi sul finale per iniziare a sciogliere un po' le gambe.
 
 #### Lap Details
 
@@ -66,13 +66,13 @@
 
 - **Metodo**: Karvonen
 - **FC max**: 185 bpm
-- **FC riposo media**: 55.4 bpm
-- **Riserva cardiaca**: 129.6 bpm
+- **FC riposo media**: 56.7 bpm
+- **Riserva cardiaca**: 128.3 bpm
 
 | Zona | % HRR | FC |
 | --- | ---: | ---: |
-| Zone 1 | 50-60% | 120-133 bpm |
-| Zone 2 | 60-75% | 133-153 bpm |
+| Zone 1 | 50-60% | 121-134 bpm |
+| Zone 2 | 60-75% | 134-153 bpm |
 | Zone 3 | 75-85% | 153-166 bpm |
 | Zone 4 | 85-93% | 166-176 bpm |
 | Zone 5 | 93-100% | 176-185 bpm |

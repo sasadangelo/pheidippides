@@ -1,5 +1,5 @@
 # Profilo atleta
-aggiornato: 2026-12-07 · creato con l'onboarding (`.claude/skills/running-coach/references/onboarding.md`)
+aggiornato: 2026-12-17 · creato con l'onboarding (`.claude/skills/running-coach/references/onboarding.md`)
 
 ## Dati personali
 - Nome: Salvatore D'Angelo
@@ -9,7 +9,8 @@ aggiornato: 2026-12-07 · creato con l'onboarding (`.claude/skills/running-coach
 ## Misure corporee
 - Peso 76.2 kg (2026-12-07) · Vita 92 cm (2026-12-07; il 91 del 26/11 probabile errore di misura) · Peso obiettivo 73 kg
 - Da settembre: 79.2 → 76.2 kg, vita 94 → 92 cm
-- Peso inserito a mano su Garmin, 1-2 volte a settimana, al mattino appena alzato, dopo il bagno e prima di colazione. Le pesate fino al 2026-11-27 erano dopo la corsa (più basse di 0.5-1.5 kg)
+- Peso inserito a mano su Garmin, 1-2 volte a settimana, **sempre a digiuno** al mattino (dato fisso, non va chiesto): dal 2026-11-28 appena alzato, dopo il bagno e prima di colazione; fino al 2026-11-27 spesso dopo la corsa del mattino, sempre prima di colazione (più basse di 0.5-1.5 kg)
+- Alimentazione: controllo dell'alimentazione da agosto 2026 (il calo di peso da settembre ne è il risultato); diario completo dei pasti e target calorico (1.970 kcal) dal 2026-12-07, dopo qualche giorno di diario a settembre
 - Vita 1 volta al mese · Storico: Garmin (peso), nutrition-log/measurements.md (vita)
 
 ## Dispositivi e piattaforme

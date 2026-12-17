@@ -13,6 +13,10 @@ Recuperati 13-15/12: tre giorni sotto target (1.510, 1.285 e 1.445 kcal), con i 
 - Colazione: toast con miele tre giorni su tre (13-15/12), ~5 g di proteine; solo caffè il 16/12 (quarta volta a dicembre).
 - Prova di diario: 9 giorni del deficit completi (media 1.851 kcal); 12/12 chiuso come non completo (cena non ricordata), fuori dalle medie. Per il 20/12 servono 17-19/12 scritti in giornata e le pesate a digiuno di oggi e di sabato.
 
+### Correzione (17/12)
+- Il controllo dell'alimentazione va avanti da agosto: a dicembre sono iniziati il diario completo e il target calorico (7/12), non la dieta. Il calo da settembre (79.8 → ~76.5 kg, ~0.2-0.25 kg a settimana) è già il suo risultato.
+- Le pesate sono sempre a digiuno. Quelle fino al 27/11, spesso dopo la corsa del mattino, erano un po' più basse: il calo reale da settembre è probabilmente un po' più grande di quello del grafico, e le pesate di dicembre appena alzato (76.2-76.8) probabilmente non sono uno stallo rispetto ai 76.5 del 27/11 dopo la corsa.
+
 ## 2026-12-12
 
 Cinque giorni completi su cinque e, con la cena fuori dell'11/12, la media della settimana sale a 2.000 kcal su 1.970: proprio l'introito che il calo di peso faceva pensare, quindi la sottostima di prima è quasi confermata. Una cena fuori con la famiglia va bene così e non si compensa nei giorni dopo. Il punto da sistemare restano i grassi (86 g su 58 di media); i target si decidono sempre il 20/12.

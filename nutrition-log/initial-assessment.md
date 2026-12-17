@@ -1,7 +1,8 @@
 # Assessment nutrizionale iniziale
 
 Data: 2026-12-02
-Inizio deficit: 2026-12-07 (dopo la 10K del 6/12), fine prevista intorno al 2027-03-28
+Controllo dell'alimentazione: da agosto 2026 (calo di peso da settembre)
+Target calorico e diario completo: dal 2026-12-07 (dopo la 10K del 6/12), fine prevista intorno al 2027-03-28
 
 ## Profilo
 

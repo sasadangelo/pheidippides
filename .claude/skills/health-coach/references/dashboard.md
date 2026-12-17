@@ -32,4 +32,7 @@ Weight lives in Nutrizione: it is the outcome of the nutrition plan, not a recov
   site is the text of "Where" before the first parenthesis: keep it identical across checks.
 - Nutrition summary: a day in progress has "In corso" in its state (or "fino al ..." in its
   calories) and is left out of averages and charts.
-- Weigh-ins before 2026-12-07 are drawn as not fasting (`FASTING_WEIGH_INS_FROM` in the script).
+- Every weigh-in is fasting (the athlete always weighs before breakfast). Those up to 2026-11-27 are drawn hollow
+  because they were often taken after the morning run, slightly lower (`POST_RUN_WEIGH_INS_UNTIL` in the script).
+- Eating control started in August 2026; 2026-12-07 is the start of the complete diary and the calorie target
+  (`calorie_target_start_date`, `diary_start_date` in `nutrition-profile.json`), not the start of the diet.

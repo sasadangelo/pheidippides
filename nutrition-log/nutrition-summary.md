@@ -70,6 +70,8 @@ Concordata il 2026-12-06 con l'atleta. Il diario registra in media ~1.450-1.500 
 
 ## Abitudini
 
+- **Controllo dell'alimentazione da agosto 2026** (riferito il 2026-12-17): a dicembre non è iniziata la dieta, è iniziato il diario completo con il target calorico (dal 2026-12-07). Il calo di peso da settembre è già il risultato di questo controllo.
+- **Pesate sempre a digiuno** (riferito il 2026-12-17): al mattino prima di colazione, sempre; non va chiesto. Fino al 2026-11-27 spesso dopo la corsa del mattino (un po' più basse), dal 2026-11-28 appena alzato dopo il bagno.
 - **Domeniche e festivi** (riferito il 2026-12-08): pranzo abbondante in famiglia, poi niente cena o una cena molto leggera. Va bene così, non è una restrizione: i consigli sulla cena si adattano a questa abitudine. Se c'è fame la sera: qualcosa di piccolo e proteico (yogurt greco, latte, un po' di bresaola, ~100-200 kcal). Nelle domeniche con lungo e forza, il recupero passa dalla colazione dopo la corsa e dal pranzo (proteine + carboidrati). Nel diario si scrive "cena: niente", così il giorno resta completo.
 - **Olio in cucina** (riferito il 2026-12-08): non usa il cucchiaio, versa l'olio EVO con una bottiglia con beccuccio facendo 2-3 giri nella padella (stima ~15-30 g a pentola, 20 g usati per la pasta e piselli del 7/12). Taratura del "giro" proposta (padella sulla bilancia, tara, un giro, leggere i grammi): da fare, poi il diario userà i giri.
 
