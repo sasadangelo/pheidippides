@@ -9,7 +9,7 @@ Non si fa sempre la stessa settimana. L'allenamento si organizza in **cicli anni
 ```
  PLURIENNALE   ├──────────────────────── anni: obiettivi a lungo termine ───────────────────────┤
  ANNO          ├──── macrociclo 1 ────┤ T ├──── macrociclo 2 ────┤ T ├── ...
- MACROCICLO    ├─ meso 1 ─┤─ meso 2 ─┤─ meso 3 ─┤ taper │GARA│ transizione
+ MACROCICLO    ├─ mese 1 ─┤─ mese 2 ─┤─ meso 3 ─┤ taper │GARA│ transizione
  MESOCICLO     │ carico │ carico │ carico │ scarico │
  MICROCICLO    │ L  M  M  G  V  S  D │   (la settimana)
  SEDUTA        riscaldamento · parte centrale · defaticamento
