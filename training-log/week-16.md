@@ -85,6 +85,12 @@
 
 ## Coach Review
 
+### Week review · S15
+- Transizione dopo la Best Woman come previsto: 2 corse facili su 2 (la domenicale facoltativa anticipata a sabato), 7.66 km nel piano di ~4-8, TSS 64, RPE medio 1.0, più la forza parte alta e core venerdì 11.
+- Martedì 8 una vera corsa di recupero (8:00/km, FC 138); sabato 12 la FC è salita a 152-154 dal secondo km, con notte corta, 12°C in più e un km a 7:21: rumore di una giornata, non un segnale.
+- Dolori: DOMS del giorno 2 e indolenzimento dell'Achille dx il 7/12, poi a posto; anca e fascia plantare chiuse il 12/12. Unica cosa da correggere: il passo che scivola verso il veloce nel facile, sopra 150 si rallenta.
+- Next: S16 come da piano, tre facili (mar, ven, dom) con la FC come guida e la forza 2 volte (chiusa a posteriori il 18/12).
+
 ### 2026-12-12 · S15 Easy Run (Optional)
 - **Planned:** corsa facile 30' facoltativa (domenica 13, anticipata a sabato), FC ≤150
 - **Done:** 3.91 km in 29:50, 7:41/km, FC media 148 (max 160); per km 137 → 149 (7:21) → 152 → 154: ultimi 2 km sopra il tetto di 150. NP 244 W contro 232 di martedì: corsa un po' più spinta

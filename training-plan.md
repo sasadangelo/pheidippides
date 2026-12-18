@@ -100,7 +100,7 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 ## Settimana per settimana
 
-### Settimana 15 (7-13 dicembre) · Fase A
+### ✅ Settimana 15 (7-13 dicembre) · Fase A
 **Volume totale**: ~4-8 km, più camminate
 
 - **Lunedì 7**: riposo. Primi passi del mattino: com'è la fascia sotto l'arco? Prova del pollice sulle ossa del mesopiede (dolore puntuale, gonfiore o zoppia → niente corsa e visita)
@@ -108,6 +108,8 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 - **Mercoledì 9 o giovedì 10 — Forza** (strength coach): parte alta e core; niente calf raise pesanti, avampiede e salti finché i primi passi non sono puliti
 - **Domenica 13 — Corsa facile (facoltativa)**: 30' @ 7:35-8:13/km, FC ≤150 — ~3.8km, 30min *(decide l'atleta)*
 - Il resto della settimana: camminate
+
+**Esito:** 7.66 km (nel piano di ~4-8), TSS 64, RPE medio 1.0, 2 corse facili su 2 più la forza (parte alta e core, ven 11). Martedì 8 corsa di recupero a 8:00/km con FC 138, sempre sotto il tetto; sabato 12 (facoltativa anticipata) 7:41/km con FC 148 e ultimi 2 km a 152-154, dopo una notte corta e con 13°C alle 11:15. Achille dx indolenzito il 7/12, poi a posto; anca e fascia plantare chiuse il 12/12.
 
 ### Settimana 16 (14-20 dicembre) · Fase A
 **Volume totale**: ~14 km
