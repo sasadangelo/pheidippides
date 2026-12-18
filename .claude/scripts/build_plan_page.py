@@ -591,10 +591,9 @@ def build() -> str:
     chips = "".join(
         f'<a href="#s{w.number}" class="{"done" if w.done else "now" if w.number == current else ""}">S{w.number}</a>' for w in weeks
     ) + ('<a href="#s0">S0</a>' if PERIOD.pre_week else "")
-    # Weeks up to the current one, newest first; then the weeks still to come, in order.
-    upto = [w for w in weeks if current is None or w.number <= current]
-    ordered = sorted(upto, key=lambda w: w.number, reverse=True) + sorted(
-        (w for w in weeks if current is not None and w.number > current), key=lambda w: w.number)
+    # Open period: every week in calendar order (S15, S16, S17...), so closing a week never
+    # reshuffles the page. Closed period: newest first, as an archive.
+    ordered = sorted(weeks, key=lambda w: w.number, reverse=current is None)
     body = "\n".join(render_week(w, phases.get(w.number, ""), w.number == current) for w in ordered)
     if PERIOD.pre_week:
         body += "\n" + render_week(pre, "", False)
