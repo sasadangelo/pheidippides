@@ -11,7 +11,7 @@ Fasce TSB (convenzione TrainingPeaks/Coggan): >+25 molto fresco, +5/+25 fresco, 
 Fasce ACWR (Gabbett): <0.8 sotto-allenato, 0.8-1.3 basso rischio, 1.3-1.5 attenzione, >1.5 rischio infortunio elevato.
 Il rischio si valuta solo dopo 42 giorni di storico, quando il CTL si e assestato: prima l'ACWR e gonfiato da un CTL artificialmente basso. Con 3 sedute a settimana l'ACWR sale nei giorni di seduta e scende nei giorni di riposo: conta la tendenza, non il singolo picco.
 
-**Stato attuale (2026-12-17)**: CTL 18.3 | ATL 12.7 | TSB +3.9 (zona grigia (ne fresco ne in costruzione produttiva)) | ACWR 0.70 (sotto-allenato)
+**Stato attuale (2026-12-18)**: CTL 18.8 | ATL 16.5 | TSB +5.5 (fresco, pronto per gareggiare) | ACWR 0.88 (fascia a basso rischio)
 
 | Data | TSS | CTL | ATL | TSB | ACWR | Rischio |
 | ---------- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -130,3 +130,4 @@ Il rischio si valuta solo dopo 42 giorni di storico, quando il CTL si e assestat
 | 2026-12-15 | 37 | 19.2 | 17.4 | +4.7 | 0.90 | fascia a basso rischio |
 | 2026-12-16 | 0 | 18.7 | 14.9 | +1.8 | 0.79 | sotto-allenato |
 | 2026-12-17 | 0 | 18.3 | 12.7 | +3.9 | 0.70 | sotto-allenato |
+| 2026-12-18 | 39 | 18.8 | 16.5 | +5.5 | 0.88 | fascia a basso rischio |

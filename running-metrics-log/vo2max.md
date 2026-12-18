@@ -1,6 +1,6 @@
 # VO2max Log
 
-**Stima attuale: 40.7 ml/kg/min** (al 2026-12-15; controllo: mediana delle singole corse degli ultimi 28 giorni 40.8).
+**Stima attuale: 40.3 ml/kg/min** (al 2026-12-18; controllo: mediana delle singole corse degli ultimi 28 giorni 40.4).
 
 Stima dalla relazione FC-passo: `VO2 = 0.2 x velocita (m/min) + 3.5` (ACSM, corsa in piano, velocita corretta per la pendenza), `%FCR = (FC - FC riposo) / (185 - FC riposo)`, `VO2max = 3.5 + (VO2 - 3.5) / %FCR` (Swain).
 
@@ -38,3 +38,4 @@ Stima dalla relazione FC-passo: `VO2 = 0.2 x velocita (m/min) + 3.5` (ACSM, cors
 | 2026-12-08 | S15 Easy Run            | 19             | 7:55/km           | 142 bpm  | 55.5      | 41.0           | 42.8          |
 | 2026-12-12 | S15 Easy Run (Optional) | 16             | 7:38/km           | 152 bpm  | 56.4      | 40.8           | 42.7          |
 | 2026-12-15 | S16 Easy Run            | 19             | 7:12/km           | 154 bpm  | 55.4      | 40.7           | 42.4          |
+| 2026-12-18 | S16 Easy Run 35'        | 25             | 7:41/km           | 152 bpm  | 56.7      | 40.3           | 42.2          |

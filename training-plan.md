@@ -114,7 +114,7 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 - **Martedì — Corsa facile**: 30' @ 7:35-8:13/km, FC ≤150 — ~3.8km, 30min
 - **Venerdì — Corsa facile**: 35' @ 7:35-8:13/km, FC ≤150 — ~4.5km, 35min
-- **Domenica — Corsa facile**: 40' @ 7:35-8:13/km, FC ≤150, + 5 allunghi rilassati da ~80 m — ~5.9km, 45min *(allunghi solo se la fascia è tranquilla al mattino)*
+- **Domenica — Corsa facile**: 40' @ 7:35-8:13/km, FC ≤150 — ~5.3km, 40min *(18/12: allunghi tolti dall'allenamento sull'orologio, l'atleta li fa a sensazione a fine corsa, solo se fascia e Achille sono tranquilli; lunedì c'è il Tempo, quindi pochi e rilassati)*
 - **Forza**: 2 sedute (strength coach), lontane dalla domenica
 
 ### Settimana 17 (21-27 dicembre) · Fase B
