@@ -4,13 +4,13 @@ Valore del mese e, tra parentesi, indice con **100 = primo mese con dati** (per 
 
 | Qualita              | Metrica | Settembre 2026 | Ottobre 2026  | Novembre 2026 | Dicembre 2026 (in corso) |
 | -------------------- | ------- | -------------- | ------------- | ------------- | ------------------------ |
-| Resistenza aerobica  | ES      | 7.0 (100)      | 10.0 (143)    | 13.6 (194)    | n/d                      |
+| Resistenza aerobica  | ES      | 7.0 (100)      | 10.0 (143)    | 13.6 (194)    | 8.4 (120)                |
 | Capacita aerobica    | CS      | n/d            | n/d           | 29.7 (100)    | 96.9 (326)               |
 | Potenza aerobica     | Soglia  | 6:22/km (100)  | 6:16/km (102) | 6:19/km (101) | 6:13/km (103)            |
-| VO2max               | VO2max  | 40.1 (100)     | 40.8 (102)    | 41.1 (102)    | 40.3 (100)               |
-| Economia (cuore)     | EF      | 0.915 (100)    | 0.912 (100)   | 0.923 (101)   | n/d                      |
-| Economia (meccanica) | M       | 0.918 (100)    | 0.924 (101)   | 0.928 (101)   | n/d                      |
-| Economia (totale)    | RES     | 84.0 (100)     | 85.2 (101)    | 85.6 (102)    | n/d                      |
+| VO2max               | VO2max  | 40.1 (100)     | 40.8 (102)    | 41.1 (102)    | 40.2 (100)               |
+| Economia (cuore)     | EF      | 0.915 (100)    | 0.912 (100)   | 0.923 (101)   | 0.922 (101)              |
+| Economia (meccanica) | M       | 0.918 (100)    | 0.924 (101)   | 0.928 (101)   | 0.921 (100)              |
+| Economia (totale)    | RES     | 84.0 (100)     | 85.2 (101)    | 85.6 (102)    | 85.0 (101)               |
 | Forza                | FS      | n/d            | 58 (100)      | 83 (143)      | n/d                      |
 | Mobilita e controllo | MCS     | n/d            | 76 (100)      | 85 (112)      | n/d                      |
 

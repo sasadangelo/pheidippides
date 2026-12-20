@@ -78,6 +78,7 @@ aggiornato: 2026-12-17 · creato con l'onboarding (`.claude/skills/running-coach
 - Spunti: facili con "passi corti, rilassato, non pensare a correre"; con la pioggia vestirsi come se ci fossero 10 °C in più
 
 ## Registro decisioni (ultime ~8)
+- 2026-12-20: S17, Tempo 3000 m spostato da lun 21 a mar 22 (un giorno di riposo dopo la corsa della domenica); mer 23 facile il giorno dopo. Niente ripetute in S17: una sola qualità per Natale, va al Tempo (chiave per Fregene, ponte verso i 3500 m del 31/12); tornano mar 29
 - 2026-12-12: zone FC su Garmin come nel repository: FC di riserva (Karvonen), FC max 185, FC a riposo ~56, soglie personali 50/60/75/85/93 (ricavate da Pizzolato); sulla FCR coincidono con Daniels (E ≤151 ≈ facile ≤150, 85% = 166 ≈ soglia misurata 165). Sopra 150-153 la corsa non è più facile
 - 2026-12-08: Capacity Score rivisto ([coaching-log/week-16](coaching-log/week-16-coaching-notes.md)): misura per quanto si tiene la propria soglia, non la prestazione; C penalizza solo il passo più lento della fascia; ogni seduta con la fascia in vigore quel giorno; livelli solo di durata ("45-60' in soglia")
 - 2026-12-07: lunghi del P2 rivisti: fino a 10 km non sono una ★ (Best Woman); oltre i 10 passi di 500 m (tempo in piedi, fascia plantare). S19 9, S20 10, S21 8, S22 10.5 ★, S23 10.5, S26 11 ★, S27 10; picchi ~25 km
@@ -85,4 +86,3 @@ aggiornato: 2026-12-17 · creato con l'onboarding (`.claude/skills/running-coach
 - 2026-12-06: ritmi P2 da VDOT 31 e soglia 6:13 (Best Woman): Tempo continuo 6:05-6:25, cruise 5:55-6:15, I invariato 5:35-5:55, R allineate a Daniels con una fascia unica 5:20-5:40 per 200 e 400 (prima i 200 a 5:10-5:30), facile e lungo invariati, FC di soglia 165
 - 2026-12-06: dopo la Best Woman (VDOT 30.9): CorriFregene 14/2 gara obiettivo (il più vicino possibile a 1h; bersaglio dai cruise intervals di fine gennaio, nessun test a parte); Acea 5K sotto 30' con margine; Corsa di Miguel saltata (in gara si fa trascinare)
 - 2026-12-02: limiti di seduta alla Daniels in training-rules: minimo 30' per ogni corsa; M max 110' o 29 km; Tempo continuo ~20' (+ qualche minuto per chiudere i km), oltre si va a Cruise Intervals; recuperi: Interval corsetta pari alla ripetuta o poco meno, Repetition corsetta sulla stessa distanza; le % sul volume settimanale valgono per chi corre 5-7 volte
-- 2026-12-02: soglia come intervallo 6:15-6:22/km, centro 6:18 (Roma 5K), fino alla 10K; fascia Tempo invariata 6:10-6:30

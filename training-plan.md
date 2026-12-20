@@ -9,7 +9,7 @@
   - Obiettivo: **sotto 30' con margine** (la Best Woman vale già un 5K in ~29:50; ci si arriva preparati per ~29:15-29:30). Conta il tempo ai 5.00 km del Garmin (nel 2026 il percorso misurava 4.87 km)
 - **La distanza principale resta la 10K**: ci si allena per quella, con **una sola settimana specifica per la 5K** (S27)
 - **Corsa di Miguel (17/1): saltata**. In gara l'atleta si fa trascinare e diventerebbe una gara vera, a 4 settimane da Fregene; al suo posto il lungo del piano
-- **Giorni**: martedì Ripetute, venerdì Tempo, domenica Lungo; 3 corse a settimana, tutte di qualità. Eccezioni a Natale (S17: lun 21, mer 23, dom 27 sera, al rientro da Umbertide) e Capodanno (S18: mar 29, gio 31, dom 3). Nelle settimane di gara lo shakeout è il giovedì
+- **Giorni**: martedì Ripetute, venerdì Tempo, domenica Lungo; 3 corse a settimana, tutte di qualità. Eccezioni a Natale (S17: mar 22, mer 23, dom 27 sera, al rientro da Umbertide; il Tempo spostato da lun 21 a mar 22 il 20/12) e Capodanno (S18: mar 29, gio 31, dom 3). Nelle settimane di gara lo shakeout è il giovedì
 - **Durata piano**: 14 settimane, S15-S28 (2 di transizione + 6 verso Fregene + 1 di recupero + 3 verso l'Acea). La numerazione continua quella del P1, così i nomi delle attività restano unici e `training-log/week-N.md` = S(N-1)
 - **Settimane di allenamento**: da lunedì a domenica
 - **Obiettivi oltre questo piano**: vedi [season-plan.md](season-plan.md) (P3: 10K sotto 1h a Tor Vergata, 2 maggio)
@@ -111,7 +111,7 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 
 **Esito:** 7.66 km (nel piano di ~4-8), TSS 64, RPE medio 1.0, 2 corse facili su 2 più la forza (parte alta e core, ven 11). Martedì 8 corsa di recupero a 8:00/km con FC 138, sempre sotto il tetto; sabato 12 (facoltativa anticipata) 7:41/km con FC 148 e ultimi 2 km a 152-154, dopo una notte corta e con 13°C alle 11:15. Achille dx indolenzito il 7/12, poi a posto; anca e fascia plantare chiuse il 12/12.
 
-### Settimana 16 (14-20 dicembre) · Fase A
+### ✅ Settimana 16 (14-20 dicembre) · Fase A
 **Volume totale**: ~14 km
 
 - **Martedì — Corsa facile**: 30' @ 7:35-8:13/km, FC ≤150 — ~3.8km, 30min
@@ -119,11 +119,13 @@ Volume: da ~14 km (transizione) a ~24 km nei picchi (S23, S26), sempre su 3 gior
 - **Domenica — Corsa facile**: 40' @ 7:35-8:13/km, FC ≤150 — ~5.3km, 40min *(18/12: allunghi tolti dall'allenamento sull'orologio, l'atleta li fa a sensazione a fine corsa, solo se fascia e Achille sono tranquilli; lunedì c'è il Tempo, quindi pochi e rilassati)*
 - **Forza**: 2 sedute (strength coach), lontane dalla domenica
 
+**Esito:** 14.81 km (106% del piano), TSS 129, RPE medio 2.3, 3 corse facili su 3, forza 0 su 2 (seduta A di ven 18 saltata per mancanza di tempo). Martedì 15 a 7:16/km con FC 149, passo scivolato verso il veloce; venerdì 18 a 7:39 con FC 145, consegna rispettata, 152-153 nel finale con 17°C e notti corte; domenica 20 45' a 7:25 con FC 147, decoupling 2.7%, sotto la pioggia con rugiada 15°C, in strada per le pozzanghere del parco. Recupero: notti corte fino al 17 (HRV 39), FC a riposo 60 il 19, poi due notti buone. Nessun dolore.
+
 ### Settimana 17 (21-27 dicembre) · Fase B
 **Volume totale**: ~17 km
 
-- **Lunedì 21 — Tempo**: 1km risc., 3000m continui @ 6:05-6:25/km, 1km def. — 5.00km, ~35min *(lo stesso blocco di S13, alla fascia nuova: si ripete, non cresce)*
-- **Mercoledì 23 — Corsa facile**: 35' @ 7:35-8:13/km, FC ≤150, + 5 allunghi — ~5.3km, 40min
+- **Martedì 22 — Tempo**: 1km risc., 3000m continui @ 6:05-6:25/km, 1km def. — 5.00km, ~35min *(lo stesso blocco di S13, alla fascia nuova: si ripete, non cresce. Spostato da lunedì 21 il 20/12, scelta dell'atleta: un giorno di riposo dopo la corsa di domenica. Sul lato lento della fascia, 6:15-6:25; se pesa a metà, 1' di corsetta e si chiude 2x1500)*
+- **Mercoledì 23 — Corsa facile**: 35' @ 7:35-8:13/km, FC ≤150, + 5 allunghi — ~5.3km, 40min *(il giorno dopo il Tempo: rigorosamente facile; allunghi fuori dall'orologio, a sensazione)*
 - **Domenica 27 sera — Lungo**: 7km continui @ 7:15-7:40/km, FC ~148-150 — 7.00km, ~52min *(al rientro da Umbertide: rigorosamente facile; con le gambe imballate dal viaggio si accorcia a 5-6 km. Se domenica non si è ancora a casa, si sposta a lunedì 28)*
 
 ### Settimana 18 (28 dicembre - 3 gennaio) · Fase C

@@ -1,0 +1,99 @@
+{
+  "workouts": [
+    {
+      "date": "2026-12-23",
+      "name": "S17 Strength B",
+      "sport": "strength",
+      "description": "Reduced B, the day after Strength A: no legs (no calf raise, no glute bridge). At the park right after the easy run, while still warm (5-8'): dead hang, scapular pull-ups, australian row. Bars wet or too cold: skip them, do only the home part. At home within an hour: dead bug, then balance on one leg 30s per side eyes closed, then stretching (plantar fascia, calf gastro + soleus, hamstrings, quads, hip flexors, pigeon/figure 4 left 30s, right 2 x 30s). Sharp pain or pain growing during a set: stop that exercise.",
+      "steps": [
+        {
+          "type": "interval",
+          "exercise": "PULL_UP/PULL_UP",
+          "time_s": 10,
+          "note": "Dead hang 1/3, high bar, arms straight, just hang (no pull)"
+        },
+        {
+          "type": "rest",
+          "time_s": 60
+        },
+        {
+          "type": "interval",
+          "exercise": "PULL_UP/PULL_UP",
+          "time_s": 10,
+          "note": "Dead hang 2/3, high bar, arms straight, just hang (no pull)"
+        },
+        {
+          "type": "rest",
+          "time_s": 60
+        },
+        {
+          "type": "interval",
+          "exercise": "PULL_UP/PULL_UP",
+          "time_s": 10,
+          "note": "Dead hang 3/3, high bar, arms straight, just hang (no pull)"
+        },
+        {
+          "type": "rest",
+          "time_s": 60
+        },
+        {
+          "type": "interval",
+          "exercise": "PULL_UP/PULL_UP",
+          "reps": 5,
+          "note": "Scapular pull-up 1/2, arms straight, shoulders down and back, elbows never bend"
+        },
+        {
+          "type": "rest",
+          "time_s": 60
+        },
+        {
+          "type": "interval",
+          "exercise": "PULL_UP/PULL_UP",
+          "reps": 5,
+          "note": "Scapular pull-up 2/2, arms straight, shoulders down and back, elbows never bend"
+        },
+        {
+          "type": "rest",
+          "time_s": 60
+        },
+        {
+          "type": "interval",
+          "exercise": "ROW/MODIFIED_INVERTED_ROW",
+          "reps": 10,
+          "note": "Australian row 1/2, low bar, knees bent, body straight shoulders-hips, chest to bar, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "ROW/MODIFIED_INVERTED_ROW",
+          "reps": 10,
+          "note": "Australian row 2/2, low bar, knees bent, body straight shoulders-hips, chest to bar, 8-12"
+        },
+        {
+          "type": "rest",
+          "time_s": 75,
+          "note": "Park done after this: pause the watch, go home"
+        },
+        {
+          "type": "interval",
+          "exercise": "HIP_STABILITY/DEAD_BUG",
+          "reps": 16,
+          "note": "Dead bug 1/2, at home, 8 per side, slow, low back on the mat"
+        },
+        {
+          "type": "rest",
+          "time_s": 75
+        },
+        {
+          "type": "interval",
+          "exercise": "HIP_STABILITY/DEAD_BUG",
+          "reps": 16,
+          "note": "Dead bug 2/2, at home, 8 per side, slow, low back on the mat"
+        }
+      ]
+    }
+  ]
+}
