@@ -1,141 +1,280 @@
-# Pheidippides 🏃 — The AI running coach, inside Claude Code
-
 <p align="center">
-  <img src="docs/icon.png" alt="Pheidippides, AI running coach: a young Greek runner with a laurel wreath, winged sandals and a headset" width="280">
+  <img src=".claude-plugin/icon.png" alt="Pheidippides, the AI running coach: a young Greek runner with a laurel wreath, winged sandals and a headset" width="240">
 </p>
 
-Pheidippides is a team of AI coaches (running, health, strength) that follows my running with one clear goal: **better health**. Races come after, as a bonus.
-
-The project runs in [Claude Code](https://claude.com/claude-code). Each coach is an agent with its own role and its own data; the data come from Garmin Connect, from markdown logs and from my notes after every session.
+<h1 align="center">Pheidippides 🏃</h1>
 
 <p align="center">
-  <a href="https://code.claude.com"><img src="https://img.shields.io/badge/Claude%20Code-agents%20and%20skills-D97757?style=flat-square" alt="Claude Code"></a>
-  <a href="https://connect.garmin.com"><img src="https://img.shields.io/badge/Garmin-Connect-007CC3?style=flat-square&logo=garmin&logoColor=white" alt="Garmin Connect"></a>
-  <a href=".claude/skills/platform-sync/requirements.txt"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
-  <a href="teoria/README.md"><img src="https://img.shields.io/badge/theory-18%20chapters-b8932a?style=flat-square" alt="Theory: 18 chapters"></a>
+  <b>Your AI running coach, inside <a href="https://code.claude.com">Claude Code</a>.</b><br>
+  A team of coaches that plans your season, reviews every run with you and keeps you healthy.
 </p>
 
 <p align="center">
-  <a href="#where-to-start">Where to start</a> ·
+  <a href="#see-it-in-action">Demo</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#get-started">Get started</a> ·
   <a href="#the-coaches">The coaches</a> ·
-  <a href="#the-tools">The tools</a> ·
-  <a href="#how-to-use-it">How to use it</a> ·
-  <a href="#the-theory">The theory</a> ·
+  <a href="#a-week-with-pheidippides">A week</a> ·
+  <a href="#the-metrics">Metrics</a> ·
+  <a href="#your-repository">Your repository</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="https://sasadangelo.github.io/pheidippides/">Site</a>
 </p>
 
-> **Health first, performance second.** When health and performance clash, health always wins.
+<p align="center">
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.0-1b2a52?style=flat-square" alt="Version 0.1.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b8892a?style=flat-square" alt="MIT license"></a>
+  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?style=flat-square" alt="Claude Code plugin"></a>
+  <a href="docs/development.md#5-scripts"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
+  <a href="https://connect.garmin.com"><img src="https://img.shields.io/badge/platform-Garmin%20Connect-007CC3?style=flat-square&logo=garmin&logoColor=white" alt="Platform: Garmin Connect"></a>
+</p>
 
-### Why Pheidippides
-In 490 BC Pheidippides (Fidippide in Italian) ran from Marathon to Athens to announce the victory, and according to legend he died as soon as he arrived. It is the myth behind the marathon, and also a reminder: this coach does the opposite. It builds the base patiently, increases **one thing at a time** and stops before the body has to ask, because the goal is to keep running for years.
+**Pheidippides is a running-coach plugin for Claude Code.** It coaches one athlete over months
+and years: it gets to know you, builds your season with you, splits it into macrocycles,
+mesocycles and weeks, reviews every run and every week against your data and your own words,
+adapts the plan when the body or life says so, and pushes the next sessions to your watch.
 
-## Where to start
+What you get:
 
-The coaching files are written in Italian, the athlete's language; skills, scripts and workout names are in English.
+- **A coach that remembers.** Every decision rests on what you actually ran and on what was
+  agreed before, written in your own repository: a profile, a season plan, a training plan, a
+  log page per week and a decision log. Nothing is a fresh guess.
+- **A review after every run.** The coach syncs the data, reads the session against the plan
+  (heart rate for easy runs, pace and regularity for Tempo and reps), asks how it felt, one
+  question at a time, and says what comes next.
+- **Health first.** A health coach reads resting HR, HRV and sleep as trends, follows every pain
+  with a traffic light, and coaches nutrition (targets, food diary, weight trend). It never
+  diagnoses: persistent or worrying symptoms go to a professional.
+- **Strength that serves running.** A strength coach runs a monthly strength and mobility test,
+  plans the sessions around the quality runs and reviews each one.
+- **Garmin in, workouts out.** Runs with laps, power, RPE and weather; resting HR, HRV and sleep
+  every day; structured workouts with pace ranges on the watch calendar.
+- **Metrics with a role.** Decision metrics drive the plan; lab metrics (VO2max, economy,
+  Endurance and Capacity Score, CTL/ATL/TSB) are read as trends, never as tomorrow's session.
+- **Dashboards.** A site with the period's results, the plan week by week, progress by session
+  type, health and nutrition, ready for GitHub Pages.
 
-| | |
-|---|---|
-| 🏃 **The current plan** | [training-plan.md](training-plan.md): Training Plan (Period 2), 14 weeks (7 Dec 2026 - 13 Mar 2027) toward the CorriFregene 10K (14 Feb, as close to 1 hour as possible) and the Acea 5K (13 Mar, under 30' with a margin). Period 1 is archived in [history/2026/](history/2026/training-plan-p1.md) |
-| 🎯 **The long-term goals** | [season-plan.md](season-plan.md): from a sub-1h 10K to the first half marathon, with estimated probabilities and realistic ceilings |
-| 📊 **The dashboards** | on the [site](https://sasadangelo.github.io/pheidippides/) (sources in [docs/](docs/)): the [Period 2 results dashboard](https://sasadangelo.github.io/pheidippides/dashboard-p2.html) and [week-by-week plan](https://sasadangelo.github.io/pheidippides/piano-p2.html), the [progress by session type](https://sasadangelo.github.io/pheidippides/progressi.html), the health coach's [health](https://sasadangelo.github.io/pheidippides/salute.html) and [nutrition](https://sasadangelo.github.io/pheidippides/nutrizione.html) pages, and Period 1 in the archive ([dashboard](https://sasadangelo.github.io/pheidippides/dashboard-p1.html), [plan](https://sasadangelo.github.io/pheidippides/piano-p1.html)): volume, sessions, paces, aerobic endurance, monthly profile, training load; recovery, sleep, pains, weight and food diary |
-| 📚 **Theory and notes** | [teoria/](teoria/README.md): what I learn, with myself as the test subject (an N=1 experiment) |
+> In 490 BC Pheidippides ran from Marathon to Athens to announce the victory and, as the legend
+> goes, died as soon as he arrived. His coach does the opposite: it builds the base patiently,
+> changes **one thing at a time** and stops before the body has to ask, because the goal is to
+> keep running for years.
+
+## See it in action
+
+The dashboards of a real athlete coached by Pheidippides ([live](https://sasadangelo.github.io/pheidippides-athlete/), in Italian), rebuilt after every review:
+
+**Results dashboard** ([open](https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html))
+
+![The results dashboard of a period: goal races, weekly volume against the plan, every session linked to its detail page, paces, load, the coach's commentary and the next sessions](docs/assets/dashboard-p2.png)
+
+**The plan, week by week** ([open](https://sasadangelo.github.io/pheidippides-athlete/piano-p2.html))
+
+![The plan week by week: planned sessions, what was run, the athlete's notes and the coach's reviews](docs/assets/piano-p2.png)
+
+**Progress by session type** ([open](https://sasadangelo.github.io/pheidippides-athlete/progressi.html))
+
+![Progress by session type: long runs (distance, decoupling, pace, HR), aerobic efficiency, Tempo runs, intervals, volume and load](docs/assets/progressi.png)
+
+**Health** ([open](https://sasadangelo.github.io/pheidippides-athlete/salute.html))
+
+![The health page: resting HR, HRV and sleep against their 7-day range, the pain traffic light and the health coach's commentary](docs/assets/salute.png)
+
+## Install
+
+You need [Claude Code](https://claude.com/claude-code), a Git repository for your training data
+(a new, empty one is fine), and [`uv`](https://docs.astral.sh/uv/) to run the helper scripts: it
+installs their Python dependencies by itself. A [Garmin Connect](https://connect.garmin.com)
+account is optional: without it you log your runs by hand or in the chat.
+
+```shell
+claude plugin marketplace add sasadangelo/pheidippides
+claude plugin install pheidippides@pheidippides
+```
+
+Add `--scope project` to the install, run from your training repository, to enable it for that
+repository only.
+
+## Get started
+
+In your training repository:
+
+```text
+/pheidippides:running-coach let's start
+```
+
+The onboarding sets up the repository (a `.pheidippides/` folder with your settings and zones, a
+`.gitignore` that keeps your credentials out, a `CLAUDE.md` that makes every session start with
+the coach), then builds your profile one section at a time: personal data, body measurements,
+devices, a first sync of the last weeks, gear, running history, goals, availability, health,
+strength and coaching preferences. Then:
+
+```text
+let's plan the season
+```
+
+and the coach goes on from there: `onboarding → season plan → training plan → a review after
+every run → a week review → the next week on the watch`.
 
 ## The coaches
 
-The running coach is the main agent ([CLAUDE.md](CLAUDE.md), loaded automatically by Claude Code), with its operating modes in its skill. The health coach ([.claude/skills/health-coach/](.claude/skills/health-coach/), modes: recovery, sleep, nutrition, pain) and the strength coach ([.claude/skills/strength-coach/](.claude/skills/strength-coach/), modes: monthly test, strength plan, session review) each have their own skill and run in their own subagent ([.claude/agents/](.claude/agents/)). The platform sync runs in a subagent too ([.claude/agents/platform-sync.md](.claude/agents/platform-sync.md)). They start with a command or simply by talking to them.
+Four skills, one team. The running coach talks to you; the others work in their own subagents
+and hand back a short reply, so raw data never fill the conversation. They also start on their
+own when a request matches them ("how did I sleep?", "I ate…", "my calf hurts").
 
-| Coach | What it looks after | How to start it |
-|---|---|---|
-| 🏃 **Running coach** | onboarding, season plan and macrocycle plan (5K, 10K, half, marathon), feedback after every session, weekly review, plan adaptation, races (strategy, race-morning check, analysis and recovery), dashboard updates | `/running-coach`, "how did the week go?", "race strategy" |
-| ❤️ **Health coach** | recovery and well-being (resting HR, HRV, symptoms, when to ease off), sleep and how it affects training, nutrition (first assessment, calorie and macro plan, food diary, weight, maintenance), pains and niggles (traffic light, pain log) | `/health-coach`, "how am I recovering?", "how did I sleep?", "I ate...", "it hurts..." |
-| 💪 **Strength coach** | strength (calisthenics, dumbbells, park bars), mobility, proprioception and stretching: a monthly test with the FS and MCS indices, sessions planned around the runs, session reviews, strength workouts on the watch | `/strength-coach`, "prepare the strength session", "monthly test" |
+<details>
+<summary><b>🏃 Running coach</b>: <code>/pheidippides:running-coach</code> (8 modes)</summary>
+<br>
 
-## The tools
+| Mode | When | What it does |
+| --- | --- | --- |
+| Onboarding | first session | sets up the repository, builds the profile, runs the first sync |
+| Season planning | after onboarding, at the end of a season | priority, long-term goals, goal races, macrocycles |
+| Training planning | before each macrocycle | mesocycles, weeks, paces and HR from the latest race or test |
+| Session review | after every run or race | the session against the plan and the health data, your feedback, what comes next |
+| Week review | end of the week | volume, load, recovery, trends; the next week confirmed and pushed |
+| Adapt | the body or life says so | the smallest change that solves the problem |
+| Race | race week, race day, after | taper, strategy within the work already tested, analysis, recovery |
+| Dashboard | after every review | the site, with the same numbers and verdict as the chat |
 
-| Skill | What it does |
-|---|---|
-| [platform-sync](.claude/skills/platform-sync/SKILL.md) | runs in its own subagent and returns only a summary. From Garmin Connect ([garmin.md](.claude/skills/platform-sync/references/garmin.md)) it downloads the runs into [training-log/](training-log/) (one page per week, with laps, run/walk, HR, IF/TSS) and the daily health data into [health-log/daily-health.md](health-log/daily-health.md), computes all the metrics, and sends the workouts to the watch |
+</details>
 
-### The metrics
+<details>
+<summary><b>❤️ Health coach</b>: <code>/pheidippides:health-coach</code> (6 modes)</summary>
+<br>
+
+Recovery check, sleep check, nutrition assessment (calorie and macro targets), meal log, nutrition
+review (weight trend, maintenance) and pain check (green, yellow or red light, a pain log followed
+to its end). It never diagnoses, prescribes or encourages crash dieting.
+
+</details>
+
+<details>
+<summary><b>💪 Strength coach</b>: <code>/pheidippides:strength-coach</code> (3 modes)</summary>
+<br>
+
+The monthly strength and mobility test (with the FS and MCS indices and left/right asymmetry), the
+strength plan around the running week (home, gym or park bars) and a review of every session.
+Strength never spoils a quality run.
+
+</details>
+
+<details>
+<summary><b>⌚ Platform sync</b>: <code>/pheidippides:platform-sync</code></summary>
+<br>
+
+The data worker for Garmin Connect: syncs the missing weeks, daily health and sleep, the history
+year by year, computes the metrics, refreshes the HR zones, pushes the week's workouts to the
+watch (dry-run first, the real push only when you agree) and reads devices, gear and weigh-ins.
+
+</details>
+
+## A week with Pheidippides
+
+| When | You | The coach |
+| --- | --- | --- |
+| After a run | "how did it go?" or `/pheidippides:platform-sync` | syncs, reads the run, asks how it felt, writes the review in `training-log/week-N.md` |
+| Any day | "how am I recovering?", "I ate…", "my knee hurts" | the health coach answers, with at most one question, and signals what should change |
+| Strength day | "prepare Friday's strength" | the strength coach writes the session; it goes to the watch with the runs |
+| Sunday | "let's review the week" | the week against the plan, one or two priorities, next week pushed to the watch |
+| Any time | "update the dashboard" | rebuilds the pages from the files (it also does it after every review) |
+
+## The metrics
+
 From the Garmin data, at every sync:
 
-| Metric | What it measures | Log |
-|---|---|---|
-| HR zones (Karvonen) | zones updated with the resting HR of the last 7 days | [heart-rate-zones.md](running-metrics-log/heart-rate-zones.md) |
-| Decoupling | aerobic durability of the long run (HR/pace drift) | [aerobic-decoupling.md](running-metrics-log/aerobic-decoupling.md) |
-| Endurance Score (ES) | aerobic endurance of the long runs | [endurance-score.md](running-metrics-log/endurance-score.md) |
-| Capacity Score (CS) | how long threshold is held, in Tempo runs of 20'+ and in races (a race CS is compared only with races) | [capacity-score.md](running-metrics-log/capacity-score.md) |
-| Estimated VO2max | from the HR/pace relationship (ACSM + Swain) | [vo2max.md](running-metrics-log/vo2max.md) |
-| Threshold pace | from Tempo runs and races (Friel, Daniels' VDOT) | [threshold.md](running-metrics-log/threshold.md) |
-| Running economy | EF, mechanics (M) and RES in the long runs | [running-economy.md](running-metrics-log/running-economy.md) |
-| CTL / ATL / TSB | fitness, fatigue and freshness (Banister model) | [training-load.md](running-metrics-log/training-load.md) |
-| Monthly profile | every metric as an index, with a radar chart | [monthly-profile.md](running-metrics-log/monthly-profile.md) |
+| Metric | What it measures |
+| --- | --- |
+| HR zones (Karvonen) | zones updated with the resting HR of the last 7 days |
+| Decoupling | aerobic durability of the long run (HR/pace drift) |
+| Endurance Score (ES) | aerobic endurance of the long runs |
+| Capacity Score (CS) | how long the threshold is held, in Tempo runs of 20'+ and in races |
+| Estimated VO2max | from the HR/pace relationship (ACSM + Swain), time-decayed |
+| Threshold pace | from Tempo runs and races (Friel; Daniels' VDOT for information) |
+| Running economy | efficiency factor, mechanics and power-based effectiveness on the long runs |
+| CTL / ATL / TSB, ACWR | fitness, fatigue, freshness and load ratio (Banister model) |
+| Monthly profile | every metric as an index, with a radar chart |
 
-The metrics are split into **decision metrics** (HR, decoupling, pains, sleep, resting HR and HRV, regularity of the reps), which drive the plan, and **lab metrics** (the others), read as trends over 4-8 weeks and never as the basis for tomorrow's session.
+**Decision metrics** (HR, decoupling, pains, sleep, resting HR and HRV, regularity of the reps)
+drive the plan. **Lab metrics** (the others) are read as trends over 4-8 weeks.
 
-## Project structure
+## Your repository
+
+The plugin holds the coaches; your repository holds you. Nothing about one athlete lives in the
+plugin:
 
 ```
-pheidippides/
-├── CLAUDE.md                   # the running coach (main agent), loaded by Claude Code
-├── athlete-profile.md          # the athlete's profile
-├── season-plan.md              # goals, races and macrocycles of the season
-├── training-plan.md            # the current macrocycle (Period 2)
-├── docs/                       # the site (GitHub Pages): home, dashboards and plan pages per period, progress
-├── training-log/               # one page per week (from Garmin)
-├── coaching-log/               # the coach's notes, week by week
-├── health-log/                 # daily health, pain log
-├── strength-log/               # strength and mobility plan, monthly test, session log
-├── running-metrics-log/        # running metrics: threshold, VO2max, economy, ES, CS, load, HR zones, monthly profile
-├── nutrition-log/              # profile, measurements, food diary
-├── history/                    # Garmin history since 2016, one analysis per year, closed plans
-├── teoria/                     # theory notes (N=1 experiment, in Italian)
-└── .claude/
-    ├── agents/                 # subagents: platform-sync, health-coach, strength-coach
-    ├── skills/                 # running-coach (with its modes), platform-sync (Garmin scripts), health-coach, strength-coach
-    ├── scripts/                # HR zones, training load, plan and progress pages
-    └── training-zones.yaml     # HR max, resting HR, threshold HR and pace
+your-training/
+├── CLAUDE.md                  # every session starts with the running coach
+├── athlete-profile.md         # who you are, and the decision log
+├── season-plan.md             # goals, races, macrocycles
+├── training-plan.md           # the current macrocycle
+├── training-log/              # one page per week, with the coach's reviews
+├── health-log/                # resting HR, HRV, sleep, weigh-ins, pains
+├── nutrition-log/             # targets, food diary, summary
+├── strength-log/              # strength plan, monthly test, sessions
+├── running-metrics-log/       # zones, threshold, VO2max, scores, load, monthly profile
+├── coaching-log/              # topics that go beyond one week
+├── history/                   # past years and closed plans
+├── docs/                      # the dashboards (GitHub Pages)
+└── .pheidippides/
+    ├── config.yml             # periods, site, bands
+    ├── training-zones.yaml    # HR max, resting HR, threshold, power
+    └── .env                   # Garmin credentials, never committed
 ```
 
-## How to use it
+A real one: [pheidippides-athlete](https://github.com/sasadangelo/pheidippides-athlete), the
+author's own training, with its [dashboards](https://sasadangelo.github.io/pheidippides-athlete/).
 
-**Setup (once):**
-```bash
-pip install -r .claude/skills/platform-sync/requirements.txt
-cp .claude/skills/platform-sync/.env.example .claude/skills/platform-sync/.env
-# then put GARMIN_EMAIL and GARMIN_PASSWORD in the .env file
-```
+## FAQ
 
-**The weekly loop**, in Claude Code:
-1. `/platform-sync` after every run: downloads the data, updates zones and metrics.
-2. The **running coach** gives its feedback on the session; at the end of the week, `/running-coach` for the full review.
-3. When needed, the other coaches: health, sleep, nutrition, pains, strength.
-4. "update the dashboard" for the big picture (the coach also does it after every review).
+<details>
+<summary><b>Is it a replacement for a doctor or a human coach?</b></summary>
+<br>
+No. The coaches are AI tools: estimates and metrics have margins of error, and symptoms such as
+persistent pain, palpitations, dizziness or chest discomfort must be checked by a professional.
+The health coach says so, and never diagnoses or prescribes.
+</details>
 
-## The theory
+<details>
+<summary><b>Do I need a Garmin?</b></summary>
+<br>
+No. Garmin Connect is the platform supported today, with automatic sync and workouts on the
+watch. Without it you write the runs in the log by hand or describe them in the chat; other
+platforms are planned.
+</details>
 
-In the [teoria/](teoria/README.md) folder I collect what I learn along the way, with a fixed method: **the principle, what science says, what happened to me, what applies to everyone**. Observations start in the [experiment log](teoria/esperimenti.md) and become chapters once they are solid. The chapters are in Italian:
+<details>
+<summary><b>Where do my data go?</b></summary>
+<br>
+Into your own Git repository, on your machine. Your Garmin credentials stay in
+<code>.pheidippides/.env</code>, which the onboarding keeps out of Git. Whether the repository and
+its dashboards are public is your choice.
+</details>
 
-1. [The ingredients of success](teoria/01-ingredienti-del-successo.md)
-2. [The principles of training](teoria/02-principi-allenamento.md)
-3. [Where energy comes from (and why it pays to start slow)](teoria/03-energia-partire-piano.md)
-4. [Schools of thought](teoria/04-scuole-di-pensiero.md)
-5. [Paces, zones and sessions](teoria/05-ritmi-zone-sedute.md)
-6. [The structure of a session](teoria/06-struttura-seduta.md)
-7. [Easy running](teoria/07-corsa-lenta.md)
-8. [Mobility and proprioception](teoria/08-mobilita-propriocezione.md)
-9. [Stretching](teoria/09-stretching.md)
-10. [Post-run stretching exercises](teoria/10-esercizi-stretching-post-corsa.md)
-    - 10b. [Stretching exercises on the mat](teoria/10b-esercizi-stretching-tappetino.md)
-11. [Strides](teoria/11-allunghi.md)
-12. [Short reps (R)](teoria/12-ripetute-brevi.md)
-13. [Long reps (I)](teoria/13-ripetute-lunghe.md)
-14. [Threshold running](teoria/14-corsa-soglia.md)
-15. [VDOT: one number for races and paces](teoria/15-vdot.md)
-16. [Periodization: from the session to the season](teoria/16-periodizzazione.md)
-17. [Running drills](teoria/17-drills.md)
-18. [Strength for runners](teoria/18-forza.md)
+<details>
+<summary><b>In which language does it speak?</b></summary>
+<br>
+In yours: the coaches answer in the language you write in (<code>athlete.language</code> in the
+config). Skills, scripts and watch workout names are in English. The dashboards are in Italian for
+now; other languages are planned.
+</details>
 
-## Disclaimer
+<details>
+<summary><b>Which training method does it follow?</b></summary>
+<br>
+Methods such as Daniels (VDOT, E/M/T/I/R paces), Friel (threshold HR) and the polarized 80/20 are
+references: your own N=1 data decide. Progression is gradual, one change at a time, with recovery
+weeks (3:1 by default, 2:1 or 1:1 when age, fatigue or life call for it).
+</details>
 
-This is a personal project. The coaches are AI tools, not doctors: estimates and metrics have margins of error, and symptoms such as persistent pain, palpitations, dizziness or chest discomfort should always be checked by a professional.
+## Documentation
+
+- [User guide](docs/guide.md): install, onboarding, the repository, the settings, Garmin, the
+  dashboards, troubleshooting.
+- [Development](docs/development.md): how the plugin is built, edit mode, scripts, testing,
+  releasing.
+- [Changelog](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE) © Salvatore D'Angelo

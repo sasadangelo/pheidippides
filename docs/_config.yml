@@ -1,0 +1,13 @@
+# GitHub Pages site for Pheidippides (https://sasadangelo.github.io/pheidippides/).
+# index.html is a static page; the guides are the Markdown files in this folder, rendered with
+# _layouts/page.html. GitHub Pages turns links between .md files into links between pages.
+title: Pheidippides
+description: The AI running coach, inside Claude Code.
+markdown: kramdown
+kramdown:
+  input: GFM
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page

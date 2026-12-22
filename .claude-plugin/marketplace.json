@@ -1,0 +1,17 @@
+{
+  "name": "pheidippides",
+  "description": "Pheidippides, an AI running coach for Claude Code, by Salvatore D'Angelo.",
+  "owner": {
+    "name": "Salvatore D'Angelo",
+    "url": "https://github.com/sasadangelo"
+  },
+  "plugins": [
+    {
+      "name": "pheidippides",
+      "source": "./",
+      "description": "An AI running coach for Claude Code: season and macrocycle planning, a review after every run and every week, recovery, sleep, nutrition and pains, strength and mobility, Garmin Connect sync and workouts on the watch, training dashboards.",
+      "category": "health",
+      "tags": ["running", "coach", "garmin", "training", "health", "strength"]
+    }
+  ]
+}

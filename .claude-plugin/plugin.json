@@ -1,0 +1,25 @@
+{
+  "name": "pheidippides",
+  "displayName": "Pheidippides",
+  "version": "0.1.0",
+  "description": "An AI running coach for Claude Code: a team of coaches (running, health, strength) that plans your season, reviews every run and week with you, syncs Garmin Connect, pushes workouts to the watch and keeps your dashboards. Health first, performance second.",
+  "author": {
+    "name": "Salvatore D'Angelo",
+    "url": "https://github.com/sasadangelo"
+  },
+  "homepage": "https://sasadangelo.github.io/pheidippides/",
+  "repository": "https://github.com/sasadangelo/pheidippides",
+  "license": "MIT",
+  "keywords": [
+    "running",
+    "coach",
+    "training-plan",
+    "garmin",
+    "health",
+    "nutrition",
+    "strength",
+    "dashboard"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://github.com/sasadangelo/pheidippides/issues"
+}

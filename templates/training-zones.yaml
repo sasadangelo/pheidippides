@@ -1,0 +1,65 @@
+# The athlete's heart-rate, pace and power settings, read by the plugin's scripts.
+# Copied to .pheidippides/training-zones.yaml by the onboarding. The sync updates
+# heart_rate.resting_average and recalculates the zones (scripts/calculate_hr_zones.py);
+# heart_rate.max changes only when the athlete confirms a new value.
+method: karvonen
+
+heart_rate:
+  max: 0               # bpm: a tested or race max, confirmed by the athlete (never a single watch spike)
+  resting_average: 0   # bpm: 7-day mean of the nights with the watch, set by the sync
+  threshold: 0         # lactate-threshold HR (Friel: average of the last 20' of a ~30' all-out effort); re-check at races
+
+pace:
+  # Threshold pace (sec/km): the IF denominator for NGP-based IF/TSS, and the centre of the Tempo
+  # band (threshold -8"/+12"). From a ~30-60' race (Garmin average pace) or a threshold test.
+  threshold_sec_per_km: 375  # 6:15/km until the first race or test
+  # Threshold in force from each date: the Capacity Score reads every session against the band
+  # in force that day, so a logged value never changes when the threshold moves. Add a row at every change.
+  threshold_history:
+    - from: 2026-01-01
+      sec_per_km: 375
+
+power:
+  # Wrist running power (e.g. Garmin): not comparable across brands. Estimate the threshold from
+  # the power of Tempo blocks at threshold HR; ~30' races or tests confirm it.
+  threshold_watts: 0
+  weight_kg: 0  # the same weight as in the watch profile: power depends on it
+  # Zones as % of threshold power. Calibrate them on the athlete's own power/HR pairs: wrist
+  # power stays high at slow paces, so generic tables label easy runs as moderate.
+  zones:
+    - name: P1 Recovery
+      min_percent: 0
+      max_percent: 82
+    - name: P2 Easy
+      min_percent: 82
+      max_percent: 90
+    - name: P3 Steady
+      min_percent: 90
+      max_percent: 96
+    - name: P4 Threshold
+      min_percent: 96
+      max_percent: 105
+    - name: P5 Interval
+      min_percent: 105
+      max_percent: 118
+    - name: P6 Repetition
+      min_percent: 118
+      max_percent: 1000
+
+# Heart-rate zones as % of heart-rate reserve (Karvonen).
+zones:
+  - name: Zone 1
+    min_percent: 50
+    max_percent: 60
+  - name: Zone 2
+    min_percent: 60
+    max_percent: 75
+  - name: Zone 3
+    min_percent: 75
+    max_percent: 85
+  - name: Zone 4
+    min_percent: 85
+    max_percent: 93
+  - name: Zone 5
+    min_percent: 93
+    max_percent: 100

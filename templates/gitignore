@@ -1,0 +1,8 @@
+# Pheidippides: platform credentials and private profiles never leave this machine.
+.pheidippides/.env
+.env
+nutrition-log/nutrition-profile.json
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

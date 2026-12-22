@@ -1,0 +1,35 @@
+# Pheidippides: the athlete's settings, read by the plugin's skills and scripts.
+# Copied to .pheidippides/config.yml by the onboarding (running-coach, mode 1).
+
+athlete:
+  language: en  # the language the coaches speak (the dashboards are in Italian for now)
+
+site:
+  dir: docs  # the dashboards (GitHub Pages serves this folder)
+  url: ""    # e.g. https://<user>.github.io/<repository>/
+  # Links from the dashboards to files of this repository (coaching notes, plans), e.g.
+  # https://github.com/<user>/<repository>/blob/main/ ; empty = relative links.
+  repo_url: ""
+
+# Training periods (macrocycles), oldest first: the last one is the current plan. When a period
+# closes, its plan moves to history/<year>/ and it keeps its threshold frozen, so its easy/quality
+# split never changes when the threshold moves.
+periods:
+  - number: 1
+    plan: training-plan.md
+    # threshold_sec_per_km: 378   # only for a closed period
+    subtitle: ""      # one line under the plan page's title
+    races: ""         # e.g. "City 10K · Spring 5K"
+    race_dates: ""    # e.g. "14 February · 13 March"
+    # pre_week: true  # free runs before the plan's first week, shown as S0
+
+# The progress page (progressi.html): the current bands every session is judged against.
+progress:
+  rep_bands: {}       # e.g. {"200": ["5:20", "5:40"], "400": ["5:20", "5:40"], "800": ["5:35", "5:55"]}
+  # tempo_band: ["6:05", "6:25"]
+  # continuous_tempo_from: {date: 2026-10-29, label: "from S9"}
+
+# The nutrition page (nutrizione.html).
+nutrition: {}
+  # post_run_weigh_ins_until: 2026-11-27  # weigh-ins up to here are drawn hollow (an earlier habit)
+  # diary_trial_from: 2026-12-07          # start of the complete meal diary and the calorie target
