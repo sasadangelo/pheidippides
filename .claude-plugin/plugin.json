@@ -1,7 +1,7 @@
 {
   "name": "pheidippides",
   "displayName": "Pheidippides",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An AI running coach for Claude Code: a team of coaches (running, health, strength) that plans your season, reviews every run and week with you, syncs Garmin Connect, pushes workouts to the watch and keeps your dashboards. Health first, performance second.",
   "author": {
     "name": "Salvatore D'Angelo",

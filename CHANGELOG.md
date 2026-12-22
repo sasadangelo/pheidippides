@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2026-12-22
+
+- **See it in action** (README and site): links to the athlete's live dashboards instead of
+  screenshots, the same four as on the athlete's home and in the same order (the plan week by
+  week, the results dashboard, health, nutrition), two per row on the site. The pages are in
+  Italian for now.
+
 ## 0.1.0 — 2026-12-22
 
 First release as a Claude Code plugin, split from the author's training repository (now
