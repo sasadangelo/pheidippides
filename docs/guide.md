@@ -58,6 +58,10 @@ Claude Code in it. After the onboarding it looks like this:
 The athlete-facing files are written in your language; file names, scripts and watch workout
 names stay in English.
 
+A real one, to see what each file looks like after a few months of coaching:
+[pheidippides-athlete](https://github.com/sasadangelo/pheidippides-athlete), the author's own
+training (in Italian), with its [dashboards](https://sasadangelo.github.io/pheidippides-athlete/).
+
 ## 3. Onboarding
 
 ```text
