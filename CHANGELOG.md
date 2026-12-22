@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **Animated scenes** in the README and on the site, as in Montaigne: the hero (a run reviewed,
+  the next session adapted and sent to the watch), the install, the onboarding and a week with
+  the coach. SVG animated with CSS only, built by `assets/readme/build.py`.
+
 ## 0.1.1 — 2026-12-22
 
 - **See it in action** (README and site): links to the athlete's live dashboards instead of

@@ -1,6 +1,4 @@
-<p align="center">
-  <img src=".claude-plugin/icon.png" alt="Pheidippides, the AI running coach: a young Greek runner with a laurel wreath, winged sandals and a headset" width="240">
-</p>
+<img src="docs/assets/hero.svg" width="100%" alt="Pheidippides, the AI running coach for Claude Code: you type /pheidippides:running-coach how did it go? and the run is synced from Garmin; the coach reads the Tempo lap by lap, 6:15, 6:18 and 6:24 per km, checks it against the plan, asks how the last kilometre felt, hears 'heavy legs, breathing fine', adapts Thursday's Tempo to 3.5 km at the same pace, sends it to the watch and updates the dashboard.">
 
 <h1 align="center">Pheidippides 🏃</h1>
 
@@ -76,6 +74,8 @@ All of them start from the athlete's [home page](https://sasadangelo.github.io/p
 
 ## Install
 
+<img src="docs/assets/install.svg" width="100%" alt="Installing Pheidippides in Claude Code: you type claude plugin marketplace add sasadangelo/pheidippides, then claude plugin install pheidippides@pheidippides; the four coaches appear, running-coach, health-coach, strength-coach, platform-sync, with their three agents and the scripts for sync, metrics, zones and dashboards, and the first command is /pheidippides:running-coach let's start, which gets to know you and then plans your season.">
+
 You need [Claude Code](https://claude.com/claude-code), a Git repository for your training data
 (a new, empty one is fine), and [`uv`](https://docs.astral.sh/uv/) to run the helper scripts: it
 installs their Python dependencies by itself. A [Garmin Connect](https://connect.garmin.com)
@@ -90,6 +90,8 @@ Add `--scope project` to the install, run from your training repository, to enab
 repository only.
 
 ## Get started
+
+<img src="docs/assets/onboarding.svg" width="100%" alt="Pheidippides' onboarding: you type /pheidippides:running-coach let's start; the coach sets up .pheidippides/config.yml, then goes through the profile one section at a time, from personal data to coaching preferences, syncs the last four weeks of runs from Garmin into training-log, learns your devices, history, goal, available time and health, and writes athlete-profile.md.">
 
 In your training repository:
 
@@ -164,6 +166,8 @@ watch (dry-run first, the real push only when you agree) and reads devices, gear
 </details>
 
 ## A week with Pheidippides
+
+<img src="docs/assets/week.svg" width="100%" alt="A week with Pheidippides: you type /pheidippides:running-coach let's review the week; the days light up one by one, a Tempo of 3 km at 6:19, an easy 6.2 km at HR 136, 6 reps of 400 m, a strength session, a long run of 10.4 km, with the health coach's HRV and calf checks on the rest days; the week is reviewed, 25.6 km of 25 planned with the load in range, and the next week, with Thursday's Tempo 500 m longer, goes on the watch.">
 
 | When | You | The coach |
 | --- | --- | --- |

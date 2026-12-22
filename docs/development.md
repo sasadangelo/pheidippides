@@ -36,8 +36,17 @@ pheidippides/
 │   └── *_template.html        # the pages' templates
 ├── templates/                 # what the onboarding copies into an athlete's repository
 │   ├── config.yml, training-zones.yaml, env.example, gitignore, CLAUDE.md
-└── docs/                      # this site (GitHub Pages)
+├── assets/readme/
+│   ├── build.py               # writes the animated scenes to docs/assets/
+│   └── src/pheidippides.webp  # the portrait the hero scene inlines
+└── docs/                      # this site (GitHub Pages); docs/assets/ holds the scenes
 ```
+
+The README and the site show four animated scenes (`hero`, `install`, `onboarding`, `week`):
+SVG files animated with CSS only, so GitHub shows them as plain images. Don't edit them by hand:
+change `assets/readme/build.py` and run `python3 assets/readme/build.py`. The install scene reads
+the version and the number of coaches, agents and scripts from the plugin, so rebuild it at every
+release.
 
 Every component is namespaced by the plugin's name: the skills are `/pheidippides:running-coach`
 and so on, and the subagents are `pheidippides:health-coach`, `pheidippides:strength-coach` and
@@ -156,4 +165,5 @@ from `.pheidippides/.env`.
 1. Update `CHANGELOG.md`.
 2. Bump `version` in `.claude-plugin/plugin.json`: users on a GitHub install stay on the cached
    version until it changes.
+   Then rebuild the scenes (`python3 assets/readme/build.py`): the install scene shows the version.
 3. Commit, tag (`vX.Y.Z`) and push.

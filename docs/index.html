@@ -34,6 +34,8 @@
     <a href="https://github.com/sasadangelo/pheidippides">GitHub</a>
   </nav>
 
+  <img class="scene" src="assets/hero.svg" width="1200" height="420" alt="Pheidippides, the AI running coach for Claude Code: you type /pheidippides:running-coach how did it go? and the run is synced from Garmin; the coach reads the Tempo lap by lap, 6:15, 6:18 and 6:24 per km, checks it against the plan, asks how the last kilometre felt, hears 'heavy legs, breathing fine', adapts Thursday's Tempo to 3.5 km at the same pace, sends it to the watch and updates the dashboard.">
+
   <p><strong>Pheidippides is a running-coach plugin for Claude Code.</strong> It coaches one athlete over months and years: it gets to know you, builds your season with you, splits it into macrocycles, mesocycles and weeks, reviews every run and every week against your data and your own words, adapts the plan when the body or life says so, and pushes the next sessions to your watch.</p>
 
   <blockquote><strong>Health first, performance second.</strong> When health and performance clash, health always wins.</blockquote>
@@ -83,12 +85,14 @@
   <p>All of them start from the athlete's <a href="https://sasadangelo.github.io/pheidippides-athlete/">home page</a>; the data behind them are in <a href="https://github.com/sasadangelo/pheidippides-athlete">the athlete's training repository</a>.</p>
 
   <h2 id="install">Install</h2>
+  <img class="scene" src="assets/install.svg" width="1200" height="420" loading="lazy" alt="Installing Pheidippides in Claude Code: you type claude plugin marketplace add sasadangelo/pheidippides, then claude plugin install pheidippides@pheidippides; the four coaches appear, running-coach, health-coach, strength-coach, platform-sync, with their three agents and the scripts for sync, metrics, zones and dashboards, and the first command is /pheidippides:running-coach let's start, which gets to know you and then plans your season.">
   <p>You need <a href="https://claude.com/claude-code">Claude Code</a>, a Git repository for your training data (a new, empty one is fine) and <a href="https://docs.astral.sh/uv/"><code>uv</code></a> to run the helper scripts: it installs their Python dependencies by itself. A <a href="https://connect.garmin.com">Garmin Connect</a> account is optional.</p>
   <pre><code>claude plugin marketplace add sasadangelo/pheidippides
 claude plugin install pheidippides@pheidippides</code></pre>
   <p>Add <code>--scope project</code>, run from your training repository, to enable it for that repository only.</p>
 
   <h2 id="get-started">Get started</h2>
+  <img class="scene" src="assets/onboarding.svg" width="1200" height="420" loading="lazy" alt="Pheidippides' onboarding: you type /pheidippides:running-coach let's start; the coach sets up .pheidippides/config.yml, then goes through the profile one section at a time, from personal data to coaching preferences, syncs the last four weeks of runs from Garmin into training-log, learns your devices, history, goal, available time and health, and writes athlete-profile.md.">
   <p>In your training repository:</p>
   <pre><code>/pheidippides:running-coach let's start</code></pre>
   <p>The onboarding sets up the repository (your settings and zones in <code>.pheidippides/</code>, a <code>.gitignore</code> that keeps the credentials out, a <code>CLAUDE.md</code> that starts every session with the coach), then builds your profile one section at a time and runs a first sync. From there:</p>
@@ -138,6 +142,7 @@ claude plugin install pheidippides@pheidippides</code></pre>
   </details>
 
   <h2 id="a-week">A week with Pheidippides</h2>
+  <img class="scene" src="assets/week.svg" width="1200" height="420" loading="lazy" alt="A week with Pheidippides: you type /pheidippides:running-coach let's review the week; the days light up one by one, a Tempo of 3 km at 6:19, an easy 6.2 km at HR 136, 6 reps of 400 m, a strength session, a long run of 10.4 km, with the health coach's HRV and calf checks on the rest days; the week is reviewed, 25.6 km of 25 planned with the load in range, and the next week, with Thursday's Tempo 500 m longer, goes on the watch.">
   <div class="table-wrap">
   <table>
     <tr><th>When</th><th>You</th><th>The coach</th></tr>
