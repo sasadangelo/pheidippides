@@ -66,9 +66,8 @@ are in Italian for now; an English version is planned.
 
 | Dashboard | What it shows |
 | --- | --- |
-| 📊 [Results dashboard](https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html) | The current period at a glance: goal races, weekly volume against the plan, every session linked to its detail page, paces, load, the coach's commentary and the next sessions. |
 | 🗓️ [The plan, week by week](https://sasadangelo.github.io/pheidippides-athlete/piano-p2.html) | Every week of the macrocycle: the planned sessions, what was actually run, the athlete's notes and the coach's review of each run. |
-| 📈 [Progress by session type](https://sasadangelo.github.io/pheidippides-athlete/progressi.html) | Long runs (distance, decoupling, pace, HR), aerobic efficiency, Tempo runs, intervals, volume and training load over the months. |
+| 📊 [Results dashboard](https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html) | What the plan is producing: goal races, weekly volume against the plan, every session, paces, load, the coach's commentary and the next sessions, with the progress by session type one click away. |
 | ❤️ [Health](https://sasadangelo.github.io/pheidippides-athlete/salute.html) | Resting HR, HRV and sleep against their 7-day range, the pain traffic light and the health coach's commentary. |
 | 🥗 [Nutrition](https://sasadangelo.github.io/pheidippides-athlete/nutrizione.html) | Weight and its trend toward the goal, calories and macros from the food diary, week by week. |
 
