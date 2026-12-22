@@ -61,23 +61,19 @@ What you get:
 
 ## See it in action
 
-The dashboards of a real athlete coached by Pheidippides ([live](https://sasadangelo.github.io/pheidippides-athlete/), in Italian), rebuilt after every review:
+The live dashboards of a real athlete coached by Pheidippides, rebuilt after every review. The pages
+are in Italian for now; an English version is planned.
 
-**Results dashboard** ([open](https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html))
+| Dashboard | What it shows |
+| --- | --- |
+| 📊 [Results dashboard](https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html) | The current period at a glance: goal races, weekly volume against the plan, every session linked to its detail page, paces, load, the coach's commentary and the next sessions. |
+| 🗓️ [The plan, week by week](https://sasadangelo.github.io/pheidippides-athlete/piano-p2.html) | Every week of the macrocycle: the planned sessions, what was actually run, the athlete's notes and the coach's review of each run. |
+| 📈 [Progress by session type](https://sasadangelo.github.io/pheidippides-athlete/progressi.html) | Long runs (distance, decoupling, pace, HR), aerobic efficiency, Tempo runs, intervals, volume and training load over the months. |
+| ❤️ [Health](https://sasadangelo.github.io/pheidippides-athlete/salute.html) | Resting HR, HRV and sleep against their 7-day range, the pain traffic light and the health coach's commentary. |
+| 🥗 [Nutrition](https://sasadangelo.github.io/pheidippides-athlete/nutrizione.html) | Weight and its trend toward the goal, calories and macros from the food diary, week by week. |
 
-![The results dashboard of a period: goal races, weekly volume against the plan, every session linked to its detail page, paces, load, the coach's commentary and the next sessions](docs/assets/dashboard-p2.png)
-
-**The plan, week by week** ([open](https://sasadangelo.github.io/pheidippides-athlete/piano-p2.html))
-
-![The plan week by week: planned sessions, what was run, the athlete's notes and the coach's reviews](docs/assets/piano-p2.png)
-
-**Progress by session type** ([open](https://sasadangelo.github.io/pheidippides-athlete/progressi.html))
-
-![Progress by session type: long runs (distance, decoupling, pace, HR), aerobic efficiency, Tempo runs, intervals, volume and load](docs/assets/progressi.png)
-
-**Health** ([open](https://sasadangelo.github.io/pheidippides-athlete/salute.html))
-
-![The health page: resting HR, HRV and sleep against their 7-day range, the pain traffic light and the health coach's commentary](docs/assets/salute.png)
+All of them start from the athlete's [home page](https://sasadangelo.github.io/pheidippides-athlete/); the data behind them are in
+[the athlete's training repository](https://github.com/sasadangelo/pheidippides-athlete).
 
 ## Install
 

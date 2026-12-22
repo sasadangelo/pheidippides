@@ -53,15 +53,40 @@
   <p>In 490 BC Pheidippides ran from Marathon to Athens to announce the victory and, as the legend goes, died as soon as he arrived. It is the myth behind the marathon, and a reminder: his coach does the opposite. It builds the base patiently, changes <em>one thing at a time</em> and stops before the body has to ask, because the goal is to keep running for years.</p>
 
   <h2 id="see-it-in-action">See it in action</h2>
-  <p>The dashboards of a real athlete coached by Pheidippides (<a href="https://sasadangelo.github.io/pheidippides-athlete/">live</a>, in Italian), rebuilt after every review.</p>
-  <h3>Results dashboard</h3>
-  <a href="https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html"><img class="demo" src="assets/dashboard-p2.png" width="1100" height="1500" loading="lazy" alt="The results dashboard of a period: goal races, weekly volume against the plan, every session linked to its detail page, paces, load, the coach's commentary and the next sessions"></a>
-  <h3>The plan, week by week</h3>
-  <a href="https://sasadangelo.github.io/pheidippides-athlete/piano-p2.html"><img class="demo" src="assets/piano-p2.png" width="1100" height="1500" loading="lazy" alt="The plan week by week: planned sessions, what was run, the athlete's notes and the coach's reviews"></a>
-  <h3>Progress by session type</h3>
-  <a href="https://sasadangelo.github.io/pheidippides-athlete/progressi.html"><img class="demo" src="assets/progressi.png" width="1100" height="1500" loading="lazy" alt="Progress by session type: long runs (distance, decoupling, pace, HR), aerobic efficiency, Tempo runs, intervals, volume and load"></a>
-  <h3>Health</h3>
-  <a href="https://sasadangelo.github.io/pheidippides-athlete/salute.html"><img class="demo" src="assets/salute.png" width="1100" height="1500" loading="lazy" alt="The health page: resting HR, HRV and sleep against their 7-day range, the pain traffic light and the health coach's commentary"></a>
+  <p>The live dashboards of a real athlete coached by Pheidippides, rebuilt after every review. The pages are in Italian for now; an English version is planned.</p>
+  <div class="cards">
+    <a class="card" href="https://sasadangelo.github.io/pheidippides-athlete/dashboard-p2.html">
+      <span class="card-icon" aria-hidden="true">📊</span>
+      <span class="card-title">Results dashboard</span>
+      <span class="card-text">The current period at a glance: goal races, weekly volume against the plan, every session linked to its detail page, paces, load, the coach's commentary and the next sessions.</span>
+      <span class="card-button">Open it (in Italian) →</span>
+    </a>
+    <a class="card" href="https://sasadangelo.github.io/pheidippides-athlete/piano-p2.html">
+      <span class="card-icon" aria-hidden="true">🗓️</span>
+      <span class="card-title">The plan, week by week</span>
+      <span class="card-text">Every week of the macrocycle: the planned sessions, what was actually run, the athlete's notes and the coach's review of each run.</span>
+      <span class="card-button">Open it (in Italian) →</span>
+    </a>
+    <a class="card" href="https://sasadangelo.github.io/pheidippides-athlete/progressi.html">
+      <span class="card-icon" aria-hidden="true">📈</span>
+      <span class="card-title">Progress by session type</span>
+      <span class="card-text">Long runs (distance, decoupling, pace, HR), aerobic efficiency, Tempo runs, intervals, volume and training load over the months.</span>
+      <span class="card-button">Open it (in Italian) →</span>
+    </a>
+    <a class="card" href="https://sasadangelo.github.io/pheidippides-athlete/salute.html">
+      <span class="card-icon" aria-hidden="true">❤️</span>
+      <span class="card-title">Health</span>
+      <span class="card-text">Resting HR, HRV and sleep against their 7-day range, the pain traffic light and the health coach's commentary.</span>
+      <span class="card-button">Open it (in Italian) →</span>
+    </a>
+    <a class="card" href="https://sasadangelo.github.io/pheidippides-athlete/nutrizione.html">
+      <span class="card-icon" aria-hidden="true">🥗</span>
+      <span class="card-title">Nutrition</span>
+      <span class="card-text">Weight and its trend toward the goal, calories and macros from the food diary, week by week.</span>
+      <span class="card-button">Open it (in Italian) →</span>
+    </a>
+  </div>
+  <p>All of them start from the athlete's <a href="https://sasadangelo.github.io/pheidippides-athlete/">home page</a>; the data behind them are in <a href="https://github.com/sasadangelo/pheidippides-athlete">the athlete's training repository</a>.</p>
 
   <h2 id="install">Install</h2>
   <p>You need <a href="https://claude.com/claude-code">Claude Code</a>, a Git repository for your training data (a new, empty one is fine) and <a href="https://docs.astral.sh/uv/"><code>uv</code></a> to run the helper scripts: it installs their Python dependencies by itself. A <a href="https://connect.garmin.com">Garmin Connect</a> account is optional.</p>
@@ -170,7 +195,7 @@ claude plugin install pheidippides@pheidippides</code></pre>
   </details>
   <details>
     <summary><strong>Can I see it at work?</strong></summary>
-    <p>Yes: <a href="https://sasadangelo.github.io/pheidippides-athlete/">the author's own dashboards</a>, updated after every sync, and <a href="https://github.com/sasadangelo/pheidippides-athlete">his training repository</a> (in Italian).</p>
+    <p>Yes: <a href="https://sasadangelo.github.io/pheidippides-athlete/">the author's own dashboards</a>, updated after every sync, and <a href="https://github.com/sasadangelo/pheidippides-athlete">the athlete's training repository</a> (in Italian).</p>
   </details>
 
   <h2 id="documentation">Documentation</h2>
