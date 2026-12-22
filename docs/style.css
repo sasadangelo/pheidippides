@@ -66,6 +66,7 @@ main.doc { padding-top: 2rem; }
 .pipeline li { position: relative; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 1rem 0 0; }
 .card { display: flex; flex-direction: column; gap: .35rem; padding: 1.25rem 1.25rem 1.1rem; background: var(--card); border: 1px solid var(--border); border-top: 4px solid var(--gold); border-radius: 14px; color: var(--text); text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+.cards.two { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }  /* two per row, one on a phone */
 .card:hover, .card:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, .12); }
 .card-icon { font-size: 1.8rem; line-height: 1; }
 .card-title { margin-top: .35rem; font-family: var(--serif); color: var(--accent); font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
