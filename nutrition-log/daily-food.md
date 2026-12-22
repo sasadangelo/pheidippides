@@ -2,6 +2,35 @@
 
 Formato compatto: una riga per pasto con item, porzione assunta e stima kcal/macro. Il dettaglio completo (assunzioni, range di incertezza) resta solo nella conversazione al momento della stima; qui va solo l'esito. Per consigli settimanali/mensili usare `nutrition-summary.md`.
 
+## 2026-12-21 — 1.430 kcal (target 1.970) | P 74 g, C 171 g, G 47 g | score 72/100 | lunedì; riposo (Tempo spostato a mar 22); riferito il 22/12 (il giorno dopo)
+
+- Colazione: toast di pan bauletto (2 fette, 50 g) con miele (~20 g, assunto) + yogurt greco Conad Piacersi alla vaniglia (vasetto ~150 g, come il 20/12) — ~310 kcal (P 17 g, C 56 g, G 3 g)
+- Pranzo: cous cous (~80 g secco, assunto) con piselli (~80 g cotti) e melanzane in padella (~150 g, ~15 g d'olio assunti: le melanzane lo assorbono) — ~535 kcal (P 16 g, C 72 g, G 17 g)
+- Cena: 1 saltimbocca con pancetta e sottiletta (~100 g di vitello crudo, ~20 g di pancetta, 1 sottiletta, un po' di farina e ~6 g di burro/olio, assunti) + un pezzo di baguette (~70 g, assunto) con prosciutto crudo (~30 g, assunto) — ~585 kcal (P 41 g, C 43 g, G 27 g)
+- Note: range del giorno ~1.250-1.800 kcal (olio delle melanzane, misura del cous cous e della baguette); spuntini non riferiti (considerati assenti); verdura a pranzo (melanzane, piselli), nessuna frutta, nessun alcol riferito, idratazione non misurata; vigilia del Tempo con carboidrati un po' bassi (171 g su 245); grassi in target; nessuna attività Garmin (riposo; dati sincronizzati fino al 20/12). Subscore: calorie 73, proteine 63, carboidrati 70, grassi 81
+
+## 2026-12-20 — 1.820 kcal (target 1.970) | P 67 g, C 214 g, G 80 g | score 80/100 | domenica; S16 Easy Run 40' alle 7:59; pranzo a una festa degli scout; scritto in giornata
+
+- Colazione (dopo la corsa): toast di pan bauletto (2 fette, 50 g) con miele (~20 g, assunto) + yogurt greco Conad Piacersi al cocco (vasetto ~150 g, linea leggera assunta) — ~305 kcal (P 17 g, C 54 g, G 3 g)
+- Pranzo (festa degli scout): un pezzo piccolo di lasagna (~150 g) + un paio di cucchiai di cous cous (~70 g, condito assunto) + 1 salsiccia piccola (~70 g cotta) con 4-5 pezzi di patate al forno (~120 g) + 1 crostino pizza (~30 g) + 1 pizzetta (~35 g) + 1 pezzo di pizza margherita (~120 g, assunto) + Coca-Cola normale (~200 ml, assunta) — ~1.290 kcal (P 45 g, C 148 g, G 57 g)
+- Merenda: una manciata di noci (~30 g sgusciate, assunta) — ~195 kcal (P 5 g, C 4 g, G 20 g)
+- Cena: solo camomilla con miele (~10 g, assunto) — ~30 kcal (C 8 g)
+- Note: range del giorno ~1.500-2.200 kcal (lasagna, pezzo di pizza, olio delle patate, manciata di noci); domenica come da abitudine, pranzo abbondante e cena quasi niente; nessuna frutta, verdura non riferita (forse nel cous cous), bibita zuccherata, nessun alcol, giornata salata (salsiccia, pizze), idratazione non misurata; Garmin S16 Easy Run 40' 451 kcal (contesto, non sottratte). 17/12 non registrato (18-19/12 ricostruiti il 22/12). Subscore: calorie 92, proteine 57, carboidrati 87, grassi 62
+
+## 2026-12-19 — 985 kcal (target 1.970) | P 58 g, C 101 g, G 39 g | score 51/100 | sabato; riposo; riferito il 22/12 (ricostruito a memoria, porzioni a occhio)
+
+- Colazione: solo caffè, senza zucchero (assunto) — trascurabile
+- Pranzo: pasta e patate, un piatto di casa (porzione non riferita: ~90 g di pasta secca + ~150 g di patate + ~10 g d'olio + ~10 g di grana, assunti; provola o pancetta non riferite, considerate assenti) — ~580 kcal (P 17 g, C 93 g, G 15 g)
+- Cena: pollo (~150 g di petto crudo, ~8 g d'olio, assunti; pane e contorno non riferiti) + una manciata di pistacchi (~30 g sgusciati, assunti) — ~405 kcal (P 41 g, C 8 g, G 24 g)
+- Note: ricostruito a memoria 3 giorni dopo, range ~900-1.450 kcal (pane, contorno e spuntini probabilmente persi); colazione solo caffè; nessuna frutta né verdura riferita, nessun alcol riferito, idratazione non misurata; nessuna attività Garmin. Subscore: calorie 50, proteine 50, carboidrati 41, grassi 67
+
+## 2026-12-18 — 805 kcal (target 1.970) | P 57 g, C 92 g, G 21 g | score 41/100 | venerdì; S16 Easy Run 35' alle 9:11 (a digiuno, solo caffè); riferito il 22/12 (ricostruito a memoria, porzioni a occhio)
+
+- Colazione: solo caffè, senza zucchero (assunto) — trascurabile
+- Pranzo: pasta e fagioli, un piatto di casa (come l'11/12: ~90 g di pasta secca + ~150 g di fagioli cotti + ~8 g d'olio, assunti) — ~570 kcal (P 22 g, C 92 g, G 11 g)
+- Cena: pollo (~150 g di petto crudo, ~8 g d'olio, assunti; pane e contorno non riferiti) — ~235 kcal (P 35 g, C 0 g, G 10 g)
+- Note: ricostruito a memoria 4 giorni dopo, range ~800-1.300 kcal (pane, contorno e spuntini probabilmente persi); colazione solo caffè con la corsa a digiuno; legumi a pranzo, nessuna frutta né verdura riferita, nessun alcol riferito, idratazione non misurata; Garmin S16 Easy Run 35' 326 kcal (contesto, non sottratte). Subscore: calorie 41, proteine 49, carboidrati 38, grassi 36
+
 ## 2026-12-16 — 2.415 kcal (target 1.970) | P 80 g, C 257 g, G 106 g | score 69/100 | mercoledì in ufficio con festa di un collega; nessun allenamento sincronizzato (dati Garmin fino al 15/12)
 
 - Colazione: solo caffè, senza zucchero (assunto) — trascurabile (il toast con miele registrato prima non c'è stato, corretto il 17/12)

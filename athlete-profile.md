@@ -16,7 +16,7 @@ aggiornato: 2026-12-17 · creato con l'onboarding (`.claude/skills/running-coach
 ## Dispositivi e piattaforme
 - Piattaforma: Garmin Connect (sync: platform-sync, credenziali nel .env)
 - Orologio: Forerunner 255 Music, potenza al polso (dati da giugno 2025); di notte quasi sempre, a volte no o allentato
-- FC: fascia Polar H9 solo nelle ripetute; polso per Tempo e lunghi
+- FC: fascia Polar H9 solo nelle ripetute; polso per Tempo e lunghi. Al Tempo del 22/12 letture false (178, picco 186 sopra la FC max, 94 nel defaticamento) con elastico nuovo, batteria cambiata ed elettrodi bagnati: sensore sospetto, da verificare prima delle ripetute di gennaio
 - Forerunner 235 registrato su Garmin, non usato
 - Sync: training-log dal 2026-08-24; history/ dal 2016-04-24 al 2026-08-23 (completo). 2014-2016 su Runtastic, non importato
 

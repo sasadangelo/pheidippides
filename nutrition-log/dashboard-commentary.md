@@ -3,6 +3,27 @@
 Una voce per aggiornamento (`## YYYY-MM-DD`), la più recente in alto. Il primo paragrafo è quello
 visibile nella pagina, il resto va in "Tutto il commento". Stesse parole e stessi numeri della chat.
 
+## 2026-12-22
+
+La prova di diario si chiude con una risposta chiara: scritto in giornata il diario registra ~1.960 kcal (8 giorni), a memoria ~1.200 (5 giorni). La sottostima di prima era quello che la memoria perde, quindi i target restano 1.970 kcal. Il peso però è fermo intorno a 76.5 kg da fine novembre: niente tagli a Natale, si rivede a metà gennaio sulla media delle pesate, e la prima leva saranno i grassi, non i carboidrati delle sedute.
+
+### Da tenere d'occhio
+- 18 e 19/12 ricostruiti a memoria (805 e 985 kcal): quasi certamente mancano pezzi; se fossero veri, troppo poco, specie il 18/12 con la corsa a digiuno.
+- Colazione solo caffè 6 volte a dicembre (4, 5, 10, 16, 18, 19/12): nei giorni di corsa almeno qualcosa prima e la colazione vera dopo.
+- Proteine sotto target 17 giorni su 18: ieri 74 g; una vera fonte proteica a pranzo, non solo a cena.
+- 21/12 buono sui grassi (47 g), ma carboidrati bassi alla vigilia del Tempo.
+- Pesate: nessuna dopo il 20/12 (76.7); dal rientro 2-3 a settimana a digiuno per la decisione di gennaio.
+
+## 2026-12-20
+
+Domenica con festa degli scout gestita bene: ~1.820 kcal con le noci della merenda (score 80), vicine al target, e la camomilla al posto della cena è l'abitudine della domenica, non una rinuncia. Con le noci i grassi salgono a 80 g su 58, ma sono grassi buoni e senza di loro la festa era in target. Il punto debole resta lo stesso: proteine a 67 g su 117, perché alle feste si assaggia tanto di tutto e la parte proteica è piccola. I giorni scritti in giornata fanno 2.034 kcal di media (7 giorni), quelli a memoria 1.413.
+
+### Da tenere d'occhio
+- Proteine sotto target 14 giorni su 15 a dicembre: una vera fonte proteica a pranzo e a cena; colazione con lo yogurt greco come oggi (17 g contro i ~5 del solo toast).
+- 17-19/12 non registrati: per la prova di diario restano 10 giorni del deficit completi. Decisione sui target nella revisione nutrizionale.
+- Pesate: 15/12 76.6 e 20/12 76.7 kg, due sole nella seconda settimana, troppo poche per un trend.
+- Tre feste in 12 giorni (9, 16, 20/12): oggi la migliore, nessuna compensazione da fare.
+
 ## 2026-12-17
 
 Recuperati 13-15/12: tre giorni sotto target (1.510, 1.285 e 1.445 kcal), con i grassi finalmente in target il 14 e il 15/12. Ma ricostruiti a memoria fanno 1.413 kcal di media contro le 2.070 dei giorni scritti in giornata: la differenza è probabilmente quello che la memoria perde (olio, spuntini, assaggi), quindi per i target del 20/12 contano i giorni scritti la sera stessa. Il punto fisso restano le proteine: buone solo quando c'è una vera fonte proteica (96 g il 14/12 con manzo, tonno e pollo), basse quando il pasto è pasta e formaggio.
