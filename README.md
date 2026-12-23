@@ -272,6 +272,7 @@ weeks (3:1 by default, 2:1 or 1:1 when age, fatigue or life call for it).
   dashboards, troubleshooting.
 - [Development](docs/development.md): how the plugin is built, edit mode, scripts, testing,
   releasing.
+- [Roadmap](docs/roadmap.md): what comes next.
 - [Changelog](CHANGELOG.md).
 
 ## License

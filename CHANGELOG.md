@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- **Roadmap** ([docs/roadmap.md](docs/roadmap.md)), linked from the README and the site: daily
+  stress from Garmin, climate, and race prediction on the real course and weather.
 - **Animated scenes** in the README and on the site, as in Montaigne: the hero (a run reviewed,
   the next session adapted and sent to the watch), the install, the onboarding and a week with
   the coach. SVG animated with CSS only, built by `assets/readme/build.py`.
